@@ -1,5 +1,3 @@
-## Mod List
-
 ### Legend
 
 ✅: Working / Playable
