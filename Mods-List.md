@@ -8,13 +8,13 @@
 
 | Name | Maintainer | Download Link | Status |
 |------|------------|---------------|--------|
-| Bioshock Remastered | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-BioShock_Series-x32.zip) | ✅ |
-| Bioshock 2 Remastered | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-BioShock_Series-x32.zip) | ✅ |
-| Heavy Rain | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Heavy_Rain.zip) | ✅ |
-| Hollow Knight: Silksong | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Unity_Engine.zip) | ✅ |
-| Inside | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-INSIDE.zip) | ✅ |
-| Prince of Persia: The Lost Crown | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Unity_Engine.zip) | ✅ | 
-| Trine 5 | Pumbo | [Github](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Trine_5.zip) | ✅ |
+| Bioshock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-BioShock_Series-x32.zip) | ✅ |
+| Bioshock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-BioShock_Series-x32.zip) | ✅ |
+| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Heavy_Rain.zip) | ✅ |
+| Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Unity_Engine.zip) | ✅ |
+| Inside | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-INSIDE.zip) | ✅ |
+| Prince of Persia: The Lost Crown | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Unity_Engine.zip) | ✅ | 
+| Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-117/Luma-Trine_5.zip) | ✅ |
 
 
 
