@@ -1,20 +1,12 @@
-<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-53" src="https://github.com/user-attachments/assets/efe354cb-53e3-497d-892d-5bd8993a7c64" />
-<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-58" src="https://github.com/user-attachments/assets/fe7fde11-aeeb-4df2-be0f-4127b0d35dc7" />
-
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-17-40" src="https://github.com/user-attachments/assets/8f3d3c0a-954b-48f6-890a-66e0cea94a27" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-17-25" src="https://github.com/user-attachments/assets/d9bdd5e2-38b1-47e8-b3af-69a7c9895774" />
-
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-18-24" src="https://github.com/user-attachments/assets/c62d16a6-d0a5-447d-b6a8-8a5a3c7163db" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-38-11" src="https://github.com/user-attachments/assets/53a7095b-edf2-4276-9f79-7a8f2fb76d04" />
-
-<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-38-21" src="https://github.com/user-attachments/assets/38c74c32-6c71-46ee-ae82-0974adcdbf0d" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-38-42" src="https://github.com/user-attachments/assets/52da190b-5723-480b-9e7c-9465042af180" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-38-33" src="https://github.com/user-attachments/assets/cea872af-bcef-41cb-8bbb-8d1ced437761" />
-
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-40-49" src="https://github.com/user-attachments/assets/789e52fe-663e-4054-99c9-cc1a9fdbcaac" />
-
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-40-57" src="https://github.com/user-attachments/assets/1e1c0dd6-6480-4ca7-984b-6355c62f3b1b" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-18-15" src="https://github.com/user-attachments/assets/6d01f0fd-c1ca-43e6-a0eb-1d56be1e9fe7" />
-
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-18-24" src="https://github.com/user-attachments/assets/b0942a28-2b42-405a-97dc-4737e403ae8c" />
-
+<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-53" src="https://github.com/user-attachments/assets/efe354cb-53e3-497d-892d-5bd8993a7c64" />
+<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-58" src="https://github.com/user-attachments/assets/fe7fde11-aeeb-4df2-be0f-4127b0d35dc7" />
