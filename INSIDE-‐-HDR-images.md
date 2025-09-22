@@ -16,6 +16,7 @@
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-18-15" src="https://github.com/user-attachments/assets/6d01f0fd-c1ca-43e6-a0eb-1d56be1e9fe7" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-18-24" src="https://github.com/user-attachments/assets/b0942a28-2b42-405a-97dc-4737e403ae8c" />
 
+<img width="1920" height="1080" alt="INSIDE 2025-09-18 16-33-26" src="https://github.com/user-attachments/assets/e07968da-0bf1-48b7-baef-7e4ea16db7bf" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-37-38" src="https://github.com/user-attachments/assets/027e79d1-6af1-4aef-86b0-cedbc953dc03" />
 
 Ultrawide:
