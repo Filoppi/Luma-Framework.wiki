@@ -17,7 +17,7 @@
 | Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii)
 | Prey | Pumbo | [Nexus](https://www.nexusmods.com/prey2017/mods/149) | ✅ |
-| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ |
+| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain)
 | INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#inside)
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅ |
 | Dishonored 2 | Pumbo | | 🚧 |
@@ -60,8 +60,33 @@
 * Fixes ambient occlusion having screen space noise, that made it visually intrusive
 * The UI scaling fix is integrated in the mod
 
-## BioShock Remastered
-* Feature 1
+## Mafia III
+* Fixes Yellow LUTs (LUT average color can be removed from the scene, restoring the original scene color)
+* Fixes Ugly LUTs (LUT intensity slider and LUT levels correction)
+* Fixes Bad tonemapping with hue distortions (Uncharted 2) gone
+* Fixes Bad TAA gone (DLSS) (WIP, looking amazing so far)
+* Fixes Blur and no sharpening gone (I've added AMD's RCAS, done before the UI)
+* Fixes Forced chromatic abortion gone (toggle)
+* Fixes Forced dithering gone (toggle)
+* Fixes Forced vignette gone (WIP, doesn't work in cars yet)
+* Fixes Forced FXAA gone (toggle)
+* Fixes Film Grain and Dithering raising the black floor
+* Fixes Game enforcing 60Hz in FSE
+* Adds Hide gameplay UI toggle (hides all UI, including the pause menu so you need to disable the setting manually atm, immersive)
+* Adds Amazing HDR (seriously this game has a wild dynamic range, daytime is 300k nits, while night time can be dim)
+* Fixes Movies being decoded incorrect, which is a shame as half of the narrative is exposed through videos (probably more than 1h of them). Skin became red due to them decoding to BT.601 instead of BT.709
+* Adds PumboAutoHDR to videos and car rear view mirror (it optionally appears while driving, it looked very flat)
+* Boosted the city lights, cuz they were somewhat dim (optional)
+* Allow removal of Film Grain (not advised)
+
+## Heavy Rain
+* Adds HDR and SDR tonemapping support (the game just clipped)
+* Adds ultrawide support
+
+## INSIDE
+* Adds HDR support
+* Adds ultrawide support (with chapter selection and credits UI being fixed, and the lens distortion being overly strong is fixed)
+* Exposes a custom aspect ratio slider to play at your preferred aspect ratio
 
 ## Hollow Knight: Silksong
 * Adds native 16bit HDR grading/tonemapping, respectful of the original art
@@ -73,3 +98,10 @@
 * Adds fine tuning controls for character light (brightness, radius and falloff)
 * Fixes Vignette being overly dark in Ultrawide
 * Allows disabling Vignette and a couple other things
+
+## BioShock 2 Remastered
+* Adds HDR and SDR tonemapping support (the game just clipped)
+* Adds Ultrawide support (weapon model fov was cropped)
+* Fixes fog raising blacks
+* Improves quality of many post process effects
+* Includes the crash fix mod to fix the common crashes
