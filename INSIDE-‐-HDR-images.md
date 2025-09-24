@@ -1,3 +1,5 @@
+HDR images: paper white 100 nits<br>
+Click to show them with a proper aspect ratio
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-53" src="https://github.com/user-attachments/assets/efe354cb-53e3-497d-892d-5bd8993a7c64" />
 <img width="1920" height="1080" alt="INSIDE 2025-09-18 16-32-58" src="https://github.com/user-attachments/assets/fe7fde11-aeeb-4df2-be0f-4127b0d35dc7" />
 
