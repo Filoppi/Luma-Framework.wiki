@@ -57,6 +57,7 @@
 
 ## Deus Ex: Human Revolution - Director's Cut
 * Adds HDR rendering and tonemapping (the game didn't render to HDR at all)
+* Improves SDR output (the game didn't have any tonemapping, it simply clipped)
 * Improves bloom, given its radius reduced with resolution and was next to invisible at 4k
 * Improve emissive surfaces, they now have proper dynamic range, making the game shine
 * Fixes multiple post process effects related to user interface not scaling properly at higher resolutions
