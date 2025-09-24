@@ -30,8 +30,6 @@
 >
 > Games might be x32, x64, or both.  The game will only load the version it needs so there's no downside to using both.
 
-❗If Nexus Mods page also exists for mod, the version listed here on GitHub will be the most up-to-date version of the mod.❗ 
-
 | Name | Maintainer | Nexus Mods Page | Status | Features |
 |------|------------|---------------|--------|----------|
 | Cocoon | Pumbo | | ✅ |
