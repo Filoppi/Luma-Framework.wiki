@@ -8,7 +8,7 @@
 
 **Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/)
 
-## Game Specific Mods
+# Game Specific Mods
 
 | Name | Maintainer | Download Link | Status | Features |
 |------|------------|---------------|--------|----------|
