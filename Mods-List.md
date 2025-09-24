@@ -12,7 +12,7 @@
 
 | Name | Maintainer | Download Link | Status | Features |
 |------|------------|---------------|--------|----------|
-| BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) . [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ |
+| BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ |
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered)
 | BioShock Infinite | Pumbo | | 🚧 |
 | Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)
@@ -20,6 +20,7 @@
 | Prey | Pumbo | [Nexus](https://www.nexusmods.com/prey2017/mods/149) | ✅ |
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain)
 | INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#inside)
+
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅ |
 | Dishonored 2 | Pumbo | | 🚧 |
 | Thief | Pumbo | | 🚧 |
