@@ -1,4 +1,5 @@
-HDR images: paper white 80 nits
+HDR images: paper white 80 nits<br>
+Go to mods list for download
 <img width="100%" height="100%" alt="DXHRDC 2025-09-24 06-38-49_364" src="https://github.com/user-attachments/assets/3d1e2083-2073-4ab5-be0e-0be44475de0c" />
 <img width="100%" height="100%" alt="DXHRDC 2025-09-24 06-38-22_694" src="https://github.com/user-attachments/assets/1fe5e9db-e727-48b3-9a5d-c2901f485811" />
 <img width="100%" height="100%" alt="DXHRDC 2025-09-24 06-38-13_258" src="https://github.com/user-attachments/assets/52cfec1d-5310-4764-80fa-97cd94b56405" />
