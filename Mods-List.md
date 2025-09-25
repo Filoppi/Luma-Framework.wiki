@@ -46,7 +46,7 @@ Installation instructions:
 
 > Might work for games not listed below if the game uses the same shaders that are already present in the mod 
 >
-> Games might be x32, x64, or both.  The game will only load the version it needs so there's no downside to using both.
+> Games might be x32, x64, or both. Pick the matching download (usually it is x64).
 
 | Name | Maintainer | Nexus Mods Page | Status | Features |
 |------|------------|---------------|--------|----------|
