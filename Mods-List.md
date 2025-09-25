@@ -76,6 +76,7 @@ Installation instructions:
 * The UI scaling fix is integrated in the mod
 
 ## Mafia III
+* Upcoming: DLSS Super Resolution
 * Fixes Yellow LUTs (LUT average color can be removed from the scene, restoring the original scene color)
 * Fixes Ugly LUTs (LUT intensity slider and LUT levels correction)
 * Fixes Bad tonemapping with hue distortions (Uncharted 2) gone
@@ -120,3 +121,6 @@ Installation instructions:
 * Fixes fog raising blacks
 * Improves quality of many post process effects
 * Includes the crash fix mod to fix the common crashes
+
+## Prey
+* See Nexus link
