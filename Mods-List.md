@@ -2,7 +2,7 @@
 
 ✅: Working / Playable
 
-🚧: Work in progress, needs additional testing, or has issues that will impact gameplay
+🚧: Work in progress, needs additional testing, or has issues that will impact graphics/gameplay
 
 📌: Click to view mod features and other important information
 
@@ -17,7 +17,7 @@ Installation instructions:
 
 # Game Specific Mods
 
-| Name | Maintainer | Download Link | Status | Features |
+| Name | Author | Download Link | Status | Features |
 |------|------------|---------------|--------|----------|
 | BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ |
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered)
@@ -48,16 +48,16 @@ Installation instructions:
 >
 > Games might be x32, x64, or both. Pick the matching download (usually it is x64).
 
-| Name | Maintainer | Nexus Mods Page | Status | Features |
+| Name | Author | x64/x32 | Nexus Mods Page | Status | Features |
 |------|------------|---------------|--------|----------|
-| Cocoon | Pumbo | | ✅ |
-| FAR: Changing Tides | Pumbo | | ✅ |
-| FAR: Lone Sails | Pumbo | | ✅ |
-| Hollow Knight: Silksong | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong)|
-| Prince of Persia: The Lost Crown | Pumbo and Ersh | | ✅ |  
-| Shadows of Doubt | Pumbo | | ✅ |
-| Vertigo | Pumbo | | ✅ | 
-| White Knuckle | Pumbo | | ✅ |
+| Cocoon | Pumbo | x64 | | ✅ |
+| FAR: Changing Tides | Pumbo | x64 | | ✅ |
+| FAR: Lone Sails | Pumbo | x64 | | ✅ |
+| Hollow Knight: Silksong | Pumbo | x64 | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong)|
+| Prince of Persia: The Lost Crown | Pumbo and Ersh | x64 | | ✅ |  
+| Shadows of Doubt | Pumbo | x64 | | ✅ |
+| Vertigo | Pumbo | x64 | | ✅ | 
+| White Knuckle | Pumbo | x64 | | ✅ |
 
 
 # Mod Features (WIP)
