@@ -53,10 +53,13 @@ Installation instructions:
 | Cocoon | Pumbo | x64 | | ✅ |
 | FAR: Changing Tides | Pumbo | x64 | | ✅ |
 | FAR: Lone Sails | Pumbo | x64 | | ✅ |
+| Prince of Persia: The Lost Crown | Pumbo and Ersh | x64 | | ✅ |  
+| Shadows of Doubt | Pumbo | x64 | | ✅ |
+| Vertigo | Pumbo | x64 | | ✅ | 
+| White Knuckle | Pumbo | x64 | | ✅ |
 
 
-
-# Mod Features (WIP)
+# Mod Features
 
 ## Deus Ex: Human Revolution - Director's Cut
 * Adds HDR rendering and tonemapping (the game didn't render to HDR at all)
