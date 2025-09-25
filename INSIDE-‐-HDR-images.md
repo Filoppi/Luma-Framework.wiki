@@ -1,4 +1,4 @@
-HDR images: paper white 100 nits
+HDR images: paper white 100 nits<br>
 Go to mods list for download
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-32-53" src="https://github.com/user-attachments/assets/efe354cb-53e3-497d-892d-5bd8993a7c64" />
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-32-58" src="https://github.com/user-attachments/assets/fe7fde11-aeeb-4df2-be0f-4127b0d35dc7" />
@@ -9,7 +9,7 @@ Go to mods list for download
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-17-40" src="https://github.com/user-attachments/assets/8f3d3c0a-954b-48f6-890a-66e0cea94a27" />
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-17-25" src="https://github.com/user-attachments/assets/d9bdd5e2-38b1-47e8-b3af-69a7c9895774" />
 
-<img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-21" src="https://github.com/user-attachments/assets/38c74c32-6c71-46ee-ae82-0974adcdbf0d" />
+<img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-21" src="https://github.com/user-attachments/assets/38c74c32-6c71-46ee-ae82-0974adcdbf0d" />https://github.com/Filoppi/Luma-Framework/wiki/_new
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-11" src="https://github.com/user-attachments/assets/53a7095b-edf2-4276-9f79-7a8f2fb76d04" />
 
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-33" src="https://github.com/user-attachments/assets/cea872af-bcef-41cb-8bbb-8d1ced437761" />
