@@ -60,6 +60,7 @@ Installation instructions:
 | L.A. Noire | Pumbo | | 💡 |
 | Metro Redux (both) | Pumbo | | 💡 |
 | Metal Gear Solid V | Pumbo | | 💡 |
+| Resident Evil 5 | Pumbo | | 💡 |
 
 # Multi-Game Mods
 
