@@ -59,6 +59,7 @@ Installation instructions:
 | Dying Light | Pumbo | | 💡 |
 | L.A. Noire | Pumbo | | 💡 |
 | Metro Redux (both) | Pumbo | | 💡 |
+| Metal Gear Solid V | Pumbo | | 💡 |
 
 # Multi-Game Mods
 
