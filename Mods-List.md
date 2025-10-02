@@ -11,8 +11,8 @@
 **Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/)
 
 Installation instructions:
-- Install the latest version of ReShade with Addons support in the path to the game you want to add Luma to (you don't need anything else for it, no ReShade effects etc, just ReShade for DX10/11/12)
-- Extract all the files directly in the same folder where ReShade is installed
+- Extract all the files directly in the game main executable folder
+- If you already had a ReShade installation or other mods that used the dxgi.dll file, overwrite it, or find a way to proxy it
 - Boot the game
 - Press home to bring out the ReShade and Luma menus (if they don't appear, ReShade or Luma failed to install or run)
 - Customize the settings if you'd like, the defaults are already good and pick up on your display calibration
