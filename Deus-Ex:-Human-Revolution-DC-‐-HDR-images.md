@@ -1,7 +1,7 @@
 HDR images: paper white 80 nits<br>
-Vanilla SDR vs Luma HDR
-or
-Vanilla SDR vs Luma SDR vs Luma HDR (when there's 3 screenshots)
+Vanilla SDR vs Luma HDR (when there's 2 screenshots)<br>
+or<br>
+Vanilla SDR vs Luma SDR vs Luma HDR (when there's 3 screenshots)<br>
 
 Go to mods list for download
 
