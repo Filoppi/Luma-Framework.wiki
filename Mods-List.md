@@ -122,6 +122,7 @@ Installation instructions:
 ## Heavy Rain
 * Adds HDR and SDR tonemapping support (the game just clipped)
 * Adds ultrawide support
+* Improves film grain (it was really bad)
 
 ## INSIDE
 * Adds HDR support
