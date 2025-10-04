@@ -24,7 +24,7 @@ Installation instructions:
 | BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ | |
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered)
 | BioShock Infinite | Pumbo | | 🚧 | | |
-| Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)
+| Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>Compatible with Gold Filter Restoration mod (this mod enhances it) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅ ➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii)
 | Prey | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/prey2017/mods/149) | ✅ ➕ | |
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain)
@@ -87,17 +87,18 @@ Installation instructions:
 # Mod Features
 
 ## Deus Ex: Human Revolution - Director's Cut
-* Adds HDR rendering and tonemapping (the game didn't render to HDR at all)
-* Improves SDR output (the game didn't have any tonemapping, it simply clipped)
+* Adds HDR rendering: the game didn't render to HDR at all, it was in a limited "SDR" range from beginning to end)
+* Adds HDR tonemapping and output
+* Improves SDR output: the game didn't have any tonemapping, it simply clipped after bloom and color filtering
 * Improves bloom, given its radius reduced with resolution and was next to invisible at 4k
 * Improve emissive surfaces, they now have proper dynamic range, making the game shine
 * Fixes multiple post process effects related to user interface not scaling properly at higher resolutions
-* Improves lens flare effects, they were stretched at ultrawide resolutions
+* Improves lens flare effects, and player damage/death post process effects, they were stretched at ultrawide resolutions
 * Adds fog from the Definitive Edition to the Gold Filter restoration mod
 * Improve color grading (e.g. gold filter), making it closer to modern standards
 * Fixes projectile decals being fully black and not displaying normal maps properly
 * Fixes ambient occlusion having screen space noise, that made it visually intrusive
-* The UI scaling fix is integrated in the mod
+* The UI scaling fix is integrated in the mod, and is customizable with a slider to have UI of your preferred size
 
 ## Mafia III
 * Upcoming: DLSS Super Resolution
