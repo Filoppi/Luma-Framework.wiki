@@ -62,6 +62,7 @@ Installation instructions:
 | Metro Redux (both) | Pumbo | | 💡 | |
 | Metal Gear Solid V | Pumbo | | 💡 | |
 | Resident Evil 5 | Pumbo | | 💡 | |
+| Sleeping Dogs | Pumbo | | 💡 | |
 
 # Multi-Game Mods
 
