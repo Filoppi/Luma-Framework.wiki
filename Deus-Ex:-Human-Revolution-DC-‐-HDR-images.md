@@ -4,7 +4,7 @@ or<br>
 Vanilla SDR vs Luma SDR vs Luma HDR (when there's 3 screenshots)<br>
 
 Go to mods list for download<br>
-[![Video](https://img.youtube.com/vi/8B4ZNTEOEpA/hqdefault.jpg)](https://www.youtube.com/watch?v=8B4ZNTEOEpA)
+[![Video](https://img.youtube.com/vi/VYY6r4rGIOI/hqdefault.jpg)](https://youtu.be/VYY6r4rGIOI)
 
 
 <img width="100%" height="100%" alt="DXHRDC 2025-09-24 06-38-49_364" src="https://github.com/user-attachments/assets/3d1e2083-2073-4ab5-be0e-0be44475de0c" />
