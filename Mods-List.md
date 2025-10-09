@@ -84,6 +84,7 @@ Installation instructions:
 | Shadows of Doubt | Pumbo | x64 | | ✅ |
 | Vertigo | Pumbo | x64 | | ✅ | 
 | White Knuckle | Pumbo | x64 | | ✅ ➕ |
+| Skate Story | Pumbo | x64 | | 🚧 | 
 
 # Mod Features
 
