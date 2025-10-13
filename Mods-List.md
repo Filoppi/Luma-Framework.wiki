@@ -50,14 +50,14 @@ Installation instructions:
 | Alan Wake Remastered | Pumbo | 💡 |
 | Alien: Isolation | Musa & Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
-| Batman Arkham City + Origin + Knight | Pumbo | 💡 |
+| Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
 | BioShock Infinite | Pumbo | 🚧 |
 | Burnout Paradise | Pumbo | 🚧 |
 | Crash Bandicoot 4 | Pumbo | 🚧 |
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
-| Dying Light | Pumbo | 💡 |
-| Dying Light 2 | Pumbo | 🚧 | |
+| Dying Light | Pumbo & Musa | 💡 |
+| Dying Light 2 | Pumbo & Musa | 🚧 | |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
 | Final Fantasy XV | Pumbo | 🚧 |
 | Get Even | Pumbo | 💡 |
