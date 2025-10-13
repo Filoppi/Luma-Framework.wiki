@@ -10,6 +10,10 @@
 
 **Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/)
 
+**FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon which is more universal). 
+
+Backup Unity addon downloads: [**x32**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine-x32.zip) | [**x64**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)
+
 Installation instructions:
 - Extract all the files directly in the game main executable folder (replace the previous ones if you are updating)
 - If you already had a ReShade installation (dxgi.dll) overwrite it unless it's the same version. If you have other mods that used the dxgi.dll file, find a way to proxy them
@@ -17,74 +21,65 @@ Installation instructions:
 - Press home to bring out the ReShade and Luma menus (if they don't appear, ReShade or Luma failed to install or run)
 - Customize the settings if you'd like, the defaults are already good and pick up on your display calibration
 
-# Game Specific Mods
+# Completed Mods
 
-| Name | Author | Download Link | Status | Special Notes | Features |
-|------|--------|---------------|--------|---------------|----------|
+| Name | Author | Download Link |   Status   | Special Notes | Features |
+|------|--------|---------------|------------|---------------|----------|
 | BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ | |
-| BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered)
-| BioShock Infinite | Pumbo | | 🚧 | | |
-| Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>Compatible with Gold Filter Restoration mod (this mod enhances it) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)
-| Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅ ➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii)
-| Prey | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/prey2017/mods/149) | ✅ ➕ | |
-| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain)
-| INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#inside)
-| Hollow Knight: Silksong | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong)|
-| Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅ ➕ | |
-| Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ | |
-| Dying Light 2 | Pumbo | | 🚧 | |
-| Final Fantasy XV | | | 🚧 | |
-| Burnout Paradise | Pumbo | | 🚧 | |
-| Dishonored 2 + Death of the Outsider | Pumbo & Musa | | 🚧 | |
-| Thief | Pumbo | | 🚧 | |
-| Thumper | Pumbo | | 🚧 | |
-| Burnout Paradise | Pumbo | | 🚧 | |
-| Watch Dogs 2 | Pumbo | | 🚧 | |
-| Crash Bandicoot 4 | Pumbo | | 🚧 | |
-| Mafia II | Pumbo | | 🚧 | |
-| Lego City: Undercover | Pumbo | | 🚧 | |
-| Just Cause 3 | Pumbo | | 🚧 | |
-| Beyond Two Souls | Pumbo | | 🚧 | |
-| Mirror's Edge Catalyst | Musa | | 💡 | |
-| Lost Planet 2 | Pumbo | | 💡 | |
-| Quantum Break | Pumbo | | 💡 | |
-| Alan Wake Remastered | Pumbo | | 💡 | |
-| Saints Row 3 | Pumbo | | 💡 | |
-| Batman Arkham City + Origin + Knight | Pumbo | | 💡 | |
-| Get Even | Pumbo | | 💡 | |
-| Everybody's Gone to the Rapture | Pumbo | | 💡 | |
-| Assassin's Creed (1) | Pumbo | | 💡 | |
-| Mad Max | Pumbo | | 💡 | |
-| Alien: Isolation | Pumbo | | 💡 | |
-| Nier: Automata | Pumbo | | 💡 | |
-| Dying Light | Pumbo | | 💡 | |
-| L.A. Noire | Pumbo | | 💡 | |
-| Metro Redux (both) | Pumbo | | 💡 | |
-| Metal Gear Solid V | Pumbo | | 💡 | |
-| Resident Evil 5 | Pumbo | | 💡 | |
-| Sleeping Dogs | Pumbo | | 💡 | |
+| BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered) |
+| Cocoon | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
+| Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>Compatible with Gold Filter Restoration mod (this mod enhances it) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)|
+| FAR: Changing Tides | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
+| FAR: Lone Sails | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
+| Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
+| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain) |
+| Hollow Knight: Silksong | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong) |
+| INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#inside) |
+| Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii) |
+| Prey | Pumbo | [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
+| Prince of Persia: The Lost Crown | Pumbo & Ersh | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
+| Shadows of Doubt | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
+| Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
+| Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
+| White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 
-# Multi-Game Mods
 
-## Unity Engine 
-**DOWNLOADS:** [**x32**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine-x32.zip) | [**x64**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)
+# WIP Mods
+| Name | Author | Status |
+|------|--------|--------|
+| Alan Wake Remastered | Pumbo | 💡 |
+| Alien: Isolation | Pumbo | 💡 |
+| Assassin's Creed (1) | Pumbo | 💡 |
+| Batman Arkham City + Origin + Knight | Pumbo | 💡 |
+| Beyond Two Souls | Pumbo | 🚧 |
+| BioShock Infinite | Pumbo | 🚧 |
+| Burnout Paradise | Pumbo | 🚧 |
+| Crash Bandicoot 4 | Pumbo | 🚧 |
+| Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
+| Dying Light | Pumbo | 💡 |
+| Dying Light 2 | Pumbo | 🚧 | |
+| Everybody's Gone to the Rapture | Pumbo | 💡 |
+| Final Fantasy XV | Pumbo | 🚧 |
+| Get Even | Pumbo | 💡 |
+| Just Cause 3 | Pumbo | 🚧 |
+| L.A. Noire | Pumbo | 💡 |
+| Lego City: Undercover | Pumbo | 🚧 |
+| Lost Planet 2 | Pumbo | 💡 |
+| Mad Max | Pumbo | 💡 |
+| Mafia II | Pumbo | 🚧 |
+| Metal Gear Solid V | Pumbo | 💡 |
+| Metro Redux (both) | Pumbo | 💡 |
+| Mirror's Edge Catalyst | Musa | 💡 |
+| Nier: Automata | Pumbo | 💡 |
+| Quantum Break | Pumbo | 💡 |
+| Resident Evil 5 | Pumbo | 💡 |
+| Saints Row 3 | Pumbo | 💡 |
+| Skate Story | Pumbo | 🚧 |
+| Sleeping Dogs | Pumbo | 💡 |
+| Thief | Pumbo | 🚧 |
+| Thumper | Pumbo | 🚧 |
+| Watch Dogs 2 | Pumbo | 🚧 |
 
-⚠️⚠️**WARNINGS**⚠️⚠️ 
-
-> Might work for games not listed below if the game uses the same shaders that are already present in the mod 
->
-> Games might be x32, x64, or both. Pick the matching download (usually it is x64).
-
-| Name | Author | x64/x32 | Nexus Mods Page | Status | Features |
-|------|--------|---------|-----------------|--------|----------|
-| Cocoon | Pumbo | x64 | | ✅ |
-| FAR: Changing Tides | Pumbo | x64 | | ✅ |
-| FAR: Lone Sails | Pumbo | x64 | | ✅ |
-| Prince of Persia: The Lost Crown | Pumbo & Ersh | x64 | | ✅ |  
-| Shadows of Doubt | Pumbo | x64 | | ✅ |
-| Vertigo | Pumbo | x64 | | ✅ | 
-| White Knuckle | Pumbo | x64 | | ✅ ➕ |
-| Skate Story | Pumbo | x64 | | 🚧 | 
 
 # Mod Features
 
