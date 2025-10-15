@@ -28,7 +28,7 @@ Installation instructions:
 | BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/bioshock/mods/94) | ✅ | |
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered) |
 | Cocoon | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Deus Ex: Human Revolution - Director's Cut | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>Compatible with Gold Filter Restoration mod (this mod enhances it) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)|
+| Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)|
 | FAR: Changing Tides | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | FAR: Lone Sails | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
@@ -83,7 +83,8 @@ Installation instructions:
 
 # Mod Features
 
-## Deus Ex: Human Revolution - Director's Cut
+## Deus Ex: Human Revolution (Original and Director's Cut)
+* Fully restores the original post process color grading and bloom (the DC removed color grading and worsened bloom) (this is similar to the Gold Filter Restoration mod, however Luma automatically selects the right color filter by level, as it used to be, instead of using a fixed preset)
 * Adds HDR rendering: the game didn't render to HDR at all, it was in a limited "SDR" range from beginning to end)
 * Adds HDR tonemapping and output
 * Improves SDR output: the game didn't have any tonemapping, it simply clipped after bloom and color filtering
@@ -118,9 +119,13 @@ Installation instructions:
 * Allow removal of Film Grain (not advised)
 
 ## Heavy Rain
-* Adds HDR and SDR tonemapping support (the game just clipped)
+* Adds HDR rendering (the game just clipped)
+* Adds HDR/SDR tonemapping support
 * Adds ultrawide support
 * Improves film grain (it was really bad)
+* Adds PumboAutoHDR on pre-recorded cutscenes
+* Fixes the edges of pre-recorded videos playback having an out of place line
+* Expose color grading customization settings
 
 ## INSIDE
 * Adds HDR support
