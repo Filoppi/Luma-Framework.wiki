@@ -80,6 +80,22 @@ Installation instructions:
 | Trine 4 | Pumbo | 🚧 |
 | Thumper | Pumbo | 🚧 |
 | Watch Dogs 2 | Pumbo | 🚧 |
+| Psychonauts 2 | Pumbo | 💡 |
+| The Sinking City | Pumbo | 💡 |
+| Ori and the Blind Forest | Pumbo | 💡 |
+| Ori and the Will of the Wisps | Pumbo | 💡 |
+| Dead Space 2 | Pumbo | 💡 |
+| Amnesia: The Bunker | Pumbo | 💡 |
+| SOMA | Pumbo | 💡 |
+| Metal Gear Rising | Pumbo | 💡 |
+| Mirror's Edge | Pumbo | 💡 |
+| The Witness | Pumbo | 💡 |
+| Subnautica | Pumbo | 💡 |
+| Doom 3 | Pumbo | 💡 |
+| Rage 2 | Pumbo | 💡 |
+| Crysis Remastered Series | Pumbo | 💡 |
+| F.E.A.R. Series | Pumbo | 💡 |
+| Stalker Series | Pumbo | 💡 |
 
 
 # Mod Features
