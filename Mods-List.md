@@ -96,7 +96,18 @@ Installation instructions:
 | Crysis Remastered Series | Pumbo | 💡 |
 | F.E.A.R. Series | Pumbo | 💡 |
 | Stalker Series | Pumbo | 💡 |
-
+| What Remains of Edith Finch | Pumbo | 💡 |
+| Life Is Strange 2 | Pumbo | 💡 |
+| Observer: System Redux | Pumbo | 💡 |
+| Vanquish | Pumbo | 💡 |
+| Homefront: The Revolution | Pumbo | 💡 |
+| Little Nightmares Series | Pumbo | 💡 |
+| Ashen | Pumbo | 💡 |
+| Devotion | Pumbo | 💡 |
+| Lucky's Tale Yooka-Replaylee | Pumbo | 💡 |
+| Renagade Ops Series | Pumbo | 💡 |
+| Devil May Cry 4 | Pumbo | 💡 |
+| Titanfall 2 | Pumbo | 💡 |
 
 # Mod Features
 
