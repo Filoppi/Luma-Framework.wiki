@@ -104,7 +104,8 @@ Installation instructions:
 | Little Nightmares Series | Pumbo | 💡 |
 | Ashen | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
-| Lucky's Tale Yooka-Replaylee | Pumbo | 💡 |
+| Lucky's Tale | Pumbo | 💡 |
+| Yooka-Replaylee | Pumbo | 💡 |
 | Renagade Ops Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
