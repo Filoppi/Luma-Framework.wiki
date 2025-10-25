@@ -111,9 +111,9 @@ Installation instructions:
 | Titanfall 2 | Pumbo | 💡 |
 
 # Unreal Engine 
-ℹ️ Generic mod that replaces default UE4 TAA implementation with DLAA.
+ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLAA.**
 
-🚧 HDR Not Implemented Yet 🚧
+🚧 **HDR Not Implemented Yet** 🚧
 
 💻 Setting changes listed in Notes may require 3rd party tool such as UUU or UE4SS to activate console; or change/add to Engine.ini  
 
