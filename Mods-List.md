@@ -111,6 +111,8 @@ Installation instructions:
 | Titanfall 2 | Pumbo | 💡 |
 
 # Unreal Engine 
+[Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
+
 ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLAA.**
 
 🚧 **HDR Not Implemented Yet** 🚧
