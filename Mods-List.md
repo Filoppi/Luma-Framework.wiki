@@ -110,6 +110,25 @@ Installation instructions:
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
 
+# Unreal Engine 
+ℹ️ Generic mod that replaces default UE4 TAA implementation with DLAA.
+
+🚧 HDR Not Implemented Yet 🚧
+
+💻 Setting changes listed in Notes may require 3rd party tool such as UUU or UE4SS to activate console; or change/add to Engine.ini  
+
+| Name | Status | Notes |
+|------|--------|-------|
+| Blair Witch | 🚧 | 
+| Borderlands 3 | 🚧 |
+| Code Vein | 🚧 |
+| Jedi Fallen Order | 🚧 | 
+| Kao the Kangaroo | 🚧 | r.temporalaa.algorithm 1, in-game AA at least High |
+| Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
+| RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
+| Scarlet Nexus | 🚧 |
+| Tales of Arise | 🚧 | 
+
 # Mod Features
 
 ## Deus Ex: Human Revolution (Original and Director's Cut)
@@ -182,3 +201,9 @@ Installation instructions:
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
+
+
+
+
+ 
+
