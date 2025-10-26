@@ -43,6 +43,8 @@ Installation instructions:
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
+| Burnout Paradise | Pumbo | 🚧 |
+| Thumper | Pumbo | 🚧 |
 
 
 # WIP Mods
@@ -54,7 +56,6 @@ Installation instructions:
 | Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
 | BioShock Infinite | Pumbo | 🚧 |
-| Burnout Paradise | Pumbo | 🚧 |
 | Crash Bandicoot 4 | Pumbo | 🚧 |
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
 | Dying Light | Pumbo & Musa | 💡 |
@@ -78,7 +79,6 @@ Installation instructions:
 | Skate Story | Pumbo | 🚧 |
 | Sleeping Dogs | Pumbo | 💡 |
 | Trine 4 | Pumbo | 🚧 |
-| Thumper | Pumbo | 🚧 |
 | Watch Dogs 2 | Pumbo | 🚧 |
 | Psychonauts 2 | Pumbo | 💡 |
 | The Sinking City | Pumbo | 💡 |
@@ -109,6 +109,18 @@ Installation instructions:
 | Renagade Ops Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
+| ABZU | Pumbo | 💡 |
+| The Surge | Pumbo | 💡 |
+| Life is Strange 2 | Pumbo | 💡 |
+| Lara Croft and the Temple of Osiris | Pumbo | 💡 |
+| Hellblade: Senua's Sacrifice | Pumbo | 💡 |
+| Kingdom Hearts III | Pumbo | 💡 |
+| System  Shock (2023) | Pumbo | 💡 |
+| Scorn | Pumbo | 💡 |
+| Stray | Pumbo | 💡 |
+| The Ascent | Pumbo | 💡 |
+| The Medium | Pumbo | 💡 |
+| Shadow Warrior Series | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
@@ -129,7 +141,9 @@ Installation instructions:
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
 | Scarlet Nexus | 🚧 |
-| Tales of Arise | 🚧 | 
+| Tales of Arise | 🚧 |
+| The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11
+| Little Nightmares III | ⛔ | Doesn't boot in DX11
 
 # Mod Features
 
