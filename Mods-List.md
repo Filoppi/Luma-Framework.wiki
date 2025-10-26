@@ -136,14 +136,18 @@ Installation instructions:
 | Name | Status | Notes |
 |------|--------|-------|
 | Blair Witch | 🚧 | 
-| Borderlands 3 | 🚧 |
+| Borderlands 3 | ✅ |
 | Code Vein | 🚧 |
+| Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
+| Dead Island 2 | ✅ | Requires -dx11 launch argument |
 | Jedi Fallen Order | 🚧 | 
 | Kao the Kangaroo | 🚧 | r.temporalaa.algorithm 1, in-game AA at least High |
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
 | Scarlet Nexus | 🚧 |
+| Spyro Reignited Trilogy | ✅ | Requires High TAA |
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
+| Tiny Tina Wonderlands | ✅ |
 | Vampyr | 🚧 |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11
 | Little Nightmares III | ⛔ | Doesn't boot in DX11
