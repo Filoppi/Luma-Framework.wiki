@@ -43,8 +43,8 @@ Installation instructions:
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
-| Burnout Paradise | Pumbo | 🚧 |
-| Thumper | Pumbo | 🚧 |
+| Burnout Paradise Remastered | Pumbo | | ✅ |
+| Thumper | Pumbo | | ✅ |
 
 
 # WIP Mods
@@ -121,6 +121,8 @@ Installation instructions:
 | The Ascent | Pumbo | 💡 |
 | The Medium | Pumbo | 💡 |
 | Shadow Warrior Series | Pumbo | 💡 |
+| Somerville | Pumbo | 💡 |
+| Grand Theft Auto IV | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
@@ -142,6 +144,7 @@ Installation instructions:
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
 | Scarlet Nexus | 🚧 |
 | Tales of Arise | 🚧 |
+| Vampyr | 🚧 |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11
 | Little Nightmares III | ⛔ | Doesn't boot in DX11
 
