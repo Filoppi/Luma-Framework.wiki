@@ -143,7 +143,7 @@ Installation instructions:
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
 | Scarlet Nexus | 🚧 |
-| Tales of Arise | 🚧 |
+| Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5) UseUE4TAA = true |
 | Vampyr | 🚧 |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11
 | Little Nightmares III | ⛔ | Doesn't boot in DX11
