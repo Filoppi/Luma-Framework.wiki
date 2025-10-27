@@ -1,5 +1,7 @@
 **Legend**
 
+All of the mods here have HDR added as a baseline, some have additional features.
+
 ✅: Working / Playable (➕ improvements planned)
 
 🚧: Work in progress, needs additional testing, or has issues that will impact graphics/gameplay
