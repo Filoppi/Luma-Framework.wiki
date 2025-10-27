@@ -114,7 +114,6 @@ Installation instructions:
 | Titanfall 2 | Pumbo | 💡 |
 | ABZU | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
-| Life is Strange 2 | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Kingdom Hearts III | Pumbo | 💡 |
 | System  Shock (2023) | Pumbo | 💡 |
