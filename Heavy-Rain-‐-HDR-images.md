@@ -16,7 +16,7 @@ Peak White: 1000-2500 nits<br>
 <img width="100%" height="100%" alt="Heavy Rain 17_10_25 12_58_37 AM" src="https://github.com/user-attachments/assets/e3c7da2e-2100-4eb7-98be-a6353162087a" />
 <img width="100%" height="100%" alt="Heavy Rain 17_10_25 12_58_40 AM" src="https://github.com/user-attachments/assets/1e5803b4-7ce4-4a4d-a0c7-058a9273b780" />
 <img width="100%" height="100%" alt="Heavy Rain 17_10_25 12_59_13 AM" src="https://github.com/user-attachments/assets/8a94788b-1420-4048-85f2-34309b2a70f6" />
-<img width="100%" height="100%"" alt="Heavy Rain 19_10_25 1_16_05 AM" src="https://github.com/user-attachments/assets/2ab99ccf-1fe6-4fd2-b211-ef3abd7bb4f8" />
+<img width="100%" height="100%" alt="Heavy Rain 19_10_25 1_16_05 AM" src="https://github.com/user-attachments/assets/2ab99ccf-1fe6-4fd2-b211-ef3abd7bb4f8" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 2_38_33 AM" src="https://github.com/user-attachments/assets/720a05bd-c4fe-44c6-adff-e4a152df9ef8" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 2_45_01 AM" src="https://github.com/user-attachments/assets/47d847cc-8a44-4c5c-a62f-355f246721fb" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 12_43_26 AM" src="https://github.com/user-attachments/assets/584d8ae2-8e2d-4651-93f2-6b01db868ecb" />
