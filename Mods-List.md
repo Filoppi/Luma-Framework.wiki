@@ -127,7 +127,7 @@ Installation instructions:
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
 
-ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLAA.**
+ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLAA, at the moment in requires DX11 (it might work in UE5 games too).**
 
 ⚠️**HDR Not Implemented Yet**⚠️
 
@@ -144,6 +144,7 @@ Installation instructions:
 | Kao the Kangaroo | 🚧 | r.temporalaa.algorithm 1, in-game AA at least High |
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
+| Stray | ✅ |
 | Scarlet Nexus | 🚧 |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
