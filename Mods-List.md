@@ -161,6 +161,8 @@ Installation instructions:
 * Improves SDR output: the game didn't have any tonemapping, it simply clipped after bloom and color filtering
 * Improves bloom, given its radius reduced with resolution and was next to invisible at 4k
 * Improve emissive surfaces, they now have proper dynamic range, making the game shine
+* Restore original lighting shaders in the DC edition given that some were broken
+* Lower z-fighting by increasing the depth buffer quality
 * Fixes multiple post process effects related to user interface not scaling properly at higher resolutions
 * Improves lens flare effects, and player damage/death post process effects, they were stretched at ultrawide resolutions
 * Adds fog from the Definitive Edition to the Gold Filter restoration mod
@@ -194,6 +196,7 @@ Installation instructions:
 * Adds HDR/SDR tonemapping support
 * Adds ultrawide support
 * Improves film grain (it was really bad)
+* Improves color grading (slightly tweaked to match modern standards, without shifting away from the original look)
 * Adds PumboAutoHDR on pre-recorded cutscenes
 * Fixes the edges of pre-recorded videos playback having an out of place line
 * Expose color grading customization settings
@@ -221,11 +224,35 @@ Installation instructions:
 * Improves quality of many post process effects
 * Includes the crash fix mod to fix the common crashes
 
+## Thumper
+* Fix Ultrawide Vignette being way strong than at 16:9
+* Allow disabling lens distortion
+
+## Burnout Paradise Remastered
+Feature Set:
+* HDR rendering (16 bit, against original 8 bit rendering with no dynamic range) (including the reflections)
+* HDR output, tonemapping and improved SDR output (no more clipping)
+* Fix original grading clipping away shadow and highlights detail due to math errors
+* Improved Bloom
+* Improved Motion Blur quality (48 samples against 16 of the original, reduce accidental jittering), improved Ultrawide support
+* Added a PS2 like Motion Blur (much stronger)
+* Fixed Sun Bloom being stretched in Ultrawide, and fix Sun Bloom not appearing at all if MSAA was enabled
+* Fixed Sun Bloom flickering on and off if things move in front of the camera, now it's blended properly
+* Modernize car headlights/brakes lens coronas
+* Fixed Motion Blur being low intensity and being next to invisible in Ultrawide
+* Fixed Motion Blur not properly applying on car headlights and other transparent elements
+* Tweak tonemapping and lighting to make the game look more HDR
+* Allow disable the strong game color grading, and its commonly present blue/yellow filter
+* Fixed MSAA depth downscale not being done properly, lowering the quality of SSAO, DoF, Particles and Motion Blur
+* Improved particles rendering (they had issues with their additional depth downscale)
+* Improve UI look, given the fire boost effect was very HDR and was all clipped (it's tonemapped too now)
+* Fixed Videos playback being done in the wrong color space (BT.601), causing reds to shift, and added AutoHDR on videos 
+* Improved Ultrawide support by hiding unnecessary UI black bars that reduced the FOV and cropped UI out (this game does weird stuff in UW)
+* Added DoF toggle setting
+
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
-
-
 
 
  
