@@ -148,9 +148,9 @@ Installation instructions:
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
-| Stray | ✅ |
 | Scarlet Nexus | 🚧 |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
+| Stray | ✅ | 
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | Tiny Tina Wonderlands | ✅ |
