@@ -124,6 +124,7 @@ Installation instructions:
 | Shadow Warrior Series | Pumbo | 💡 |
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
+| Evil West | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
