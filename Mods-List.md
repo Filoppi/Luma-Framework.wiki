@@ -45,6 +45,7 @@ Installation instructions:
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 | Burnout Paradise Remastered | Pumbo | | ✅ |
 | Thumper | Pumbo | | ✅ |
+| Lara Croft and the Temple of Osiris | Pumbo | | ✅ |
 
 
 # WIP Mods
@@ -112,7 +113,6 @@ Installation instructions:
 | ABZU | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | Life is Strange 2 | Pumbo | 💡 |
-| Lara Croft and the Temple of Osiris | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Kingdom Hearts III | Pumbo | 💡 |
 | System  Shock (2023) | Pumbo | 💡 |
