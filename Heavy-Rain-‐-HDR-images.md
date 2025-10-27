@@ -13,17 +13,13 @@
 <img width="100%" height="100%" alt="Heavy Rain 17_10_25 12_59_13 AM" src="https://github.com/user-attachments/assets/8a94788b-1420-4048-85f2-34309b2a70f6" />
 <img width="100%" height="100%"" alt="Heavy Rain 19_10_25 1_16_05 AM" src="https://github.com/user-attachments/assets/2ab99ccf-1fe6-4fd2-b211-ef3abd7bb4f8" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 2_38_33 AM" src="https://github.com/user-attachments/assets/720a05bd-c4fe-44c6-adff-e4a152df9ef8" />
-<img width="100%" height="100%" alt="Heavy Rain 19_10_25 2_38_38 AM" src="https://github.com/user-attachments/assets/6a59c07c-4311-4e3c-ad10-6f4db82663a8" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 2_45_01 AM" src="https://github.com/user-attachments/assets/47d847cc-8a44-4c5c-a62f-355f246721fb" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 12_43_26 AM" src="https://github.com/user-attachments/assets/584d8ae2-8e2d-4651-93f2-6b01db868ecb" />
 <img width="100%" height="100%" alt="Heavy Rain 19_10_25 12_46_47 AM" src="https://github.com/user-attachments/assets/36a216a0-491d-43ba-94c0-34098cfa5be0" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_40_01 AM" src="https://github.com/user-attachments/assets/efec361e-ccb6-49e2-8ace-51ef15470f02" />
-<img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_40_23 AM" src="https://github.com/user-attachments/assets/54609bff-d8df-452a-b484-556eeac4861f" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_40_38 AM" src="https://github.com/user-attachments/assets/562a2a8d-63c5-4bf6-b63d-40b79559fa5a" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_40_53 AM" src="https://github.com/user-attachments/assets/236745ab-3af8-437b-bd21-d7bb51909ad3" />
-<img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_41_28 AM" src="https://github.com/user-attachments/assets/e451d12f-c691-44e6-9ac0-fd27e9c2cfc7" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_42_02 AM" src="https://github.com/user-attachments/assets/a04a3b27-cfd9-4e53-b8e2-099123501cf0" />
-<img width="100%" height="100%" alt="Heavy Rain 20_10_25 1_42_12 AM" src="https://github.com/user-attachments/assets/9bab5f43-d7c3-4693-af54-a5cdbff13178" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 2_17_57 AM" src="https://github.com/user-attachments/assets/4105d128-0b51-4a00-a1ba-63743597b994" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 2_18_23 AM" src="https://github.com/user-attachments/assets/f2b89d25-80c6-4a68-b6dd-1420b97994fc" />
 <img width="100%" height="100%" alt="Heavy Rain 20_10_25 2_23_11 AM" src="https://github.com/user-attachments/assets/b3f9771f-5bbc-49ef-9170-e75100b755f7" />
