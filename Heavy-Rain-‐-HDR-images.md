@@ -1,6 +1,8 @@
 Go to mods list for download<br>
 [![Video](https://img.youtube.com/vi/s6LHT5TEBuo/hqdefault.jpg)](https://youtu.be/s6LHT5TEBuo)
 
+Paper White: 80-150<br>
+Peak White: 1000-2500<br>
 <img width="100%" height="100%" alt="Heavy Rain 11_10_25 1_56_47 AM" src="https://github.com/user-attachments/assets/a50c17ee-27f0-4a3b-9bc0-013c93e2774e" />
 <img width="100%" height="100%" alt="Heavy Rain 11_10_25 2_04_54 AM" src="https://github.com/user-attachments/assets/ac89e3b0-6fcf-4aec-95c3-eb67115e8c14" />
 <img width="100%" height="100%" alt="Heavy Rain 12_10_25 1_16_08 AM" src="https://github.com/user-attachments/assets/549ad844-13d1-46a7-ba9c-198ea072d036" />
