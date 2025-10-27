@@ -141,12 +141,15 @@ Installation instructions:
 | Borderlands 3 | ✅ |
 | Code Vein | 🚧 |
 | Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
+| Darksiders 3 | ⛔ |
 | Dead Island 2 | ✅ | Requires -dx11 launch argument |
 | Jedi Fallen Order | 🚧 | 
 | Kao the Kangaroo | 🚧 | r.temporalaa.algorithm 1, in-game AA at least High |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | 🚧 | r.PostProcessAAQuality 3 or in-game AA Medium |
+| Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
+| Raincode | ⛔ |
 | RoboQuest | 🚧 | r.temporalaa.algorithm 1, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
 | Scarlet Nexus | 🚧 |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
