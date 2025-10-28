@@ -137,24 +137,29 @@ Installation instructions:
 
 | Name | Status | Notes |
 |------|--------|-------|
-| Blair Witch | 🚧 | 
+| Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | ✅ |
+| Call of the Sea | ✅ | In game: Global quality "Epic" |
 | Code Vein | 🚧 |
 | Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
 | Darksiders 3 | 🚧 | Seems to not work for under certain circumstances |
 | Dead Island 2 | ✅ | Requires -dx11 launch argument |
 | Dragon Ball Z: Kakarot | ✅ | `r.DefaultFeature.AntiAliasing 2` + in-game TAA, or use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
+| Filament | ✅ | In game: AA "High" or "Very High" |
 | Jedi Fallen Order | ✅ | 
-| Kao the Kangaroo | 🚧 | `r.temporalaa.algorithm 1`, in-game AA at least High |
+| Kao the Kangaroo | ✅ | In-game: AA "High" |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
-| Mutant Year Zero: Road to Eden | 🚧 | `r.PostProcessAAQuality 3` or in-game AA Medium |
+| Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Raincode | ⛔ |
-| RoboQuest | 🚧 | `r.temporalaa.algorithm 1`, in-game TAA at least Medium, requires -dx11, Luma still warns about dx11 while in dx11 mode |
+| RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | 🚧 |
+| Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
+| Spirit of the North | ✅ | In game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
-| Stray | ✅ | 
+| Stray | ✅ | |
+| Submerged Hidden Depths | ✅ | In game: AA "High" |
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | Tiny Tina Wonderlands | ✅ |
