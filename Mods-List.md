@@ -147,6 +147,7 @@ Installation instructions:
 | Dead Island 2 | ✅ | Requires -dx11 launch argument |
 | Dragon Ball Z: Kakarot | ✅ | `r.DefaultFeature.AntiAliasing 2` + in-game TAA, or use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
+| Goat Simulator 3 | ✅ | In-game: High AA |
 | Jedi Fallen Order | ✅ | 
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
