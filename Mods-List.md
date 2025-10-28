@@ -48,7 +48,7 @@ Installation instructions:
 | Burnout Paradise Remastered | Pumbo | | ✅ |
 | Thumper | Pumbo | | ✅ |
 | Lara Croft and the Temple of Osiris | Pumbo | | ✅ |
-| Lego City: Undercover | Pumbo | | 🚧 |
+| Lego City: Undercover | Pumbo | | ✅ |
 
 
 # WIP Mods
