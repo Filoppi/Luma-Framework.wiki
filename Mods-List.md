@@ -125,6 +125,7 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
+| Rime | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest-176/Luma-Unreal_Engine.zip)
