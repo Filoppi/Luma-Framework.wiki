@@ -140,9 +140,9 @@ Installation instructions:
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | ✅ |
 | Call of the Sea | ✅ | In game: Global quality "Epic" |
-| Code Vein | 🚧 |
+| Code Vein | ✅ |
 | Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
-| Darksiders 3 | 🚧 | Seems to not work for under certain circumstances |
+| Darksiders 3 | ✅ | In-game AA Epic |
 | Dead Island 2 | ✅ | Requires -dx11 launch argument |
 | Dragon Ball Z: Kakarot | ✅ | `r.DefaultFeature.AntiAliasing 2` + in-game TAA, or use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
@@ -154,7 +154,7 @@ Installation instructions:
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Raincode | ⛔ |
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
-| Scarlet Nexus | 🚧 |
+| Scarlet Nexus | ✅ |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Spirit of the North | ✅ | In game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
@@ -163,7 +163,7 @@ Installation instructions:
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | Tiny Tina Wonderlands | ✅ |
-| Vampyr | 🚧 |
+| Vampyr | ✅ | In-game AA TXAA 6X|
 
 # Mod Features
 
