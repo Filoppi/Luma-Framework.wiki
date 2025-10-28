@@ -142,7 +142,7 @@ Installation instructions:
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
-| Borderlands 3 | ✅ |
+| Borderlands 3 | 🚧 | Seems to have flickering issues |
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In game: Global quality "Epic" |
 | Code Vein | ✅ | In-game AA Highest|
@@ -170,7 +170,7 @@ Installation instructions:
 | SUCCUBUS  | ✅ |
 | Stray | ✅ | |
 | Submerged Hidden Depths | ✅ | In game: AA "High" |
-| Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
+| Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | Tiny Tina Wonderlands | ✅ |
 | Vampyr | ✅ | In-game AA TXAA 6X|
