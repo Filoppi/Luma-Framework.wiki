@@ -138,6 +138,7 @@ Installation instructions:
 
 | Name | Status | Notes |
 |------|--------|-------|
+| Agony UNRATED  | ✅ |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | ✅ |
 | Breathedge | ✅ |
@@ -161,6 +162,7 @@ Installation instructions:
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Spirit of the North | ✅ | In game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
+| State of Decay 2: Juggernaut Edition | ✅ | |
 | Stray | ✅ | |
 | Submerged Hidden Depths | ✅ | In game: AA "High" |
 | Tales of Arise | 🚧 | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
