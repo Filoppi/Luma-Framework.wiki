@@ -163,6 +163,7 @@ Installation instructions:
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | ✅ |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
+| Song of Nunu | 🚧 | (UE 5.1) Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements.
 | Spirit of the North | ✅ | In game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | Requires High TAA |
 | State of Decay 2: Juggernaut Edition | ✅ | |
