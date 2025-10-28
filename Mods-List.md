@@ -139,6 +139,7 @@ Installation instructions:
 | Name | Status | Notes |
 |------|--------|-------|
 | Agony UNRATED  | ✅ |
+| Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | ✅ |
