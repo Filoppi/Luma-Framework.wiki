@@ -140,6 +140,7 @@ Installation instructions:
 |------|--------|-------|
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | ✅ |
+| Breathedge | ✅ |
 | Call of the Sea | ✅ | In game: Global quality "Epic" |
 | Code Vein | ✅ | In-game AA Highest|
 | Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
