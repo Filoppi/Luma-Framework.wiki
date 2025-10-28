@@ -146,6 +146,7 @@ Installation instructions:
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In game: Global quality "Epic" |
 | Code Vein | ✅ | In-game AA Highest|
+| Coral Island | ✅ |
 | Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
 | Darksiders 3 | ✅ | In-game AA Epic |
 | Dead Island 2 | ✅ | Requires -dx11 launch argument |
