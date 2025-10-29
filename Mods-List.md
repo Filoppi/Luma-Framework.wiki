@@ -276,6 +276,11 @@ Feature Set:
 * Improved Ultrawide support by hiding unnecessary UI black bars that reduced the FOV and cropped UI out (this game does weird stuff in UW)
 * Added DoF toggle setting
 
+## Thief (2014)
+* HDR rendering and tonemapping
+* Improved SDR tonemapping
+* Improved sun shafts quality
+
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
