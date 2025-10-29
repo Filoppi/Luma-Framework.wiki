@@ -178,6 +178,7 @@ Installation instructions:
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
+| The Gunk  | ✅ |
 | Tiny Tina Wonderlands | ✅ |
 | Vampyr | ✅ | In-game AA TXAA 6X |
 
