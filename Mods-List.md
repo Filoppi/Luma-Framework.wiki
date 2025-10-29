@@ -138,6 +138,7 @@ Installation instructions:
 
 | Name | Status | Notes |
 |------|--------|-------|
+| Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
 | Agony UNRATED  | ✅ |
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
