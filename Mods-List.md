@@ -140,43 +140,45 @@ Installation instructions:
 |------|--------|-------|
 | Agony UNRATED  | ✅ |
 | Ashen | ✅ |
-| Abiotic Factor  | ✅ | DX11
+| Abiotic Factor  | ✅ | DX11 |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
 | Breathedge | ✅ |
-| Call of the Sea | ✅ | In game: Global quality "Epic" |
-| Code Vein | ✅ | In-game AA Highest|
+| Call of the Sea | ✅ | In-game: Global quality "Epic" |
+| Code Vein | ✅ | In-game AA Highest |
 | Coral Island | ✅ |
-| Crash Bandicoot 4: It's About Time | ✅ | Requires at least Medium (2x) Antialiasing Quality |
-| Darksiders 3 | ✅ | In-game AA Epic |
+| Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
+| Darksiders 3 | ✅ | In-game: AA Epic |
 | DESOLATE  | ✅ |
 | Devil's Hunt  | ✅ |
-| Dead Island 2 | ✅ | Requires -dx11 launch argument |
-| Dragon Ball Z: Kakarot | ✅ | `r.DefaultFeature.AntiAliasing 2` + in-game TAA, or use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
+| Dead Island 2 | ✅ | Requires `-dx11` launch argument |
+| Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
 | Goat Simulator 3 | ✅ | In-game: High AA |
+| It Takes Two | 🚧 | Only works on the title screen sequence |
 | Jedi Fallen Order | ✅ | 
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
-| Little Nightmares  | ✅ |
+| Little Nightmares | ✅ |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
+| Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | ✅ |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Song of Nunu | 🚧 | (UE 5.1) Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements.
-| Spirit of the North | ✅ | In game: Graphics Quality "Ultra" |
-| Spyro Reignited Trilogy | ✅ | Requires High TAA |
-| State of Decay 2: Juggernaut Edition | ✅ | |
+| Spirit of the North | ✅ | In-game: Graphics Quality "Ultra" |
+| Spyro Reignited Trilogy | ✅ | In-game: High TAA |
+| State of Decay 2: Juggernaut Edition | ✅ |
 | SUCCUBUS  | ✅ |
-| Stray | ✅ | |
-| Submerged Hidden Depths | ✅ | In game: AA "High" |
+| Stray | ✅ |
+| Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | Tiny Tina Wonderlands | ✅ |
-| Vampyr | ✅ | In-game AA TXAA 6X|
+| Vampyr | ✅ | In-game AA TXAA 6X |
 
 # Mod Features
 
