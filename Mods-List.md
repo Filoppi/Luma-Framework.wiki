@@ -147,6 +147,7 @@ Installation instructions:
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
 | Code Vein | ✅ | In-game AA Highest |
 | Coral Island | ✅ |
+| Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
 | Darksiders 3 | ✅ | In-game: AA Epic |
 | DESOLATE  | ✅ |
