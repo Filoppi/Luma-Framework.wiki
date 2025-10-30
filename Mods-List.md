@@ -138,7 +138,7 @@ Installation instructions:
 
 | Name | Status | Notes |
 |------|--------|-------|
-| Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
+| Ace Combat 7 | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Agony UNRATED  | ✅ |
 | Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Ashen | ✅ |
@@ -159,6 +159,7 @@ Installation instructions:
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
 | Goat Simulator 3 | ✅ | In-game: High AA |
+| Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | It Takes Two | 🚧 | Only works on the title screen sequence |
 | Jedi Fallen Order | ✅ | 
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
@@ -170,7 +171,7 @@ Installation instructions:
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
-| Scarlet Nexus | ✅ |
+| Scarlet Nexus | ✅ | In-game: AA "TXAA" |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Song of Nunu | 🚧 | (UE 5.1) Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements.
 | Spirit of the North | ✅ | In-game: Graphics Quality "Ultra" |
