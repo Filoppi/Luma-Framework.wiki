@@ -155,6 +155,7 @@ Installation instructions:
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
 | Darksiders 3 | ✅ | In-game: AA Epic |
 | DESOLATE  | ✅ |
+| Destroy All Humans! – Clone Carnage | ⛔ |
 | Devil's Hunt  | ✅ |
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument |
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
