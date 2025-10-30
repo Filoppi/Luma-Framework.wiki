@@ -178,7 +178,7 @@ Installation instructions:
 | State of Decay 2: Juggernaut Edition | ✅ |
 | SUCCUBUS  | ✅ |
 | Stray | ✅ |
-| Styx: Shards of Darkness | ✅ | Engine.ini [SystemSettings] r.DefaultFeature.AntiAliasing=2 r.PostProcessAAQuality=4 |
+| Styx: Shards of Darkness | ✅ | Engine.ini <img width="241" height="61" alt="image" src="https://github.com/user-attachments/assets/52546ac1-c969-41b6-ac5b-7ffe5605c96e" /> |
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |
