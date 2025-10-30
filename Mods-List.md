@@ -140,8 +140,12 @@ Installation instructions:
 |------|--------|-------|
 | Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
 | Agony UNRATED  | ✅ |
+| Ancestors Legacy  | ✅ | modify Engine.ini [SystemSettings]
+r.DefaultFeature.AntiAliasing=2
+r.PostProcessAAQuality=4
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
+| Alchemy Garden | ✅ |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
 | Breathedge | ✅ |
@@ -176,8 +180,12 @@ Installation instructions:
 | State of Decay 2: Juggernaut Edition | ✅ |
 | SUCCUBUS  | ✅ |
 | Stray | ✅ |
+| Styx: Shards of Darkness | ✅ | Engine.ini [SystemSettings]
+r.DefaultFeature.AntiAliasing=2
+r.PostProcessAAQuality=4
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
+| Tell Me Why | ✅ |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | The Gunk  | ✅ |
 | Tiny Tina Wonderlands | ✅ |
