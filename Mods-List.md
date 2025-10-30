@@ -148,6 +148,7 @@ Installation instructions:
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
+| The Awesome Adventures of Captain Spirit | ✅ |
 | Code Vein | ✅ | In-game: AA Highest |
 | Coral Island | ✅ |
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
@@ -170,6 +171,7 @@ Installation instructions:
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
+| Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
