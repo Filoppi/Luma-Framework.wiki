@@ -140,7 +140,7 @@ Installation instructions:
 |------|--------|-------|
 | Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
 | Agony UNRATED  | ✅ |
-| Ancestors Legacy  | ✅ | modify Engine.ini <img width="241" height="61" alt="image" src="https://github.com/user-attachments/assets/1a185386-bfbd-47f1-a0d6-2ce17b0d2f7c" /> |
+| Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
 | Alchemy Garden | ✅ |
@@ -148,7 +148,7 @@ Installation instructions:
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
-| Code Vein | ✅ | In-game AA Highest |
+| Code Vein | ✅ | In-game: AA Highest |
 | Coral Island | ✅ |
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
@@ -178,14 +178,14 @@ Installation instructions:
 | State of Decay 2: Juggernaut Edition | ✅ |
 | SUCCUBUS  | ✅ |
 | Stray | ✅ |
-| Styx: Shards of Darkness | ✅ | modify Engine.ini <img width="241" height="61" alt="image" src="https://github.com/user-attachments/assets/52546ac1-c969-41b6-ac5b-7ffe5605c96e" /> |
+| Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | The Gunk  | ✅ |
 | Tiny Tina Wonderlands | ✅ |
-| Vampyr | ✅ | In-game AA TXAA 6X |
+| Vampyr | ✅ | In-game: AA TXAA 6X |
 
 # Mod Features
 
