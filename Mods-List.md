@@ -140,7 +140,7 @@ Installation instructions:
 |------|--------|-------|
 | Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
 | Agony UNRATED  | ✅ |
-| Ancestors Legacy  | ✅ | modify Engine.ini [SystemSettings]r.DefaultFeature.AntiAliasing=2r.PostProcessAAQuality=4 |
+| Ancestors Legacy  | ✅ | modify Engine.ini [SystemSettings] r.DefaultFeature.AntiAliasing=2 r.PostProcessAAQuality=4 |
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
 | Alchemy Garden | ✅ |
@@ -178,7 +178,7 @@ Installation instructions:
 | State of Decay 2: Juggernaut Edition | ✅ |
 | SUCCUBUS  | ✅ |
 | Stray | ✅ |
-| Styx: Shards of Darkness | ✅ | Engine.ini [SystemSettings]r.DefaultFeature.AntiAliasing=2r.PostProcessAAQuality=4 |
+| Styx: Shards of Darkness | ✅ | Engine.ini [SystemSettings] r.DefaultFeature.AntiAliasing=2 r.PostProcessAAQuality=4 |
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |
