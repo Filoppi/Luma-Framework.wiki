@@ -140,7 +140,7 @@ Installation instructions:
 |------|--------|-------|
 | Ace Combat 7 | ✅ | https://github.com/Filoppi/Luma-Framework/issues/22#issuecomment-3462413346 |
 | Agony UNRATED  | ✅ |
-| Ancestors Legacy  | ✅ | modify Engine.ini [SystemSettings] r.DefaultFeature.AntiAliasing=2 r.PostProcessAAQuality=4 |
+| Ancestors Legacy  | ✅ | modify Engine.ini <img width="241" height="61" alt="image" src="https://github.com/user-attachments/assets/1a185386-bfbd-47f1-a0d6-2ce17b0d2f7c" /> |
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
 | Alchemy Garden | ✅ |
