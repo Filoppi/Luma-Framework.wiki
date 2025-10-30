@@ -45,10 +45,10 @@ Installation instructions:
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
-| Burnout Paradise Remastered | Pumbo | | ✅ |
-| Thumper | Pumbo | | ✅ |
-| Lara Croft and the Temple of Osiris | Pumbo | | ✅ |
-| Lego City: Undercover | Pumbo | | ✅ |
+| Burnout Paradise Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Burnout_Paradise-x32.zip) | ✅ |
+| Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Thumper.zip) | ✅ |
+| Lara Croft and the Temple of Osiris | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ |
+| Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Lego_City_Undercover.zip) | ✅ |
 
 
 # WIP Mods
