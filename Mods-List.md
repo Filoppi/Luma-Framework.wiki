@@ -276,13 +276,12 @@ Installation instructions:
 * Allow disabling lens distortion
 
 ## Burnout Paradise Remastered
-Feature Set:
 * HDR rendering (16 bit, against original 8 bit rendering with no dynamic range) (including the reflections)
 * HDR output, tonemapping and improved SDR output (no more clipping)
 * Fix original grading clipping away shadow and highlights detail due to math errors
 * Improved Bloom
 * Improved Motion Blur quality (48 samples against 16 of the original, reduce accidental jittering), improved Ultrawide support
-* Added a PS2 like Motion Blur (much stronger)
+* Added PS2 inspired strong Motion Blur (vanilla one was very weak due to the effect being expensive, now 60fps feels super smooth, and cars feel properly fast)
 * Fixed Sun Bloom being stretched in Ultrawide, and fix Sun Bloom not appearing at all if MSAA was enabled
 * Fixed Sun Bloom flickering on and off if things move in front of the camera, now it's blended properly
 * Modernize car headlights/brakes lens coronas
