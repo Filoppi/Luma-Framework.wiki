@@ -1,4 +1,3 @@
-as
 
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_06-38-36_717" src="https://github.com/user-attachments/assets/1120d5f0-15b0-48f3-9eb8-189efa6f74f3" />
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_20-49-06_271" src="https://github.com/user-attachments/assets/72a47b12-c797-48c8-945f-3ce069e7a48d" />
