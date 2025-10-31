@@ -144,8 +144,10 @@ Installation instructions:
 | Ashen | ✅ |
 | Abiotic Factor  | ✅ | DX11 |
 | Alchemy Garden | ✅ |
+| Biomutant | ✅ | In-game: AA "High" or "Max" |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
+| Bramble: The Mountain King | 🚧 | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
 | The Awesome Adventures of Captain Spirit | ✅ |
@@ -158,10 +160,12 @@ Installation instructions:
 | Destroy All Humans! – Clone Carnage | ⛔ |
 | Devil's Hunt  | ✅ |
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument |
+| Die Young | ✅ | In-game: TAA "High" or "Epic" |
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
 | Goat Simulator 3 | ✅ | In-game: High AA |
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
 | It Takes Two | 🚧 | Only works on the title screen sequence |
 | Jedi Fallen Order | ✅ | 
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
