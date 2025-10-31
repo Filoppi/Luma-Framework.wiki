@@ -139,12 +139,13 @@ Installation instructions:
 | Name | Status | Notes |
 |------|--------|-------|
 | Abiotic Factor  | ✅ | DX11 |
+| Abzu | ⛔ |
 | Ace Combat 7: Skies Unknown | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Agony UNRATED  | ✅ |
 | Alchemy Garden | ✅ |
 | Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Ashen | ✅ |
-| The Awesome Adventures of Captain Spirit | ✅ |
+| Aven Colony | ⛔ |
 | Biomutant | ✅ | In-game: AA "High" or "Max" |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
 | Borderlands 3 | 🚧 | Seems to have flickering issues |
@@ -155,7 +156,10 @@ Installation instructions:
 | Coral Island | ✅ |
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
+| Close to the Sun | ✅ | In-game: AA  4X |
 | Darksiders 3 | ✅ | In-game: AA Epic |
+| Daemon x Machina | ⛔ |
+| Days Gone | ⛔ |
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument |
 | DESOLATE  | ✅ |
 | Destroy All Humans! – Clone Carnage | ⛔ |
@@ -165,23 +169,29 @@ Installation instructions:
 | Filament | ✅ | In game: AA "High" or "Very High" |
 | Goat Simulator 3 | ✅ | In-game: High AA |
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
-| The Gunk  | ✅ |
 | Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
 | It Takes Two | 🚧 | Only works on the title screen sequence |
+| Just Die Already | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
+| Kid A Mnesia Exhibition  | ✅ |
+| Layers of Fear 2  | ✅ |
 | Life is Strange: True Colors | ✅ | DX11 |
 | Little Nightmares | ✅ |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
-| The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
+| Maneater | ✅ |
+| Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
+| Relicta | ✅ |
+| RUINER | ✅ |
 | Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
+| Shenmue3 | ✅ |
 | Song of Nunu | 🚧 | (UE 5.1) Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements.
 | Spirit of the North | ✅ | In-game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | In-game: High TAA |
@@ -191,8 +201,13 @@ Installation instructions:
 | Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | SUCCUBUS  | ✅ |
+| Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |
+| The Awesome Adventures of Captain Spirit | ✅ |
+| The Gunk  | ✅ |
+| The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
+| The Vanishing Ethan Carter Redux | ⛔ |
 | Tiny Tina Wonderlands | ✅ |
 | Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Vampyr | ✅ | In-game: AA TXAA 6X |
