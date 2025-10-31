@@ -12,7 +12,7 @@ Paper White: 80-150 nits<br>
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_05-28-29" src="https://github.com/user-attachments/assets/ee313611-02b4-451b-b08e-4f68ce0e24e3" />
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_16-34-52_589" src="https://github.com/user-attachments/assets/4c6f80cc-cb7c-465a-9f8b-b165731eaf51" />
 
-Comparisons (vanilla SDR left, Luma HDR right)<br>
+Comparisons (vanilla SDR left, Luma HDR right):<br>
 
 <img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 04-04-50" src="https://github.com/user-attachments/assets/4834a30a-1be3-46ac-8927-
 50d83bc2822c" />
