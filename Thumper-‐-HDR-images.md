@@ -1,8 +1,6 @@
 Go to mods list for download<br>
 [![Video](https://img.youtube.com/vi/vXjA07NfNVA/hqdefault.jpg)](https://www.youtube.com/watch?v=vXjA07NfNVA)
 
-Paper White: 80-150 nits<br>
-
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_06-38-36_717" src="https://github.com/user-attachments/assets/1120d5f0-15b0-48f3-9eb8-189efa6f74f3" />
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_20-49-06_271" src="https://github.com/user-attachments/assets/72a47b12-c797-48c8-945f-3ce069e7a48d" />
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_16-34-54_221" src="https://github.com/user-attachments/assets/4aaf2369-172d-434a-83d1-43622d7cd16a" />
@@ -13,9 +11,7 @@ Paper White: 80-150 nits<br>
 <img width="100%" height="100%" alt="THUMPER_win8_2025-10-26_16-34-52_589" src="https://github.com/user-attachments/assets/4c6f80cc-cb7c-465a-9f8b-b165731eaf51" />
 
 Comparisons (vanilla SDR left, Luma HDR right):<br>
-
-<img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 04-04-50" src="https://github.com/user-attachments/assets/4834a30a-1be3-46ac-8927-
-50d83bc2822c" />
+<img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 04-04-50" src="https://github.com/user-attachments/assets/b77489fb-d72a-4d61-9e23-ef283ee77dc7" />
 <img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 03-58-44" src="https://github.com/user-attachments/assets/54f698cd-498b-4057-96b0-0d99662543cf" />
 <img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 03-58-30" src="https://github.com/user-attachments/assets/131a5c5e-51f4-472d-ab3b-14997a9e52fe" />
 <img width="100%" height="100%" alt="THUMPER_win8 2025-10-31 03-51-56" src="https://github.com/user-attachments/assets/6320596a-9bc0-44bb-aa3e-a29c024f6e4d" />
