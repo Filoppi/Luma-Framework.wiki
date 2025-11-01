@@ -163,7 +163,7 @@ Installation instructions:
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |
 | Destroy All Humans! – Clone Carnage | ⛔ |
-| Devil's Hunt  | ✅ |
+| Devil's Hunt  | ✅ |  | 4.21.1.0
 | Die Young | ✅ | In-game: TAA "High" or "Epic" |
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
 | Filament | ✅ | In game: AA "High" or "Very High" |
@@ -180,7 +180,7 @@ Installation instructions:
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
 | Maneater | ✅ |  | 4.25.0.0
-| Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |  4.25.0.0
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
