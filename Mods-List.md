@@ -176,6 +176,7 @@ Installation instructions:
 | Kid A Mnesia Exhibition  | ✅ |  | 4.26.2.0
 | Layers of Fear 2  | ✅ |
 | Life is Strange: True Colors | ✅ | DX11 |
+| Life is Strange: 2 | ✅ |   | 4.16.3.0
 | Little Nightmares | ✅ |   | 4.13.1.0
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
