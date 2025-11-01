@@ -185,13 +185,13 @@ Installation instructions:
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
-| Relicta | ✅ |
+| Relicta | ✅ |  | 4.25.0.0
 | RUINER | ✅ |
-| Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
-| Shenmue3 | ✅ |
+| Shenmue3 | ✅ |  | 4.20.3.0
 | Song of Nunu | 🚧 | (UE 5.1) Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements.
 | Spirit of the North | ✅ | In-game: Graphics Quality "Ultra" |
 | Spyro Reignited Trilogy | ✅ | In-game: High TAA |
