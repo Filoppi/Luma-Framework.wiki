@@ -207,7 +207,7 @@ Installation instructions:
 | The Awesome Adventures of Captain Spirit | ✅ |
 | The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
-| The Vanishing Ethan Carter Redux | ⛔ | 4.8.0.0
+| The Vanishing Ethan Carter Redux | ⛔ |   | 4.8.0.0
 | Tiny Tina Wonderlands | ✅ |
 | Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Vampyr | ✅ | In-game: AA TXAA 6X |
