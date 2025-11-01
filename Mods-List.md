@@ -143,7 +143,7 @@ Installation instructions:
 | Ace Combat 7: Skies Unknown | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Agony UNRATED  | ✅ |   | 4.17.2.0
 | Alchemy Garden | ✅ |   | 4.27.2.0
-| Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
 | Ashen | ✅ |
 | Aven Colony | ⛔ |   | 4.16.2.0
 | Biomutant | ✅ | In-game: AA "High" or "Max" |
@@ -159,10 +159,10 @@ Installation instructions:
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
 | Darksiders 3 | ✅ | In-game: AA Epic |
 | Daemon x Machina | ⛔ |   | 4.20.3.0
-| Days Gone | ⛔ |
+| Days Gone | ⛔ | 4.10.1.0
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |
-| Destroy All Humans! – Clone Carnage | ⛔ |
+| Destroy All Humans! – Clone Carnage | ⛔ |   | 4.22.3.0
 | Devil's Hunt  | ✅ |  | 4.21.1.0
 | Die Young | ✅ | In-game: TAA "High" or "Epic" |
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
