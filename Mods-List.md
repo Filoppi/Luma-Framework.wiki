@@ -141,8 +141,8 @@ Installation instructions:
 | Abiotic Factor  | ✅ | DX11 | 5.4.4.0
 | Abzu | ⛔ |  |4.12.5.0
 | Ace Combat 7: Skies Unknown | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
-| Agony UNRATED  | ✅ |4.17.2.0
-| Alchemy Garden | ✅ |
+| Agony UNRATED  | ✅ |  |4.17.2.0
+| Alchemy Garden | ✅ |  | 4.27.2.0
 | Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Ashen | ✅ |
 | Aven Colony | ⛔ |4.16.2.0
