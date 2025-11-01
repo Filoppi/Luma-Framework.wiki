@@ -204,12 +204,12 @@ Installation instructions:
 | Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |   | 4.20.3.0
-| The Awesome Adventures of Captain Spirit | ✅ |
+| The Awesome Adventures of Captain Spirit | ✅ |   | 4.16.3.0
 | The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | The Vanishing Ethan Carter Redux | ⛔ |   | 4.8.0.0
 | Tiny Tina Wonderlands | ✅ |
-| Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
 | Vampyr | ✅ | In-game: AA TXAA 6X |
 | Warhammer 40,000: Boltgun | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Weird West | ✅ |
