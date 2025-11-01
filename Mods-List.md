@@ -198,12 +198,12 @@ Installation instructions:
 | Star Wars Jedi: Fallen Order | ✅ | 
 | State of Decay 2: Juggernaut Edition | ✅ |
 | Stray | ✅ |
-| Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
-| SUCCUBUS  | ✅ |
+| SUCCUBUS  | ✅ |   | 4.24.2.0
 | Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
-| Tell Me Why | ✅ |
+| Tell Me Why | ✅ |   | 4.20.3.0
 | The Awesome Adventures of Captain Spirit | ✅ |
 | The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
