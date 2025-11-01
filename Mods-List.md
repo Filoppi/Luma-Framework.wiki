@@ -130,7 +130,7 @@ Installation instructions:
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/download/latest/download/Luma-Unreal_Engine.zip)
 
-ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLAA, at the moment in requires DX11 (it might work in UE5 games too).**
+ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, at the moment in requires DX11 (it might work in UE5 games too).**
 
 ⚠️**HDR Not Implemented Yet**⚠️
 
@@ -234,7 +234,7 @@ Installation instructions:
 * The UI scaling fix is integrated in the mod, and is customizable with a slider to have UI of your preferred size
 
 ## Mafia III
-* Upcoming: DLSS Super Resolution
+* Upcoming: DLSS Super Resolution + FSR
 * Fixes Yellow LUTs (LUT average color can be removed from the scene, restoring the original scene color)
 * Fixes Ugly LUTs (LUT intensity slider and LUT levels correction)
 * Fixes Bad tonemapping with hue distortions (Uncharted 2) gone
