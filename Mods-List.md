@@ -158,9 +158,9 @@ Installation instructions:
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
 | Close to the Sun | ✅ | In-game: AA  4X |
 | Darksiders 3 | ✅ | In-game: AA Epic |
-| Daemon x Machina | ⛔ |
+| Daemon x Machina | ⛔ |   | 4.20.3.0
 | Days Gone | ⛔ |
-| Dead Island 2 | ✅ | Requires `-dx11` launch argument |
+| Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |
 | Destroy All Humans! – Clone Carnage | ⛔ |
 | Devil's Hunt  | ✅ |
