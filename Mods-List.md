@@ -177,7 +177,7 @@ Installation instructions:
 | Kholat | ⛔ |   | 4.7.5.3
 | Kid A Mnesia Exhibition  | ✅ |  | 4.26.2.0
 | KINGDOM HEARTS III + Re Mind (DLC) | ⛔ | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17
-| Layers of Fear 2  | ✅ |
+| Layers of Fear 2  | ✅ |   | 4.21.2.0
 | Life is Strange: True Colors | ✅ | DX11 |
 | Life is Strange: 2 | ✅ |   | 4.16.3.0
 | Little Nightmares | ✅ |   | 4.13.1.0
