@@ -139,7 +139,7 @@ Installation instructions:
 | Name | Status | Notes | UE version |
 |------|--------|-------|-------|
 | Abiotic Factor  | ✅ | DX11 |
-| Abzu | ⛔ | 4.12.5.0 |
+| Abzu | ⛔ |  |4.12.5.0
 | Ace Combat 7: Skies Unknown | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Agony UNRATED  | ✅ |
 | Alchemy Garden | ✅ |
