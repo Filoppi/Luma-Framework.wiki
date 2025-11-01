@@ -246,13 +246,13 @@ Installation instructions:
 * Upcoming: DLSS Super Resolution + FSR
 * Fixes Yellow LUTs (LUT average color can be removed from the scene, restoring the original scene color)
 * Fixes Ugly LUTs (LUT intensity slider and LUT levels correction)
-* Fixes Bad tonemapping with hue distortions (Uncharted 2) gone
-* Fixes Bad TAA gone (DLSS) (WIP, looking amazing so far)
-* Fixes Blur and no sharpening gone (I've added AMD's RCAS, done before the UI)
-* Fixes Forced chromatic abortion gone (toggle)
-* Fixes Forced dithering gone (toggle)
-* Fixes Forced vignette gone (WIP, doesn't work in cars yet)
-* Fixes Forced FXAA gone (toggle)
+* Fixes Bad tonemapping with hue distortions (Uncharted 2)
+* Fixes Bad TAA (DLSS) (WIP, looking amazing so far)
+* Fixes Blur and no sharpening (I've added AMD's RCAS, done before the UI)
+* Fixes Forced chromatic abortion (toggle)
+* Fixes Forced dithering (toggle)
+* Fixes Forced vignette (WIP, doesn't work in cars yet)
+* Fixes Forced FXAA (toggle)
 * Fixes Film Grain and Dithering raising the black floor
 * Fixes Game enforcing 60Hz in FSE
 * Adds Hide gameplay UI toggle (hides all UI, including the pause menu so you need to disable the setting manually atm, immersive)
