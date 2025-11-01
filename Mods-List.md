@@ -171,9 +171,9 @@ Installation instructions:
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
 | It Takes Two | 🚧 | Only works on the title screen sequence |
-| Just Die Already | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
+| Just Die Already | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
-| Kid A Mnesia Exhibition  | ✅ |
+| Kid A Mnesia Exhibition  | ✅ |  | 4.26.2.0
 | Layers of Fear 2  | ✅ |
 | Life is Strange: True Colors | ✅ | DX11 |
 | Little Nightmares | ✅ |
