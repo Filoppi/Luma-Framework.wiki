@@ -200,6 +200,7 @@ Installation instructions:
 | Spyro Reignited Trilogy | ✅ | In-game: High TAA |
 | Star Wars Jedi: Fallen Order | ✅ | 
 | State of Decay 2: Juggernaut Edition | ✅ |   | 4.13.2.0
+| Steel Rats | ✅ |  | 4.19.2.0
 | Stray | ✅ |
 | Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
