@@ -179,7 +179,7 @@ Installation instructions:
 | Little Nightmares | ✅ |
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
-| Maneater | ✅ |
+| Maneater | ✅ |  | 4.25.0.0
 | Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
