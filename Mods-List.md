@@ -156,6 +156,7 @@ Installation instructions:
 | Coral Island | ✅ |   | 4.27.7.0
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
+| Clash: Artifacts of Chaos | ✅ | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
 | Darksiders 3 | ✅ | In-game: AA Epic | 4.19.2.0
 | Daemon x Machina | ⛔ |   | 4.20.3.0
@@ -182,6 +183,7 @@ Installation instructions:
 | Life is Strange: 2 | ✅ |   | 4.16.3.0
 | Little Nightmares | ✅ |   | 4.13.1.0
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 |
+| Master Detective Archives: RAIN CODE Plus | ✅ | In-game: AA quality "High", resolution slider at max | 
 | Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
 | Maneater | ✅ |  | 4.25.0.0
 | Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |  4.25.0.0
@@ -189,7 +191,6 @@ Installation instructions:
 | Pathless | ✅ |
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
-| Raincode | ⛔ |
 | Redeemer | ✅ |  | 4.19.0.0
 | Relicta | ✅ |  | 4.25.0.0
 | Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
