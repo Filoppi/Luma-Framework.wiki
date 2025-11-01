@@ -159,7 +159,7 @@ Installation instructions:
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
 | Darksiders 3 | ✅ | In-game: AA Epic |
 | Daemon x Machina | ⛔ |   | 4.20.3.0
-| Days Gone | ⛔ | 4.10.1.0
+| Days Gone | ⛔ |   | 4.10.1.0
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |
 | Destroy All Humans! – Clone Carnage | ⛔ |   | 4.22.3.0
