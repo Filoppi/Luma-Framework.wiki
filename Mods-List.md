@@ -201,13 +201,13 @@ Installation instructions:
 | Styx: Shards of Darkness | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Submerged Hidden Depths | ✅ | In-game: AA "High" |
 | SUCCUBUS  | ✅ |
-| Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |
+| Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |
 | The Awesome Adventures of Captain Spirit | ✅ |
-| The Gunk  | ✅ |
+| The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
-| The Vanishing Ethan Carter Redux | ⛔ |
+| The Vanishing Ethan Carter Redux | ⛔ | 4.8.0.0
 | Tiny Tina Wonderlands | ✅ |
 | Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Vampyr | ✅ | In-game: AA TXAA 6X |
