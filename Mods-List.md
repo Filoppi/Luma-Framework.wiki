@@ -173,6 +173,7 @@ Installation instructions:
 | It Takes Two | 🚧 | Only works on the title screen sequence |
 | Just Die Already | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
+| Kholat | ⛔ |   | 4.7.5.3
 | Kid A Mnesia Exhibition  | ✅ |  | 4.26.2.0
 | Layers of Fear 2  | ✅ |
 | Life is Strange: True Colors | ✅ | DX11 |
