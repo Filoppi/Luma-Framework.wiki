@@ -157,7 +157,7 @@ Installation instructions:
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
-| Darksiders 3 | ✅ | In-game: AA Epic |  | 4.19.2.0
+| Darksiders 3 | ✅ | In-game: AA Epic | 4.19.2.0
 | Daemon x Machina | ⛔ |   | 4.20.3.0
 | Days Gone | ⛔ |   | 4.10.1.0
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
