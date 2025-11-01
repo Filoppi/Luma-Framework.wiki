@@ -136,8 +136,8 @@ Installation instructions:
 
 💻 Setting changes listed in Notes may require 3rd party tool such as UUU or UE4SS to activate console; or change/add to Engine.ini  
 
-| Name | Status | Notes |
-|------|--------|-------|
+| Name | Status | Notes | UE version |
+|------|--------|-------|-------|
 | Abiotic Factor  | ✅ | DX11 |
 | Abzu | ⛔ |
 | Ace Combat 7: Skies Unknown | ✅ | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
