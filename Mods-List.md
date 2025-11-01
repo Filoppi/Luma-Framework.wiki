@@ -187,10 +187,11 @@ Installation instructions:
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 |
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) |
 | Raincode | ⛔ |
+| Redeemer | ✅ |  | 4.19.0.0
 | Relicta | ✅ |  | 4.25.0.0
-| RUINER | ✅ |  | 4.23.0.0
 | Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
 | RoboQuest | ✅ | In-game: TAA, Quality "3" |
+| RUINER | ✅ |  | 4.23.0.0
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" |
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |  | 4.20.3.0
