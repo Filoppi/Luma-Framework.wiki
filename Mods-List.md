@@ -153,7 +153,7 @@ Installation instructions:
 | Breathedge | ✅ |   | 4.27.2.0
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
 | Code Vein | ✅ | In-game: AA Highest |
-| Coral Island | ✅ |
+| Coral Island | ✅ |   | 4.27.7.0
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality |
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
