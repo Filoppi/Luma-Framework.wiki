@@ -145,10 +145,10 @@ Installation instructions:
 | Alchemy Garden | ✅ |
 | Ancestors Legacy | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
 | Ashen | ✅ |
-| Aven Colony | ⛔ |
+| Aven Colony | ⛔ |4.16.2.0
 | Biomutant | ✅ | In-game: AA "High" or "Max" |
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
-| Borderlands 3 | 🚧 | Seems to have flickering issues |
+| Borderlands 3 | 🚧 | Seems to have flickering issues | 4.20.3.0
 | Bramble: The Mountain King | 🚧 | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
 | Breathedge | ✅ |
 | Call of the Sea | ✅ | In-game: Global quality "Epic" |
