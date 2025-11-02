@@ -216,7 +216,7 @@ Installation instructions:
 | The Awesome Adventures of Captain Spirit | ✅ |   | 4.16.3.0
 | The Dark Pictures Anthology: Man of Medan | ✅ |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0
 | The Gunk  | ✅ |  | 4.26.2.0
-| The Outer Worlds: Spacer's Choice Edition |  | Doesn't boot in DX11 |
+| The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | The Vanishing Ethan Carter Redux | ⛔ |   | 4.8.0.0
 | Tiny Tina Wonderlands | ✅ |
 | Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
