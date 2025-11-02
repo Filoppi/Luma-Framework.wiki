@@ -47,7 +47,7 @@ Installation instructions:
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ |
-| Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
+| Alfred Hitchcock – Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | 
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 
 
