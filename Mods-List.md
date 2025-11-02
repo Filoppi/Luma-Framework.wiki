@@ -214,6 +214,7 @@ Installation instructions:
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |   | 4.20.3.0
 | The Awesome Adventures of Captain Spirit | ✅ |   | 4.16.3.0
+| The Dark Pictures Anthology: Man of Medan | ⛔ |   | 4.26.2.0
 | The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 |
 | The Vanishing Ethan Carter Redux | ⛔ |   | 4.8.0.0
