@@ -167,7 +167,7 @@ Installation instructions:
 | Devil's Hunt  | ✅ |  | 4.21.1.0
 | Die Young | ✅ | In-game: TAA "High" or "Epic" |
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version |
-| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`</details> | 4.15
+| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
 | Filament | ✅ | In game: AA "High" or "Very High" |
 | Goat Simulator 3 | ✅ | In-game: High AA |
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |
