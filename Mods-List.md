@@ -159,7 +159,7 @@ Installation instructions:
 | Clash: Artifacts of Chaos | ✅ | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
 | Darksiders 3 | ✅ | In-game: AA Epic | 4.19.2.0
-| Daemon x Machina | ⛔ |   | 4.20.3.0
+| Daemon x Machina | ⛔ | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0
 | Days Gone | ⛔ |   | 4.10.1.0
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |   | 4.25.4.0
