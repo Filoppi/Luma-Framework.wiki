@@ -74,7 +74,7 @@ Installation instructions:
 | Mafia II | Pumbo | 🚧 |
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
-| Mirror's Edge Catalyst | Musa | 💡 |
+| Mirror's Edge Catalyst | Musa | 🚧 |
 | Nier: Automata | Pumbo | 💡 |
 | Quantum Break | Pumbo | 💡 |
 | Resident Evil 5 | Pumbo | 💡 |
@@ -126,6 +126,7 @@ Installation instructions:
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
 | Rime | Pumbo | 💡 |
+| Deus Ex: Human Mankind | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
