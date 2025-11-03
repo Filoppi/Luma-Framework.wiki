@@ -200,6 +200,7 @@ Installation instructions:
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" | 4.25.0.0
 | Shin Megami Tensei V: Vengeance | ✅ | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |  | 4.20.3.0
+| Sherwood Extreme | 🚧 |  | 4.25.4.0
 | Snake Pass | ✅ |  | 4.14.1.0
 | Song of Nunu | 🚧 | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
 | Spirit of the North | ✅ | In-game: Graphics Quality "Ultra" | 4.27.2
