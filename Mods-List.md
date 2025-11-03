@@ -186,7 +186,7 @@ Installation instructions:
 | Little Nightmares | ✅ |   | 4.13.1.0
 | Little Nightmares III | ⛔ | Doesn't boot in DX11 | 4.27.2
 | Master Detective Archives: RAIN CODE Plus | ✅ | In-game: AA quality "High", resolution slider at max | 
-| Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High" |
+| Mutant Year Zero: Road to Eden | ✅ | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2
 | Maneater | ✅ |  | 4.25.0.0
 | Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ | blocked by Easy Anti-Cheat | 4.16.3.0
