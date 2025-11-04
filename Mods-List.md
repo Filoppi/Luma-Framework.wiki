@@ -218,6 +218,7 @@ Installation instructions:
 | Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tell Me Why | ✅ |   | 4.20.3.0
+| The Ascent  | ✅ | -DX11 launch argument | 4.26.4.0
 | The Awesome Adventures of Captain Spirit | ✅ |   | 4.16.3.0
 | The Dark Pictures Anthology: Man of Medan | ✅ |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0
 | The Gunk  | ✅ |  | 4.26.2.0
