@@ -196,6 +196,7 @@ Installation instructions:
 | Redeemer | ✅ |  | 4.19.0.0
 | Relicta | ✅ |  | 4.25.0.0
 | Remnant: From the Ashes | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
+| Rime | ⛔ |  | 4.12.5.0
 | RoboQuest | ✅ | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |  | 4.23.0.0
 | Scarlet Nexus | ✅ | In-game: AA "TXAA" | 4.25.0.0
