@@ -162,6 +162,7 @@ Installation instructions:
 | Darksiders 3 | ✅ | In-game: AA Epic | 4.19.2.0
 | Daemon x Machina | ⛔ | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0
 | Days Gone | ⛔ |   | 4.10.1.0
+| Daylight | ⛔ |  | (?)
 | Dead Island 2 | ✅ | Requires `-dx11` launch argument | 4.25.0.0
 | DESOLATE  | ✅ |   | 4.25.4.0
 | Destroy All Humans! – Clone Carnage | ⛔ |   | 4.22.3.0
