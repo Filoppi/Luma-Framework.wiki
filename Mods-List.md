@@ -197,6 +197,7 @@ Installation instructions:
 | Maneater | ✅ |  | 4.25.0.0
 | Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ | blocked by Easy Anti-Cheat | 4.16.3.0
+| Orcs Must Die! 3 | ✅ | In-game: AA quality "High"   | 4.27.1.0
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 | 4.27.2
 | Poppy Playtime | ⛔ |   | 5.2.1.0
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
