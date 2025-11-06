@@ -197,7 +197,6 @@ Installation instructions:
 | Maneater | ✅ |  | 4.25.0.0
 | Mothergunship | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ | blocked by Easy Anti-Cheat | 4.16.3.0
-| The Pathless | ✅ | 
 | Persona 3 Reload | ⛔ | Doesn't boot in DX11 | 4.27.2
 | Poppy Playtime | ⛔ |   | 5.2.1.0
 | Psychonauts 2 | ✅ | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
@@ -232,6 +231,7 @@ Installation instructions:
 | The Dark Pictures Anthology: Man of Medan | ✅ |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0
 | The Gunk  | ✅ |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ | Doesn't boot in DX11 | 4.27.2
+| The Pathless | ✅ |   |
 | The Vanishing Ethan Carter Redux | ⛔ |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |
 | Tribes of Midgard | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
