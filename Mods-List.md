@@ -157,7 +157,7 @@ Installation instructions:
 | Circus Electrique | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 
 | Code Vein | ✅ | In-game: AA Highest |
 | Coral Island | ✅ |   | 4.27.7.0
-| Crab Champions | ✅ | In-game: High Anti-aliasing Type |
+| Crab Champions | ✅ | In-game: High Anti-aliasing Type | 4.27.2.0 |
 | Crash Bandicoot 4: It's About Time | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
 | Clash: Artifacts of Chaos | ✅ | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ | In-game: AA  4X | 4.18.0.0
@@ -177,7 +177,7 @@ Installation instructions:
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
 | Filament | ✅ | In game: AA "High" or "Very High" | 4.24.3.0
 | GigaBash | ⛔ |   | 4.27.2.0  
-| Goat Simulator 3 | ✅ | In-game: High AA |
+| Goat Simulator 3 | ✅ | In-game: High AA | 4.27.2.0 |
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
 | Hellblade: Senua's Sacrifice  | ✅ | -DX11 launch argument | 4.25.0.0
