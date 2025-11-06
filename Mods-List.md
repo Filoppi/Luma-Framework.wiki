@@ -175,7 +175,8 @@ Installation instructions:
 | DNF Duel | ✅ | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Dragon Ball Z: Kakarot | ✅ | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
-| Filament | ✅ | In game: AA "High" or "Very High" | 4.24.3.0 
+| Filament | ✅ | In game: AA "High" or "Very High" | 4.24.3.0
+| GigaBash | ⛔ |   | 4.27.2.0  
 | Goat Simulator 3 | ✅ | In-game: High AA |
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
