@@ -236,6 +236,7 @@ Installation instructions:
 | Vampyr | ✅ | In-game: AA TXAA 6X | 4.15.1
 | Warhammer 40,000: Boltgun | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
 | Weird West | ✅ |   | 4.26.2.0
+| Witch It | ✅ | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0
 
 # Mod Features
 
