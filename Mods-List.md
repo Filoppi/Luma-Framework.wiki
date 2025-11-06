@@ -152,6 +152,7 @@ Installation instructions:
 | Borderlands 3 | 🚧 | Seems to have flickering issues | 4.20.3.0
 | Bramble: The Mountain King | 🚧 | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
 | Breathedge | ✅ |   | 4.27.2.0
+| Bus Simulator 21 | ⛔ |   | 4.26.2.0
 | Call of the Sea | ✅ | In-game: Global quality "Epic" | 4.26.2.0 
 | Code Vein | ✅ | In-game: AA Highest |
 | Coral Island | ✅ |   | 4.27.7.0
