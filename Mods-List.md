@@ -228,6 +228,7 @@ Installation instructions:
 | SUCCUBUS  | ✅ |   | 4.24.2.0
 | Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
+| Tandem A Tale of Shadows | ✅ |   | 4.26.2.0
 | Tell Me Why | ✅ |   | 4.20.3.0
 | The Ascent  | ✅ | -DX11 launch argument | 4.26.4.0
 | The Awesome Adventures of Captain Spirit | ✅ |   | 4.16.3.0
