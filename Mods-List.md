@@ -177,6 +177,7 @@ Installation instructions:
 | Guilty Gear Strive | ✅ | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Gylt | ✅ |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
 | Hellblade: Senua's Sacrifice  | ✅ | -DX11 launch argument | 4.25.0.0
+| Hell Let Loose  | ⛔ | blocked by Easy Anti-Cheat | 4.25.0.0
 | It Takes Two | 🚧 | Only works on the title screen sequence | 4.26
 | Just Die Already | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Kao the Kangaroo | ✅ | In-game: AA "High" |
