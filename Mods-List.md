@@ -153,7 +153,8 @@ Installation instructions:
 | Bramble: The Mountain King | 🚧 | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
 | Breathedge | ✅ |   | 4.27.2.0
 | Bus Simulator 21 | ⛔ |   | 4.26.2.0
-| Call of the Sea | ✅ | In-game: Global quality "Epic" | 4.26.2.0 
+| Call of the Sea | ✅ | In-game: Global quality "Epic" | 4.26.2.0
+| Circu Electrique | ✅ | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 
 | Code Vein | ✅ | In-game: AA Highest |
 | Coral Island | ✅ |   | 4.27.7.0
 | Crab Champions | ✅ | In-game: High Anti-aliasing Type |
