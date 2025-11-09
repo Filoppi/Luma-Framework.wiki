@@ -347,6 +347,11 @@ Installation instructions:
 * Improved SDR tonemapping
 * Improved sun shafts quality
 
+## Lego City: Undercover
+* HDR tonemapping
+* Improved post process and AA
+* Fixed cutscenes being stretched in Ultrawide (use the Rose UW mod for the rest)
+
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
