@@ -126,7 +126,7 @@ Installation instructions:
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
 | Rime | Pumbo | 💡 |
-| Deus Ex: Human Mankind | Pumbo | 💡 |
+| Deus Ex: Mankind Divided | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
