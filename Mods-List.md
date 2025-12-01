@@ -290,6 +290,7 @@ Installation instructions:
 * Improved auto exposure, given that it often caused flickering
 * Improved FXAA and SMAA implementations (the edges weren't calculated properly)
 * Fixed video playback being done in the wrong color space
+* Allow disabling the anamorphic bloom (it was stretched horizontally)
 
 ## Heavy Rain
 * Adds HDR rendering (the game just clipped)
