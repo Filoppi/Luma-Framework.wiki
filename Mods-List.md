@@ -72,6 +72,7 @@ Installation instructions:
 | Lost Planet 2 | Pumbo | 💡 |
 | Mad Max | Pumbo | 💡 |
 | Mafia II | Pumbo | 🚧 |
+| Just Cause 4 | Pumbo | 💡 |
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
 | Mirror's Edge Catalyst | Musa | 🚧 |
