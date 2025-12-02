@@ -291,6 +291,7 @@ Installation instructions:
 * Improved FXAA and SMAA implementations (the edges weren't calculated properly)
 * Fixed video playback being done in the wrong color space
 * Allow disabling the anamorphic bloom (it was stretched horizontally)
+* Fixed Anisotropic Filter 16x still not affecting many surfaces
 
 ## Heavy Rain
 * Adds HDR rendering (the game just clipped)
