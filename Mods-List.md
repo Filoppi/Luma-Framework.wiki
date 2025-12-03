@@ -73,6 +73,7 @@ Installation instructions:
 | Mad Max | Pumbo | 💡 |
 | Mafia II | Pumbo | 🚧 |
 | Just Cause 4 | Pumbo | 💡 |
+| Watch Dogs: Legion | Pumbo | 💡 |
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
 | Mirror's Edge Catalyst | Musa | 🚧 |
