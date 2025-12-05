@@ -129,6 +129,8 @@ Installation instructions:
 | Evil West | Pumbo | 💡 |
 | Rime | Pumbo | 💡 |
 | Deus Ex: Mankind Divided | Pumbo | 💡 |
+| Nioh Series | Pumbo | 💡 |
+| Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
