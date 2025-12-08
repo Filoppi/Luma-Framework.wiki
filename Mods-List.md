@@ -49,6 +49,7 @@ Installation instructions:
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ |
+| Watch Dogs 2 | Pumbo | | 🚧 |
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 
 
@@ -84,7 +85,6 @@ Installation instructions:
 | Skate Story | Pumbo | 🚧 |
 | Sleeping Dogs | Pumbo | 💡 |
 | Trine 4 | Pumbo | 🚧 |
-| Watch Dogs 2 | Pumbo | 🚧 |
 | Psychonauts 2 | Pumbo | 💡 |
 | The Sinking City | Pumbo | 💡 |
 | Ori and the Blind Forest | Pumbo | 💡 |
