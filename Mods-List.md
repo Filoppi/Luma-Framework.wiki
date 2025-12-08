@@ -81,8 +81,7 @@ Installation instructions:
 | Nier: Automata | Pumbo | 💡 |
 | Quantum Break | Pumbo | 💡 |
 | Resident Evil 5 | Pumbo | 💡 |
-| Saints Row 3 Remastered | Pumbo | 💡 |
-| Saints Row 4 + Gat Out of Hell | Pumbo | 💡 |
+| Saints Row Series | Pumbo | 💡 |
 | Skate Story | Pumbo | 🚧 |
 | Sleeping Dogs | Pumbo | 💡 |
 | Trine 4 | Pumbo | 💡 |
