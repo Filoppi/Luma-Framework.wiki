@@ -84,7 +84,7 @@ Installation instructions:
 | Saints Row 3 Remastered | Pumbo | 💡 |
 | Skate Story | Pumbo | 🚧 |
 | Sleeping Dogs | Pumbo | 💡 |
-| Trine 4 | Pumbo | 🚧 |
+| Trine 4 | Pumbo | 💡 |
 | Psychonauts 2 | Pumbo | 💡 |
 | The Sinking City | Pumbo | 💡 |
 | Ori and the Blind Forest | Pumbo | 💡 |
