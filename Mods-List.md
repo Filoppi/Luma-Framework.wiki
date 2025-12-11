@@ -115,6 +115,7 @@ Installation instructions:
 | Renagade Ops Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
+| Mass effect: Legendary Edition | Pumbo | 💡 |
 | ABZU | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
