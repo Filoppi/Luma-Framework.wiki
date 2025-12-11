@@ -131,6 +131,9 @@ Installation instructions:
 | Deus Ex: Mankind Divided | Pumbo | 💡 |
 | Nioh Series | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
+| Just Cause 2 | Pumbo | 💡 |
+| Shenmue I & II | Pumbo | 💡 |
+| Max Payne 3 | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
