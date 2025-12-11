@@ -137,6 +137,7 @@ Installation instructions:
 | Max Payne 3 | Pumbo | 💡 |
 | Yakuza Kiwami I & II | Pumbo | 💡 |
 | Sonic X Shadow Generations | Pumbo | 💡 |
+| Dark Souls Remastered | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
