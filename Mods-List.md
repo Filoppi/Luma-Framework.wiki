@@ -138,6 +138,8 @@ Installation instructions:
 | Yakuza Kiwami I & II | Pumbo | 💡 |
 | Sonic X Shadow Generations | Pumbo | 💡 |
 | Dark Souls Remastered | Pumbo | 💡 |
+| Atlas Fallen | Pumbo | 💡 |
+| Steelrising | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
