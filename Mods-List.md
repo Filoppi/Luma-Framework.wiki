@@ -140,6 +140,7 @@ Installation instructions:
 | Dark Souls Remastered | Pumbo | 💡 |
 | Atlas Fallen | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
+| Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
