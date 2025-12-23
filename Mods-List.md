@@ -302,7 +302,7 @@ Installation instructions:
 
 ## Just Cause 3
 * Adds HDR tonemapping (with improved quality render targets, meaning banding is reduced)
-* Improved auto exposure, given that it often caused flickering
+* Improved auto exposure, given that it often caused flickering (it wasn't downscaled properly)
 * Improved FXAA and SMAA implementations (the edges weren't calculated properly)
 * Fixed video playback being done in the wrong color space
 * Allow disabling the anamorphic bloom (it was stretched horizontally)
@@ -394,13 +394,14 @@ Installation instructions:
 * Added better SDR mode with tonemapping (the game was just clipped)
 * Reworked color grading to look better on modern displays (e.g. less hue shifts, less crushed blacks, etc)
 * Improved FXAA implementation
-* Fixed bloom from being highly unstable and stretched in ultrawide
+* Fixed bloom from being highly unstable (not downscaled properly) and stretched in ultrawide
 
 ## Mafia II: Definitive Edition
 * Added HDR rendering and tonemapping+output
 * Fixed videos not playing properly in UW, they were stretched and cropped
 * Fixed main menu having black bars in UW
 * Fixed cutscenes having black bars in UW
+* Fixed bloom from being highly unstable (not downscaled properly)
 * Improved color grading (some of it is now run in linear space to fry the image less)
 * Slightly improved AA edge detection (both SMAA and FXAA)
 * Added options to disable DoF, lower color grading intensity, etc
