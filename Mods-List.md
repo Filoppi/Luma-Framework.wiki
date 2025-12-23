@@ -32,7 +32,7 @@ Installation instructions:
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered) |
 | Burnout Paradise Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#burnout-paradise-remastered)
 | Cocoon | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution---directors-cut)|
+| Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution)|
 | FAR: Changing Tides | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | FAR: Lone Sails | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
@@ -49,7 +49,7 @@ Installation instructions:
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#thumper)
-| Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch-Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-ii)
+| Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch-Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
 | Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-II-definitive-edition)
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#nioh)
@@ -264,7 +264,7 @@ Installation instructions:
 
 # Mod Features
 
-## Deus Ex: Human Revolution (Original and Director's Cut)
+## Deus Ex: Human Revolution
 * Fully restores the original post process color grading and bloom (the DC removed color grading and worsened bloom) (this is similar to the Gold Filter Restoration mod, however Luma automatically selects the right color filter by level, as it used to be, instead of using a fixed preset)
 * Adds HDR rendering: the game didn't render to HDR at all, it was in a limited "SDR" range from beginning to end)
 * Adds HDR tonemapping and output
