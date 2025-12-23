@@ -50,6 +50,9 @@ Installation instructions:
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ |
 | Watch Dogs 2 | Pumbo | | 🚧 |
+| Vanquish | Pumbo | Requires dgVoodoo to DX11 (separate download) | ✅ |
+| Mafia II | Pumbo | | 🚧 |
+| Nioh | Pumbo | | ✅ |
 | White Knuckle | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 
 
@@ -72,7 +75,6 @@ Installation instructions:
 | L.A. Noire | Pumbo | 💡 |
 | Lost Planet 2 | Pumbo | 💡 |
 | Mad Max | Pumbo | 💡 |
-| Mafia II | Pumbo | 🚧 |
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
 | Watch Dogs: Legion | Pumbo | 💡 |
@@ -105,7 +107,6 @@ Installation instructions:
 | What Remains of Edith Finch | Pumbo | 💡 |
 | Life Is Strange 2 | Pumbo | 💡 |
 | Observer: System Redux | Pumbo | 💡 |
-| Vanquish | Pumbo | 💡 |
 | Homefront: The Revolution | Pumbo | 💡 |
 | Little Nightmares Series | Pumbo | 💡 |
 | Ashen | Pumbo | 💡 |
@@ -131,7 +132,6 @@ Installation instructions:
 | Evil West | Pumbo | 💡 |
 | Rime | Pumbo | 💡 |
 | Deus Ex: Mankind Divided | Pumbo | 💡 |
-| Nioh Series | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
@@ -141,6 +141,7 @@ Installation instructions:
 | Atlas Fallen | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
 | Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
+| Nioh II | Pumbo | 🚧 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
@@ -379,6 +380,31 @@ Installation instructions:
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
 
+## Nioh
+* HDR + reduced bloom + improved grading/tonemapping + HDR effect on videos
+* Fixed one bloom type being stretched in UW
+* Fixed videos being stretched in UW
+* Fix game rendering quality going down the drain at non 16:9 resolutions, as the game stretched time image to a lower quality one temporarily to draw UI on top of it
+* Add Vignette toggle
+* Fix most materials not using anisotropic filtering, looking extremely blurry
+* Added FXAA (game had no AA)
 
- 
+## Vanquish
+* Added HDR rendering and tonemapping+output (the game didn't have any despite having a setting to enable HDR rendering)
+* Added better SDR mode with tonemapping (the game was just clipped)
+* Reworked color grading to look better on modern displays (e.g. less hue shifts, less crushed blacks, etc)
+* Improved FXAA implementation
+* Fixed bloom from being highly unstable and stretched in ultrawide
 
+## Mafia II: Definitive Edition
+* Added HDR rendering and tonemapping+output
+* Fixed videos not playing properly in UW, they were stretched and cropped
+* Fixed main menu having black bars in UW
+* Fixed cutscenes having black bars in UW
+* Improved color grading (some of it is now run in linear space to fry the image less)
+* Slightly improved AA edge detection (both SMAA and FXAA)
+* Added options to disable DoF, lower color grading intensity, etc
+
+## Watch Dogs 2
+* Added HDR tonemapping+output
+* Fixed shadow flickering heavily
