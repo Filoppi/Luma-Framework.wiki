@@ -164,6 +164,7 @@ Installation instructions:
 | Aven Colony | ⛔ |   | 4.16.2.0
 | Biomutant | ✅ | In-game: AA "High" or "Max" | 4.18.0.0 
 | Blair Witch | ✅ | In-game: TXAA, res. scalability "Full" |
+| Bloodstained: Ritual Of The Night | ✅ |  | 4.22.3.0
 | Borderlands 3 | 🚧 | Seems to have flickering issues | 4.20.3.0
 | Bramble: The Mountain King | 🚧 | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
 | Breathedge | ✅ |   | 4.27.2.0
