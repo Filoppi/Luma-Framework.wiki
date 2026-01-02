@@ -142,6 +142,7 @@ Installation instructions:
 | Steelrising | Pumbo | 💡 |
 | Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
 | Nioh II | Pumbo | 🚧 |
+| The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
