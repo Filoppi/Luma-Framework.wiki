@@ -95,6 +95,7 @@ Installation instructions:
 | Dead Space 2 | Pumbo | 💡 |
 | Amnesia: The Bunker | Pumbo | 💡 |
 | SOMA | Pumbo | 💡 |
+| Generation Zero | Pumbo | 💡 |
 | Metal Gear Rising | Pumbo | 💡 |
 | Mirror's Edge | Pumbo | 💡 |
 | The Witness | Pumbo | 💡 |
