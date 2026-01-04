@@ -142,7 +142,7 @@ Installation instructions:
 | Atlas Fallen | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
 | Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
-| Nioh II | Pumbo | 🚧 |
+| Nioh II | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 
 # Unreal Engine 
