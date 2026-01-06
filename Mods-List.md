@@ -143,6 +143,7 @@ Installation instructions:
 | Steelrising | Pumbo | 💡 |
 | Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
+| Binary Domain | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 
 # Unreal Engine 
