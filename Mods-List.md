@@ -10,7 +10,8 @@ All of the mods here have HDR added as a baseline, some have additional features
 
 📌: Click to view mod features and other important information
 
-**Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/)
+**Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/).
+**Note:** If there is a nexus mods and github version of a mod, the nexus one is likely more stable but outdated.
 
 **FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon which is more universal). 
 
