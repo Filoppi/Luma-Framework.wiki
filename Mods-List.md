@@ -407,11 +407,13 @@ Installation instructions:
 * Fix most manhole smoke particles flickering heavily (they might still appear/disappear without v-sync)
 * Fixed videos being played back with the wrong color space (red skin tones)
 * Fixed videos not playing properly in UW, they were stretched and cropped
+* Improved z-fighting by increasing the depth buffer quality
 * Fixed main menu having black bars in UW
 * Fixed cutscenes having black bars in UW
 * Fixed bloom from being highly unstable (not downscaled properly)
 * Improved color grading (most of it is now run in linear space to fry the image less, it's also run in BT.2020 to produce a wider gamut)
 * Slightly improved AA edge detection (both SMAA and FXAA)
+* Improve motion blur on ultrawide (it matches 16:9 intensity more accurately now)
 * Added HDR filter to videos
 * Added options to disable DoF, lower color grading intensity, etc
 * Fixed game resolution depending on Windows DPI setting
