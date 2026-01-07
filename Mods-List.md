@@ -412,6 +412,7 @@ Installation instructions:
 * Fixed bloom from being highly unstable (not downscaled properly)
 * Improved color grading (most of it is now run in linear space to fry the image less, it's also run in BT.2020 to produce a wider gamut)
 * Slightly improved AA edge detection (both SMAA and FXAA)
+* Added HDR filter to videos
 * Added options to disable DoF, lower color grading intensity, etc
 * Fixed game resolution depending on Windows DPI setting
 
