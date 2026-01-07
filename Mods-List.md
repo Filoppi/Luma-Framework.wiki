@@ -402,11 +402,13 @@ Installation instructions:
 
 ## Mafia II: Definitive Edition
 * Added HDR rendering and tonemapping+output
+* Fix most manhole smoke particles flickering heavily (they might still appear/disappear without v-sync)
+* Fixed videos being played back with the wrong color space (red skin tones)
 * Fixed videos not playing properly in UW, they were stretched and cropped
 * Fixed main menu having black bars in UW
 * Fixed cutscenes having black bars in UW
 * Fixed bloom from being highly unstable (not downscaled properly)
-* Improved color grading (some of it is now run in linear space to fry the image less)
+* Improved color grading (most of it is now run in linear space to fry the image less, it's also run in BT.2020 to produce a wider gamut)
 * Slightly improved AA edge detection (both SMAA and FXAA)
 * Added options to disable DoF, lower color grading intensity, etc
 
