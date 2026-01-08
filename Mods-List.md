@@ -404,6 +404,7 @@ Installation instructions:
 
 ## Mafia II: Definitive Edition
 * Added HDR rendering and tonemapping+output
+* Added SDR tonemapping (the game had none, it simply just clipped)
 * Fix most manhole smoke particles flickering heavily (they might still appear/disappear without v-sync)
 * Fixed videos being played back with the wrong color space (red skin tones)
 * Fixed videos not playing properly in UW, they were stretched and cropped
