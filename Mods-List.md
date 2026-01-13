@@ -46,15 +46,15 @@ Installation instructions:
 | Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
 | Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-II-definitive-edition)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii) |
+| Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#nioh)
 | Prey | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip) [<img src="https://camo.githubusercontent.com/31d2a30091e2dc6ddae649d75b8a403be1b062f916c9f902016abfdd2ed364fa/68747470733a2f2f696d672e736869656c64732e696f2f7374617469632f76313f6c6162656c3d4e657875732532304d6f6473266d6573736167653d446f776e6c6f616426636f6c6f723d6f72616e6765266c6f676f3d6e657875736d6f6473" alt="Nexus Mods" data-canonical-src="https://img.shields.io/static/v1?label=Nexus%20Mods&amp;message=Download&amp;color=orange&amp;logo=nexusmods">](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Shadows of Doubt | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅➕ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#thumper)
-| Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
-| Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#nioh)
+| Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 
 
