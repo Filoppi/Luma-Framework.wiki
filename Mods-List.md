@@ -252,7 +252,7 @@ Installation instructions:
 | Supraland  | ✅ | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
 | Tales of Arise | ✅ | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
 | Tandem A Tale of Shadows | ✅ |   | 4.26.2.0
-| Tekken 7 | ✅ | <details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0
+| Tekken 7 | ✅ | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0
 | Tell Me Why | ✅ |   | 4.20.3.0
 | Tetris Effect: Connected | ✅ | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0
 | The Ascent  | ✅ | -DX11 launch argument | 4.26.4.0
