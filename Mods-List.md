@@ -51,7 +51,7 @@ Installation instructions:
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Shadows of Doubt | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
-| Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief.zip) | ✅➕ |
+| Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#thumper)
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
 | Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
