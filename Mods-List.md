@@ -62,6 +62,7 @@ Installation instructions:
 | Name | Author | Status |
 |------|--------|--------|
 | Alan Wake Remastered | Pumbo | 💡 |
+| Alan Wake 2 | Pumbo | 💡 |
 | Alien: Isolation | Musa & Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
