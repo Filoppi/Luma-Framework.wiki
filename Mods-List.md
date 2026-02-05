@@ -154,8 +154,6 @@ Installation instructions:
 
 ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, at the moment in requires DX11 (it might work in UE5 games too).**
 
-⚠️**HDR not implemented yet**⚠️
-
 💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini  
 
 | Name | Status | Notes | UE version |
