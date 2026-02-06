@@ -152,7 +152,7 @@ Installation instructions:
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
 
-ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, at the moment in requires DX11 (it might work in UE5 games too).**
+ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, and Native HDR, at the moment in requires DX11 (it might work in UE5 games too).**
 
 💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini  
 
