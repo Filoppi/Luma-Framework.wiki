@@ -68,7 +68,6 @@ Installation instructions:
 | Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
 | BioShock Infinite | Pumbo | 🚧 |
-| Crash Bandicoot 4 | Pumbo | 🚧 |
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
 | Dying Light | Pumbo & Musa | 💡 |
 | Dying Light 2 | Pumbo & Musa | 🚧 | |
@@ -92,7 +91,6 @@ Installation instructions:
 | Sleeping Dogs | Pumbo | 💡 |
 | Trine 4 | Pumbo | 💡 |
 | Psychonauts 2 | Pumbo | 💡 |
-| The Sinking City | Pumbo | 💡 |
 | Ori and the Blind Forest | Pumbo | 💡 |
 | Ori and the Will of the Wisps | Pumbo | 💡 |
 | Dead Space 2 | Pumbo | 💡 |
@@ -113,7 +111,6 @@ Installation instructions:
 | Observer: System Redux | Pumbo | 💡 |
 | Homefront: The Revolution | Pumbo | 💡 |
 | Little Nightmares Series | Pumbo | 💡 |
-| Ashen | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
 | Lucky's Tale | Pumbo | 💡 |
 | Yooka-Replaylee | Pumbo | 💡 |
@@ -121,20 +118,16 @@ Installation instructions:
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
 | Mass effect: Legendary Edition | Pumbo | 💡 |
-| ABZU | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Kingdom Hearts III | Pumbo | 💡 |
 | System  Shock (2023) | Pumbo | 💡 |
-| Scorn | Pumbo | 💡 |
 | Stray | Pumbo | 💡 |
-| The Ascent | Pumbo | 💡 |
 | The Medium | Pumbo | 💡 |
 | Shadow Warrior Series | Pumbo | 💡 |
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
-| Rime | Pumbo | 💡 |
 | Deus Ex: Mankind Divided | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
@@ -157,16 +150,16 @@ Installation instructions:
 💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini  
 
 | Name | DLSS/FSR | HDR | Notes | UE version |
-|------|--------|-------|-------|
+|------|--------|-------|-------|-------|
 | Abiotic Factor  | ✅ |   | -DX11 launch argument | 5.4.4.0
-| Abzu | ⛔ |   |  |4.12.5.0
+| Abzu | ⛔ | ✅ |  | 4.12.5.0
 | Ace Combat 7: Skies Unknown | ✅ |   | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18
 | Agony UNRATED  | ✅ |   |   | 4.17.2.0
 | Alchemy Garden | ✅ |   |   | 4.27.2.0
 | Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
-| Ashen | ✅ |   |
+| Ashen | ✅ | ✅ |   |
 | Aven Colony | ⛔ |   |   | 4.16.2.0
-| Biomutant | ✅ |   | In-game: AA "High" or "Max" | 4.18.0.0 
+| Biomutant | ✅ | ⛔  | In-game: AA "High" or "Max" | 4.18.0.0 
 | Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" |
 | Bloodstained: Ritual Of The Night | ✅ |   |  | 4.22.3.0
 | Borderlands 3 | 🚧 |   | Seems to have flickering issues | 4.20.3.0
@@ -178,7 +171,7 @@ Installation instructions:
 | Code Vein | ✅ |   | In-game: AA Highest |
 | Coral Island | ✅ |   |   | 4.27.7.0
 | Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0 |
-| Crash Bandicoot 4: It's About Time | ✅ |   | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
+| Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
 | Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0
 | Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
@@ -230,7 +223,7 @@ Installation instructions:
 | Redout 2 | ✅ |   | -DX11 launch argument | 4.27.2.0
 | Relicta | ✅ |   |  | 4.25.0.0
 | Remnant: From the Ashes | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
-| Rime | ⛔ |   |  | 4.12.5.0
+| Rime | ⛔ | ✅ |  | 4.12.5.0
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
 | Scarlet Nexus | ✅ |   | In-game: AA "TXAA" | 4.25.0.0
@@ -254,7 +247,7 @@ Installation instructions:
 | Tekken 7 | ✅ |   | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0
 | Tell Me Why | ✅ |   |   | 4.20.3.0
 | Tetris Effect: Connected | ✅ |   | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0
-| The Ascent  | ✅ |   | -DX11 launch argument | 4.26.4.0
+| The Ascent  | ✅ | ✅  | -DX11 launch argument | 4.26.4.0
 | The Awesome Adventures of Captain Spirit | ✅ |   |   | 4.16.3.0
 | The Dark Pictures Anthology: Man of Medan | ✅ |   |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0
 | The Gunk  | ✅ |   |  | 4.26.2.0
@@ -267,6 +260,12 @@ Installation instructions:
 | Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
 | Weird West | ✅ |   |   | 4.26.2.0
 | Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0
+| Ghostrunner  |  | ✅ | |
+| Scorn | ✅ | ✅ | |
+| Ghostrunner |  | ✅ | |
+| Sifu |  | ⛔ | |
+| The Sinking City |  | ✅ | | The original works. Remastered unknown.
+| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. | The original works. Remastered unknown.
 
 # Mod Features
 
