@@ -234,7 +234,7 @@ Installation instructions:
 | Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
 | Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2
 | Spyro Reignited Trilogy | ✅ |   | In-game: High TAA | 4.19.0.0
-| Star Wars Jedi: Fallen Order | ✅ |   |   | 4.21.2.0
+| Star Wars Jedi: Fallen Order | ✅ | ✅ |   | 4.21.2.0
 | State of Decay 2: Juggernaut Edition | ✅ |   |   | 4.13.2.0
 | Steel Rats | ✅ |   |  | 4.19.2.0
 | Stray | ✅ |   |   | 4.27.2
