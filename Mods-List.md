@@ -202,7 +202,7 @@ Installation instructions:
 | Kao the Kangaroo | ✅ |   | In-game: AA "High" |
 | Kholat | ⛔ |   |   | 4.7.5.3
 | Kid A Mnesia Exhibition  | ✅ |   |  | 4.26.2.0
-| KINGDOM HEARTS III + Re Mind (DLC) | ⛔ |   | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17
+| KINGDOM HEARTS III + Re Mind (DLC) | ✅ |   | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17
 | Layers of Fear 2  | ✅ |   |   | 4.21.2.0
 | Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0
 | Life is Strange: 2 | ✅ |   |   | 4.16.3.0
