@@ -156,6 +156,7 @@ Installation instructions:
 | Ace Combat 7: Skies Unknown | ✅ |   | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18
 | Agony UNRATED  | ✅ |   |   | 4.17.2.0
 | Alchemy Garden | ✅ |   |   | 4.27.2.0
+| Aliens: Fireteam Elite | ✅ | 🚧 | | 4.25.0.0
 | Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
 | Ashen | ✅ | ✅ |   |
 | Aven Colony | ⛔ |   |   | 4.16.2.0
@@ -226,7 +227,7 @@ Installation instructions:
 | Rime | ⛔ | ✅ |  | 4.12.5.0
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
-| Scarlet Nexus | ✅ |   | In-game: AA "TXAA" | 4.25.0.0
+| Scarlet Nexus | ✅ | 🚧 | In-game: AA "TXAA" | | 4.25.0.0
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
@@ -256,6 +257,7 @@ Installation instructions:
 | The Vanishing Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
+| Tyrant's Realm | ✅ | ✅ | | 4.25.4.0
 | Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1
 | Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
 | Weird West | ✅ |   |   | 4.26.2.0
