@@ -181,6 +181,7 @@ Installation instructions:
 | Days Gone | ⛔ |   |   | 4.10.1.0
 | Daylight | ⛔ |   |  | (?)
 | Dead Island 2 | ✅ |   | Requires `-dx11` launch argument | 4.25.0.0
+| DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0
 | Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0
 | DESOLATE  | ✅ |   |   | 4.25.4.0
 | Destroy All Humans! – Clone Carnage | ⛔ |   |   | 4.22.3.0
