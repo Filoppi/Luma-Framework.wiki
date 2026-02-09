@@ -220,6 +220,7 @@ Installation instructions:
 | Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Poppy Playtime | ⛔ |   |   | 5.2.1.0
 | Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0
+| Project : Wingman | ✅ |   | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2
 | Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
 | Redeemer | ✅ |   |  | 4.19.0.0
 | Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0
