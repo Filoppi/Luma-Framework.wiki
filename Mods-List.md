@@ -189,7 +189,7 @@ Installation instructions:
 | DNF Duel | ✅ |   | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
-|ECHO |✅ | ✅ |   |  | 4.14.0.0
+|ECHO |✅ | ✅ |   |  4.14.0.0
 | Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
 | Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
 | GigaBash | ⛔ |   |   | 4.27.2.0  
