@@ -227,7 +227,7 @@ Installation instructions:
 | Rime | ⛔ | ✅ |  | 4.12.5.0
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
-| Scarlet Nexus | ✅ | 🚧 | In-game: AA "TXAA" | | 4.25.0.0
+| Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | | 4.25.0.0
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
