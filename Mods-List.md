@@ -348,6 +348,7 @@ Installation instructions:
 ## Just Cause 3
 * Adds HDR tonemapping (with improved quality render targets, meaning banding is reduced)
 * Improved auto exposure, given that it often caused flickering (it wasn't downscaled properly)
+* Added DLSS Super Resolution (DLAA), the game had very strong shimmer and aliasing
 * Improved FXAA and SMAA implementations (the edges weren't calculated properly)
 * Fixed video playback being done in the wrong color space
 * Allow disabling the anamorphic bloom (it was stretched horizontally)
