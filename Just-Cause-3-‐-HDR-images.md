@@ -17,9 +17,6 @@ Go to mods list for download<br>
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 01-35-43" src="https://github.com/user-attachments/assets/1d05d304-d8cb-4e21-aa2a-eb01c7a14882" />
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 01-35-37" src="https://github.com/user-attachments/assets/7ed9d461-0b09-4988-a5ed-80da745e153a" />
 
-<img width="100%" height="100%" alt="JustCause3 2026-02-11 01-34-48 - Copy" src="https://github.com/user-attachments/assets/539c1a9a-3e11-4073-9450-ed603a2204a3" />
-<img width="100%" height="100%" alt="JustCause3 2026-02-11 01-34-53 - Copy" src="https://github.com/user-attachments/assets/c864f8ca-b214-4ca1-a188-ae6bc1de19bf" />
-
 DLSS HDR vs SMAA HDR vs SMAA SDR:
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 01-34-07" src="https://github.com/user-attachments/assets/628bd9d8-3eb5-4536-8b42-e3f05f7a767b" />
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 01-33-57" src="https://github.com/user-attachments/assets/a44f37e0-d6b0-4f0b-9cc6-6b12173e61b2" />
@@ -28,3 +25,7 @@ DLSS HDR vs SMAA HDR vs SMAA SDR:
 DLSS vs SMAA:
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 02-43-22" src="https://github.com/user-attachments/assets/7883d1bd-59f5-49c6-a2c8-6f37c549321c" />
 <img width="100%" height="100%" alt="JustCause3 2026-02-11 02-43-30" src="https://github.com/user-attachments/assets/759e10fb-2c54-48d1-8ff5-25ad20604930" />
+
+DLSS vs SMAA:
+<img width="100%" height="100%" alt="JustCause3 2026-02-11 01-34-48 - Copy" src="https://github.com/user-attachments/assets/539c1a9a-3e11-4073-9450-ed603a2204a3" />
+<img width="100%" height="100%" alt="JustCause3 2026-02-11 01-34-53 - Copy" src="https://github.com/user-attachments/assets/c864f8ca-b214-4ca1-a188-ae6bc1de19bf" />
