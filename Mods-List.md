@@ -353,6 +353,7 @@ Installation instructions:
 * Fixed video playback being done in the wrong color space
 * Allow disabling the anamorphic bloom (it was stretched horizontally)
 * Fixed Anisotropic Filter 16x still not affecting many surfaces
+* Fix Motion Blur shutter speed being affected by frame rate, meaning Motion Blur would be ~invisible at high fps
 
 ## Lego City: Undercover
 * HDR tonemapping
