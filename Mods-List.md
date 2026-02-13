@@ -416,7 +416,7 @@ Installation instructions:
 * Improved sun shafts quality
 
 ## Thumper
-* Fix Ultrawide Vignette being way strong than at 16:9
+* Fix Ultrawide Vignette being way stronger than at 16:9
 * Allow disabling lens distortion
 
 ## Vanquish
