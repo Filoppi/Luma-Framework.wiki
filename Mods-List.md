@@ -190,6 +190,7 @@ Installation instructions:
 | DNF Duel | ✅ |   | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
+| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
 |ECHO |✅ | ✅ |   |  4.14.0.0
 | Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
 | Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
@@ -220,7 +221,7 @@ Installation instructions:
 | Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Poppy Playtime | ⛔ |   |   | 5.2.1.0
 | Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0
-| Project : Wingman | ✅ |   | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2
+| Project : Wingman | ✅ | ✅ | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2
 | Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
 | Redeemer | ✅ |   |  | 4.19.0.0
 | Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0
