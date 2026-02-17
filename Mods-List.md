@@ -1,6 +1,6 @@
 **Legend**
 
-All of the mods here have HDR added as a baseline, some have additional features.
+All of the mods here have HDR added as a baseline; some have additional features.
 
 ✅: Working / Playable (➕ improvements planned)
 
@@ -12,18 +12,18 @@ All of the mods here have HDR added as a baseline, some have additional features
 
 **Note:** If the direct download link doesn't work, you can find all the current test and release builds here: [Luma-Framework Releases](https://github.com/Filoppi/Luma-Framework/releases/).
 
-**Note:** If there is a nexus mods and github version of a mod, the nexus one is likely more stable but outdated.
+**Note:** If there is a Nexus Mods and GitHub version of a mod, the Nexus one is likely more stable but outdated.
 
-**FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon which is more universal). 
+**FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon, which is more universal). 
 
 Backup Unity addon downloads: [**x32**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine-x32.zip) | [**x64**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)
 
 Installation instructions:
-- Extract all the files directly in the game main executable folder (replace the previous ones if you are updating)
-- If you already had a ReShade installation (dxgi.dll) overwrite it unless it's the same version. If you have other mods that used the dxgi.dll file, find a way to proxy them
+- Extract all the files directly in the game's main executable folder (replace the previous ones if you are updating)
+- If you already had a ReShade installation (dxgi.dll), overwrite it unless it's the same version. If you have other mods that use the dxgi.dll file, find a way to proxy them
 - Boot the game
 - Press home to bring out the ReShade and Luma menus (if they don't appear, ReShade or Luma failed to install or run)
-- Customize the settings if you'd like, the defaults are already good and pick up on your display calibration
+- Customize the settings if you'd like; the defaults are already good and pick up on your display calibration
 
 # Completed Mods
 
@@ -33,6 +33,7 @@ Installation instructions:
 | BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/bioshock/mods/94) | ✅ | |
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#bioshock-2-remastered) |
 | Burnout Paradise Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#burnout-paradise-remastered)
+| Call of Duty: Black Ops III | XgarhontX | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#call-of-duty-black-ops-iii)
 | Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution)|
 | FAR: Changing Tides | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
@@ -302,6 +303,14 @@ Installation instructions:
 * Fixed Videos playback being done in the wrong color space (BT.601), causing reds to shift, and added AutoHDR on videos 
 * Improved Ultrawide support by hiding unnecessary UI black bars that reduced the FOV and cropped UI out (this game does weird stuff in UW)
 * Added DoF toggle setting
+
+## Call of Duty: Black Ops III
+* Enables HDR output to preserve emissive/specular highlights previously lost in SDR
+* UI brightness slider + HUD toggle for HDR readability
+* DLSS support (also usable for DLAA-style AA)
+* “Fake WCG” via Rec.709 decode
+* AutoHDR for loading movies (PumboAutoHDR by Filoppi)
+* Key visual sliders: Bloom, Lens Dirt, X-ray Outline, Motion Blur, ADS Sights, etc.
 
 ## Deus Ex: Human Revolution
 * Fully restores the original post process color grading and bloom (the DC removed color grading and worsened bloom) (this is similar to the Gold Filter Restoration mod, however Luma automatically selects the right color filter by level, as it used to be, instead of using a fixed preset)
