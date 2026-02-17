@@ -306,7 +306,7 @@ Installation instructions:
 
 ## Call of Duty: Black Ops III
 * Enables HDR output to preserve emissive/specular highlights previously lost in SDR
-* UI brightness slider + HUD toggle for HDR readability
+* UI brightness slider + toggle
 * DLSS support (also usable for DLAA-style AA)
 * “Fake WCG” via Rec.709 decode
 * AutoHDR for loading movies (PumboAutoHDR by Filoppi)
