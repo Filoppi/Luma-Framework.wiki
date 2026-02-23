@@ -142,6 +142,7 @@ Installation instructions:
 | Nioh II | Pumbo | 💡 |
 | Binary Domain | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
+| The Saboteur | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
