@@ -1,4 +1,4 @@
-Vanilla Filmic SDR
+Vanilla Filmic (simil ACES) SDR
 <img width="100%" height="100%" alt="Filmic SDR" src="https://github.com/user-attachments/assets/c63fca50-d7a0-4456-a80e-0bde0ff5d061" />
 AgX (from Godot) SDR
 <img width="100%" height="100%" alt="AgX SDR" src="https://github.com/user-attachments/assets/74572df3-df7c-40da-bc4c-4e2e619658cc" />
