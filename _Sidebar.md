@@ -11,4 +11,4 @@
   * [Inside](https://github.com/Filoppi/Luma-Framework/wiki/INSIDE-%E2%80%90-HDR-images)
   * [Just Cause 3](https://github.com/Filoppi/Luma-Framework/wiki/Just-Cause-3-%E2%80%90-HDR-images)
   * [Thumper](https://github.com/Filoppi/Luma-Framework/wiki/Thumper-%E2%80%90-HDR-images)
-  * [Thumper](https://github.com/Filoppi/Luma-Framework/wiki/Persona-5-Royal-Showcase)
+  * [Persona 5 Royal](https://github.com/Filoppi/Luma-Framework/wiki/Persona-5-Royal-Showcase)
