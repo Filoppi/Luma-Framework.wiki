@@ -36,9 +36,12 @@ Installation instructions:
 | Call of Duty: Black Ops III | XgarhontX | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#call-of-duty-black-ops-iii)
 | Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution)|
+| Dishonored 2 | Pumbo & Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | ✅ |
 | FAR: Changing Tides | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | FAR: Lone Sails | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
+| Granblue Fantasy: Relink | Izueh | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ |
+| Greedfall | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ |
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain) |
 | Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong) |
 | INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#inside) |
@@ -63,7 +66,7 @@ Installation instructions:
 | Name | Author | Status |
 |------|--------|--------|
 | Alan Wake 2 | Pumbo | 💡 |
-| Alien: Isolation | Musa & Pumbo | 🚧 |
+| Alien: Isolation | Musa & Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
@@ -84,7 +87,7 @@ Installation instructions:
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
 | Mirror's Edge Catalyst | Musa | 🚧 |
-| Nier: Automata | Pumbo | 🚧 |
+| Nier: Automata | Pumbo | 💡 |
 | Quantum Break | Pumbo | 🚧 |
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
@@ -129,7 +132,7 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
-| Deus Ex: Mankind Divided | Pumbo | 🚧 |
+| Deus Ex: Mankind Divided | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
