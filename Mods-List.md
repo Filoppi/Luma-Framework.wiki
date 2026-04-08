@@ -63,13 +63,13 @@ Installation instructions:
 | Name | Author | Status |
 |------|--------|--------|
 | Alan Wake 2 | Pumbo | 💡 |
-| Alien: Isolation | Musa & Pumbo | 💡 |
+| Alien: Isolation | Musa & Pumbo | 🚧 |
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
 | BioShock Infinite | Pumbo | 🚧 |
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
-| Dying Light | Pumbo & Musa | 💡 |
+| Dying Light | Pumbo & Musa | 🚧 |
 | Dying Light 2 | Pumbo & Musa | 🚧 | |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
 | Final Fantasy XV | Pumbo | 🚧 |
@@ -79,12 +79,13 @@ Installation instructions:
 | Mad Max | Pumbo | 💡 |
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
+| Watch Dogs | Pumbo | 🚧 |
 | Watch Dogs: Legion | Pumbo | 💡 |
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
 | Mirror's Edge Catalyst | Musa | 🚧 |
-| Nier: Automata | Pumbo | 💡 |
-| Quantum Break | Pumbo | 💡 |
+| Nier: Automata | Pumbo | 🚧 |
+| Quantum Break | Pumbo | 🚧 |
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
 | Skate Story | Pumbo | 🚧 |
@@ -128,7 +129,7 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
-| Deus Ex: Mankind Divided | Pumbo | 💡 |
+| Deus Ex: Mankind Divided | Pumbo | 🚧 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
@@ -142,6 +143,8 @@ Installation instructions:
 | Binary Domain | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 | The Saboteur | Pumbo | 💡 |
+| Kingdom Come: Deliverance | Pumbo | 🚧 |
+| Metaphor: Fantazio | Pumbo | 🚧 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
