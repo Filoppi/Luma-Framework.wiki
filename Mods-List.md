@@ -166,6 +166,7 @@ Installation instructions:
 | Agony UNRATED  | ✅ |   |   | 4.17.2.0
 | Alchemy Garden | ✅ |   |   | 4.27.2.0
 | Aliens: Fireteam Elite | ✅ | ✅ | | 4.25.0.0
+| Ancestors: The Humankind Odyssey | ✅ |   |   | 4.20.3.0
 | Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
 | Ashen | ✅ | ✅ |   |
 | Aven Colony | ⛔ |   |   | 4.16.2.0
