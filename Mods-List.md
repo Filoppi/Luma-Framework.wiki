@@ -222,7 +222,7 @@ Installation instructions:
 | Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0
 | Life is Strange: 2 | ✅ |   |   | 4.16.3.0
 | Little Nightmares | ✅ |   |   | 4.13.1.0
-| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. | The original works. Remastered unknown.
+| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 
 | Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | 
 | Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2
@@ -273,7 +273,7 @@ Installation instructions:
 | The Gunk  | ✅ |   |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | The Pathless | ✅ |   |   |
-| The Sinking City |  | ✅ | | The original works. Remastered unknown.
+| The Sinking City |  | ✅ | The original works. Remastered unknown. | 
 | The Vanishing Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
