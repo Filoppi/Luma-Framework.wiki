@@ -201,9 +201,11 @@ Installation instructions:
 | Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
 | Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
-|ECHO |✅ | ✅ |   |  4.14.0.0
+| ECHO |✅ | ✅ |   |  4.14.0.0
 | Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
 | Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
+| Ghostrunner  |  | ✅ | |
+| Ghostrunner |  | ✅ | |
 | GigaBash | ⛔ |   |   | 4.27.2.0  
 | Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0 |
 | Guilty Gear Strive | ✅ |   | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
@@ -220,6 +222,7 @@ Installation instructions:
 | Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0
 | Life is Strange: 2 | ✅ |   |   | 4.16.3.0
 | Little Nightmares | ✅ |   |   | 4.13.1.0
+| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. | The original works. Remastered unknown.
 | Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | 
 | Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2
@@ -242,9 +245,11 @@ Installation instructions:
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
 | Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | | 4.25.0.0
+| Scorn | ✅ | ✅ | |
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
+| Sifu |  | ⛔ | |
 | Snake Pass | ✅ |   |  | 4.14.1.0
 | Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
 | Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2
@@ -268,6 +273,7 @@ Installation instructions:
 | The Gunk  | ✅ |   |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | The Pathless | ✅ |   |   |
+| The Sinking City |  | ✅ | | The original works. Remastered unknown.
 | The Vanishing Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
@@ -277,12 +283,9 @@ Installation instructions:
 | Weird West | ✅ |   |   | 4.26.2.0
 | What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0
 | Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0
-| Ghostrunner  |  | ✅ | |
-| Scorn | ✅ | ✅ | |
-| Ghostrunner |  | ✅ | |
-| Sifu |  | ⛔ | |
-| The Sinking City |  | ✅ | | The original works. Remastered unknown.
-| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. | The original works. Remastered unknown.
+
+
+
 
 # Mod Features
 
