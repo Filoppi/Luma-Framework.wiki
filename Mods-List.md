@@ -275,6 +275,7 @@ Installation instructions:
 | Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1
 | Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
 | Weird West | ✅ |   |   | 4.26.2.0
+| What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0
 | Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0
 | Ghostrunner  |  | ✅ | |
 | Scorn | ✅ | ✅ | |
