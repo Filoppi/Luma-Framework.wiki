@@ -274,7 +274,7 @@ Installation instructions:
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | The Pathless | ✅ |   |   |
 | The Sinking City |  | ✅ | The original works. Remastered unknown. | 
-| The Vanishing Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
+| The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Trek to Yomi | ✅ |   |  | 4.26.2.0
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
