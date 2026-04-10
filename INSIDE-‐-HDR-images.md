@@ -9,7 +9,7 @@ Go to mods list for download
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-17-40" src="https://github.com/user-attachments/assets/8f3d3c0a-954b-48f6-890a-66e0cea94a27" />
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-17-25" src="https://github.com/user-attachments/assets/d9bdd5e2-38b1-47e8-b3af-69a7c9895774" />
 
-<img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-21" src="https://github.com/user-attachments/assets/38c74c32-6c71-46ee-ae82-0974adcdbf0d" />https://github.com/Filoppi/Luma-Framework/wiki/_new
+<img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-21" src="https://github.com/user-attachments/assets/38c74c32-6c71-46ee-ae82-0974adcdbf0d" />
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-11" src="https://github.com/user-attachments/assets/53a7095b-edf2-4276-9f79-7a8f2fb76d04" />
 
 <img width="100%" height="100%" alt="INSIDE 2025-09-18 16-38-33" src="https://github.com/user-attachments/assets/cea872af-bcef-41cb-8bbb-8d1ced437761" />
