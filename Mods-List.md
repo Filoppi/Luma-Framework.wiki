@@ -205,7 +205,6 @@ Installation instructions:
 | Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
 | Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
 | Ghostrunner  |  | ✅ | |
-| Ghostrunner |  | ✅ | |
 | GigaBash | ⛔ |   |   | 4.27.2.0  
 | Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0 |
 | Grounded | ✅ | | | 4.27.2
@@ -277,6 +276,7 @@ Installation instructions:
 | The Sinking City |  | ✅ | The original works. Remastered unknown. | 
 | The Vanishing Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
+| Trek to Yomi | ✅ |   |  | 4.26.2.0
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
 | Tyrant's Realm | ✅ | ✅ | | 4.25.4.0
 | Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1
