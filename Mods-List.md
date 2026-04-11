@@ -248,6 +248,7 @@ Installation instructions:
 | Scorn | ✅ | ✅ | |
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
+| Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
 | Sifu |  | ⛔ | |
 | Snake Pass | ✅ |   |  | 4.14.1.0
