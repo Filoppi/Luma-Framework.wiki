@@ -168,20 +168,20 @@ Installation instructions:
 | Aliens: Fireteam Elite | ✅ | ✅ | | 4.25.0.0
 | Ancestors: The Humankind Odyssey | ✅ |   |   | 4.20.3.0
 | Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
-| Ashen | ✅ | ✅ |   |
+| Ashen | ✅ | ✅ |   | 4.19.2
 | Aven Colony | ⛔ |   |   | 4.16.2.0
 | Biomutant | ✅ | ⛔  | In-game: AA "High" or "Max" | 4.18.0.0 
-| Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" |
+| Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" | 4.21.2
 | Bloodstained: Ritual Of The Night | ✅ |   |  | 4.22.3.0
 | Borderlands 3 | 🚧 |   | Seems to have flickering issues | 4.20.3.0
-| Bramble: The Mountain King | 🚧 |   | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. |
+| Bramble: The Mountain King | 🚧 |   | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0
 | Breathedge | ✅ |   |   | 4.27.2.0
 | Bus Simulator 21 | ⛔ |   |   | 4.26.2.0
 | Call of the Sea | ✅ |   | In-game: Global quality "Epic" | 4.26.2.0
 | Circus Electrique | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 
-| Code Vein | ✅ |   | In-game: AA Highest |
+| Code Vein | ✅ |   | In-game: AA Highest | 4.18.3
 | Coral Island | ✅ |   |   | 4.27.7.0
-| Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0 |
+| Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0
 | Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
 | Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0
@@ -204,12 +204,12 @@ Installation instructions:
 | ECHO |✅ | ✅ |   |  4.14.0.0
 | Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
 | Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
-| Ghostrunner  |  | ✅ | |
+| Ghostrunner  |  | ✅ | | 4.26.2.0
 | GigaBash | ⛔ |   |   | 4.27.2.0  
-| Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0 |
+| Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0
 | Grounded | ✅ | | | 4.27.2
 | Guilty Gear Strive | ✅ |   | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Gylt | ✅ |   |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity
+| Gylt | ✅ |   |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2
 | Hellblade: Senua's Sacrifice  | ✅ |   | -DX11 launch argument | 4.25.0.0
 | Hell Let Loose  | ⛔ |   | blocked by Easy Anti-Cheat | 4.25.0.0
 | It Takes Two | 🚧 |   | Only works on the title screen sequence | 4.26
@@ -222,7 +222,7 @@ Installation instructions:
 | Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0
 | Life is Strange: 2 | ✅ |   |   | 4.16.3.0
 | Little Nightmares | ✅ |   |   | 4.13.1.0
-| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 
+| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 4.27.2
 | Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | 
 | Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2
@@ -264,7 +264,7 @@ Installation instructions:
 | Submerged Hidden Depths | ✅ |   | In-game: AA "High" | 4.26.2.0
 | SUCCUBUS  | ✅ |   |   | 4.24.2.0
 | Supraland  | ✅ |   | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
-| Tales of Arise | ✅ |   | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true |
+| Tales of Arise | ✅ |   | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true | 4.20.3
 | Tandem A Tale of Shadows | ✅ |   |   | 4.26.2.0
 | Tekken 7 | ✅ |   | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0
 | Tell Me Why | ✅ |   |   | 4.20.3.0
@@ -275,7 +275,7 @@ Installation instructions:
 | The Gunk  | ✅ |   |  | 4.26.2.0
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | The Pathless | ✅ |   |   |
-| The Sinking City |  | ✅ | The original works. Remastered unknown. | 
+| The Sinking City |  | ✅ | The original works. Remastered unknown. | 4.20.1
 | The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Trek to Yomi | ✅ |   |  | 4.26.2.0
