@@ -245,7 +245,7 @@ Installation instructions:
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
 | Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | | 4.25.0.0
-| Scorn | ✅ | ✅ |  | 4.27.2.0
+| Scorn | ✅ | ✅ | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0
 | Selfloss | ✅ |   |  | 4.27.2.0
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
