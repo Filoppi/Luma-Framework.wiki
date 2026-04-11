@@ -245,12 +245,13 @@ Installation instructions:
 | RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
 | RUINER | ✅ |   |  | 4.23.0.0
 | Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | | 4.25.0.0
-| Scorn | ✅ | ✅ | |
+| Scorn | ✅ | ✅ |  | 4.27.2.0
+| Selfloss | ✅ |   |  | 4.27.2.0
 | Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
 | Shenmue3 | ✅ |   |  | 4.20.3.0
 | Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
-| Sifu |  | ⛔ | |
+| Sifu |  | ⛔ |  | 4.26.2.0
 | Snake Pass | ✅ |   |  | 4.14.1.0
 | Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
 | Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2
