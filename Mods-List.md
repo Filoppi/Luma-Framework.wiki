@@ -1,6 +1,6 @@
 **Legend**
 
-All of the mods here have HDR added as a baseline; some have additional features.
+Unless otherwise noted, all mods here have HDR added as a baseline; some have additional features, like DLSS/FSR super resolution.
 
 ✅: Working / Playable (➕ improvements planned)
 
