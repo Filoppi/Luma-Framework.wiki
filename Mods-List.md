@@ -62,12 +62,13 @@ Installation instructions:
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
 | Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
-| Batman Arkham Knight |  |  | 💡 |
+| Batman Arkham Knight |  |  | 🚧 |
 | BioShock Infinite | Pumbo |  | 🚧 |
 | Final Fantasy XV |  |  | 🚧 |
 | Mirror's Edge Catalyst | Musa |  | 🚧 |
 | Quantum Break | Pumbo |  | 🚧 |
 | Watch Dogs | Pumbo |  | 🚧 |
+| Deus Ex: Mankind Divided |  |  | 🚧 |
 
 
 # WIP Mods
@@ -134,7 +135,6 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
-| Deus Ex: Mankind Divided | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
