@@ -36,7 +36,7 @@ Installation instructions:
 | Call of Duty: Black Ops III | XgarhontX | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#call-of-duty-black-ops-iii)
 | Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#deus-ex-human-revolution)|
-| Dishonored 2 | Pumbo & Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | ✅ |
+| Dishonored 2 + Death of the Outsider | Pumbo & Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 |
 | FAR: Changing Tides | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | FAR: Lone Sails | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
@@ -62,6 +62,12 @@ Installation instructions:
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
 | Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
+| Batman Arkham Knight |  |  | 💡 |
+| BioShock Infinite | Pumbo |  | 🚧 |
+| Final Fantasy XV |  |  | 🚧 |
+| Mirror's Edge Catalyst | Musa |  | 🚧 |
+| Quantum Break | Pumbo |  | 🚧 |
+| Watch Dogs | Pumbo |  | 🚧 |
 
 
 # WIP Mods
@@ -70,27 +76,21 @@ Installation instructions:
 | Alan Wake 2 | Pumbo | 💡 |
 | Alien: Isolation | Musa & Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
-| Batman Arkham City + Origin + Knight | Pumbo & Musa | 💡 |
+| Batman Arkham City + Origin | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
-| BioShock Infinite | Pumbo | 🚧 |
-| Dishonored 2 + Death of the Outsider | Pumbo & Musa | 🚧 |
 | Dying Light | Pumbo & Musa | 🚧 |
 | Dying Light 2 | Pumbo & Musa | 🚧 | |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
-| Final Fantasy XV | Pumbo | 🚧 |
 | Get Even | Pumbo | 💡 |
 | L.A. Noire | Pumbo | 💡 |
 | Lost Planet 2 | Pumbo | 💡 |
 | Mad Max | Pumbo | 💡 |
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
-| Watch Dogs | Pumbo | 🚧 |
 | Watch Dogs: Legion | Pumbo | 💡 |
 | Metal Gear Solid V | Pumbo | 💡 |
 | Metro Redux (both) | Pumbo | 💡 |
-| Mirror's Edge Catalyst | Musa | 🚧 |
 | Nier: Automata | Pumbo | 💡 |
-| Quantum Break | Pumbo | 🚧 |
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
 | Skate Story | Pumbo | 🚧 |
@@ -148,8 +148,8 @@ Installation instructions:
 | Binary Domain | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 | The Saboteur | Pumbo | 💡 |
-| Kingdom Come: Deliverance | Pumbo | 🚧 |
-| Metaphor: Fantazio | Pumbo | 🚧 |
+| Kingdom Come: Deliverance | * | 🚧 |
+| Metaphor: Fantazio | * | 🚧 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
