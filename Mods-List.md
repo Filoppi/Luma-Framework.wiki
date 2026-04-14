@@ -41,7 +41,7 @@ Installation instructions:
 | FAR: Lone Sails | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
 | Granblue Fantasy: Relink | Izueh | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ |
-| Greedfall | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ |
+| Greedfall | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ | DLSS only (no HDR atm)
 | Hatsune Miku: Project DIVA Mega Mix+ | XgarhontX | [![GameBanana Mod](https://img.shields.io/static/v1?label=GameBanana&message=Download&color=yellow&logo=gamebanana)](https://gamebanana.com/mods/644390) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hatsunemikuprojectdivamegamixplus/mods/15) | ✅ | If bugged, don't use Exclusive Fullscreen. Press (ALT + ENTER) to exit it. |
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#heavy-rain) |
 | Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List/#hollow-knight-silksong) |
@@ -62,13 +62,13 @@ Installation instructions:
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
 | Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
-| Batman Arkham Knight |  |  | 🚧 |
+| Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm)
 | BioShock Infinite | Pumbo |  | 🚧 |
 | Final Fantasy XV |  |  | 🚧 |
 | Mirror's Edge Catalyst | Musa |  | 🚧 |
 | Quantum Break | Pumbo |  | 🚧 |
 | Watch Dogs | Pumbo |  | 🚧 |
-| Deus Ex: Mankind Divided |  |  | 🚧 |
+| Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm)
 
 
 # WIP Mods
