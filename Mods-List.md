@@ -187,10 +187,11 @@ Installation instructions:
 | Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0
 | Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
-| Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0
 | Daemon x Machina | ⛔ |   | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0
-| Days Gone | ⛔ |   |   | 4.10.1.0
+| Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0
 | Daylight | ⛔ |   |  | (?)
+| Daymare: 1998 | ✅ |   | <details><summary>Notes</summary>Works perfectly on its own but crashes if combined with OptiScaler or UUU.</details> | 4.20.2.0
+| Days Gone | ⛔ |   |   | 4.10.1.0
 | Dead Island 2 | ✅ |   | Requires `-dx11` launch argument | 4.25.0.0
 | DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0
 | Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0
