@@ -1,4 +1,3 @@
-* [Home](https://github.com/Filoppi/Luma-Framework/wiki)
 * [Mods List](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List)
   * [Completed Mods](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#completed-mods)
   * [WIP Mods](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#wip-mods)
