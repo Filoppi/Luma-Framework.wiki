@@ -148,6 +148,7 @@ Installation instructions:
 | Binary Domain | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 | The Saboteur | Pumbo | 💡 |
+| REPLACED | Pumbo | 💡 |
 | Kingdom Come: Deliverance | * | 🚧 |
 | Metaphor: Fantazio | * | 🚧 |
 
