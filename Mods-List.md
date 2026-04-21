@@ -51,6 +51,7 @@ Installation instructions:
 | Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
 | Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-II-definitive-edition)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mafia-iii) |
+| Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#nioh)
 | Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) | ✅ |
 | Prey | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
@@ -90,7 +91,6 @@ Installation instructions:
 | Just Cause 4 | Pumbo | 💡 |
 | Watch Dogs: Legion | Pumbo | 💡 |
 | Metal Gear Solid V | Pumbo | 💡 |
-| Metro Redux (both) | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
