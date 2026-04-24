@@ -61,14 +61,14 @@ Installation instructions:
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#thumper)
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#vanquish)
-| Watch Dogs 2 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
+| Watch Dogs 2 | Pumbo+Miru | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#watch-dogs-2)
 | White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
 | Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm)
 | BioShock Infinite | Pumbo |  | 🚧 |
 | Final Fantasy XV |  |  | 🚧 |
 | Mirror's Edge Catalyst | Musa |  | 🚧 |
-| Quantum Break | Pumbo |  | 🚧 |
-| Watch Dogs | Pumbo |  | 🚧 |
+| Quantum Break | Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest/Luma-Quantum_Break.zip) | ✅ |
+| Watch Dogs | Miru |  | 🚧 |
 | Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm)
 
 
