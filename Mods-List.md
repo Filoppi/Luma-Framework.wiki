@@ -67,7 +67,7 @@ Installation instructions:
 | BioShock Infinite | Pumbo |  | 🚧 |
 | Final Fantasy XV |  |  | 🚧 |
 | Mirror's Edge Catalyst | Musa |  | 🚧 |
-| Quantum Break | Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/download/latest/Luma-Quantum_Break.zip) | ✅ |
+| Quantum Break | Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ |
 | Watch Dogs | Miru |  | 🚧 |
 | Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm)
 
