@@ -1,8 +1,8 @@
-* [Mods List](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List)
-  * [Completed Mods](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#completed-mods)
-  * [WIP Mods](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#wip-mods)
-  * [Unreal Engine](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#unreal-engine)
-  * [Mod Features](https://github.com/Filoppi/Luma-Framework/wiki/Mods-List#mod-features)
+* [Mods List](https://github.com/Filoppi/Luma-Framework/wiki)
+  * [Completed Mods](https://github.com/Filoppi/Luma-Framework/wiki#completed-mods)
+  * [WIP Mods](https://github.com/Filoppi/Luma-Framework/wiki#wip-mods)
+  * [Unreal Engine](https://github.com/Filoppi/Luma-Framework/wiki#unreal-engine)
+  * [Mod Features](https://github.com/Filoppi/Luma-Framework/wiki#mod-features)
 * **Luma Screenshots**
   * [Deus Ex: Human Revolution](https://github.com/Filoppi/Luma-Framework/wiki/Deus-Ex:-Human-Revolution-DC-%E2%80%90-HDR-images)
   * [Heavy Rain](https://github.com/Filoppi/Luma-Framework/wiki/Heavy-Rain-%E2%80%90-HDR-images)
