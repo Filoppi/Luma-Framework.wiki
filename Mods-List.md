@@ -1,3 +1,5 @@
+## This page was moved to the [root of the Wiki](https://github.com/Filoppi/Luma-Framework/wiki) 
+
 **Legend**
 
 Unless otherwise noted, all mods here have HDR added as a baseline; some have additional features, like DLSS/FSR super resolution.
