@@ -144,6 +144,8 @@ Installation instructions:
 | Dark Souls Remastered | Pumbo | 💡 |
 | Atlas Fallen | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
+| Sunset Overdrive | Pumbo | 💡 |
+| Singularity | Pumbo | 💡 |
 | Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
 | Binary Domain | Pumbo | 💡 |
