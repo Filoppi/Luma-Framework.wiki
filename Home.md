@@ -52,6 +52,7 @@ Installation instructions:
 | Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
 | Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-II-definitive-edition)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
+| Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
 | Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) | ✅ |
@@ -125,7 +126,7 @@ Installation instructions:
 | Renagade Ops Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
-| Mass effect: Legendary Edition | Pumbo | 💡 |
+| Mass Effect: Legendary Edition | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Kingdom Hearts III | Pumbo | 💡 |
@@ -427,6 +428,11 @@ Installation instructions:
 * Adds PumboAutoHDR to videos and car rear view mirror (it optionally appears while driving, it looked very flat)
 * Boosted the city lights, cuz they were somewhat dim (optional)
 * Allow removal of Film Grain (not advised)
+
+## Mass Effect: Andromeda
+* Replaces the game's TAA with DLAA or FSR 3 Native AA
+* Replaces the game's FXAA with SMAA
+* Forces 16× anisotropic filtering
 
 ## Nioh
 * HDR + reduced bloom + improved grading/tonemapping + HDR effect on videos
