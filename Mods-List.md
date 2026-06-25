@@ -190,6 +190,7 @@ Installation instructions:
 | Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
 | Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0
 | Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0
+| Crymachina | ✅ |   | In-game: anti-aliasing quality set to "Medium" | 4.27
 | Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
 | Daemon x Machina | ⛔ |   | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0
 | Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0
