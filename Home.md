@@ -34,6 +34,7 @@ Installation instructions:
 | BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | Burnout Paradise Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered)
 | Borderlands GOTY Enhanced | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_GOTY_Enhanced.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced)
+| Borderlands 2 and The Pre-Sequel | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip) | ✅ | Requires **dgVoodoo2 v2.87.3** for DX9 -> DX11.<br> Set in `dgVoodoo.conf`:<br>• `OutputAPI`: `d3d11_fl11_0`<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)* | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2-and-the-pre-sequel) |
 | Call of Duty: Black Ops III | XgarhontX | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii)
 | Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
@@ -339,6 +340,19 @@ Installation instructions:
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 * Fixes the game's **movie memory leak** (RAM-growth crash on area transitions or pre-rendered cutscenes)
+
+## Borderlands 2 and The Pre-Sequel
+* Adds **HDR** output
+* Replaces the game's `FXAA` with **SMAA**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds **HDR bloom** with independent **bloom** and **vignette** strength control
+* Adds a smoother **HDR depth-of-field** (toggle + strength)
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Call of Duty: Black Ops III
 * Enables HDR output to preserve emissive/specular highlights previously lost in SDR
