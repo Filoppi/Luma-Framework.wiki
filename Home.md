@@ -56,6 +56,7 @@ Installation instructions:
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
+| Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
 | Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) | ✅ |
 | Prey | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
