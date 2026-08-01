@@ -39,6 +39,7 @@ Installation instructions:
 | Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 |
+| Fallout 4 | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only |
 | FAR: Changing Tides | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | FAR: Lone Sails | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
