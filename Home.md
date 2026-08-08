@@ -56,6 +56,7 @@ Installation instructions:
 | Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-II-definitive-edition)
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
+| Mass Effect Legendary Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Legendary_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
 | Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
 | Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
@@ -130,7 +131,6 @@ Installation instructions:
 | Renagade Ops Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
-| Mass Effect: Legendary Edition | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Kingdom Hearts III | Pumbo | 💡 |
@@ -463,6 +463,18 @@ Installation instructions:
 * Replaces the game's TAA with DLAA or FSR 3 Native AA
 * Replaces the game's FXAA with SMAA
 * Forces 16× anisotropic filtering
+
+## Mass Effect Legendary Edition
+* Works across the whole trilogy
+* Adds a true **HDR** output (replaces the game's AutoHDR-like HDR)
+* Replaces the game's `FXAA` with **SMAA**
+* Replaces the game's `HBAO+` with **XeGTAO** ambient occlusion
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Nioh
 * HDR + reduced bloom + improved grading/tonemapping + HDR effect on videos
