@@ -65,6 +65,7 @@ Installation instructions:
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Shadows of Doubt | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
+| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-The_Witcher_2-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt`<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ |
 | Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper)
 | Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish)
@@ -333,6 +334,7 @@ Installation instructions:
 ## Borderlands GOTY Enhanced
 * Adds **HDR** output
 * Replaces the game's `FXAA` with **SMAA**
+* Replaces the game's `HBAO+` with **XeGTAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **AutoHDR** for the pre-rendered videos
@@ -488,6 +490,18 @@ Installation instructions:
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
+
+## The Witcher 2: Assassins of Kings Enhanced Edition
+* Adds **HDR** output
+* Replaces the game's `FXAA` with **SMAA**
+* Replaces the game's `HBAO+` with **XeGTAO**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Thief (2014)
 * HDR rendering and tonemapping
