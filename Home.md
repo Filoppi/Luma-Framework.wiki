@@ -494,7 +494,7 @@ Installation instructions:
 ## The Witcher 2: Assassins of Kings Enhanced Edition
 * Adds **HDR** output
 * Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `HBAO+` with **XeGTAO**
+* Replaces the game's `SSAO` with **XeGTAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **AutoHDR** for the pre-rendered videos
