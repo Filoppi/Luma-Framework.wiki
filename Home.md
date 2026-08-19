@@ -205,6 +205,7 @@ Installation instructions:
 | DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0
 | Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0
 | DESOLATE  | ✅ |   |   | 4.25.4.0
+| Destroy All Humans! | ✅ |   | In-game: AA "Ultra" | 4.22.3.0
 | Destroy All Humans! – Clone Carnage | ⛔ |   |   | 4.22.3.0
 | Devil's Hunt  | ✅ |   |  | 4.21.1.0
 | Die Young | ✅ |   | In-game: TAA "High" or "Epic" | 4.25.0.0 
@@ -241,12 +242,14 @@ Installation instructions:
 | Mothergunship | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Mordhau | ✅ |   |  | 4.26.2.0
 | NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |   | blocked by Easy Anti-Cheat | 4.16.3.0
+| No More Heroes 3 | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0
 | Orcs Must Die! 3 | ✅ |   | In-game: AA quality "High"   | 4.27.1.0
 | Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | Poppy Playtime | ⛔ |   |   | 5.2.1.0
 | Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0
 | Project : Wingman | ✅ | ✅ | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2
 | Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
+| RAD | ✅ |   | In-game: AA "Ultra" |
 | Redeemer | ✅ |   |  | 4.19.0.0
 | Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0
 | Redout 2 | ✅ |   | -DX11 launch argument | 4.27.2.0
@@ -264,8 +267,10 @@ Installation instructions:
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0
 | Sifu |  | ⛔ |  | 4.26.2.0
 | Snake Pass | ✅ |   |  | 4.14.1.0
+| Solar Ash | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
 | Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
 | Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2
+| SpongeBob SquarePants: The Cosmic Shake | ✅ |   | In-game: AA "Ultra" |
 | Spyro Reignited Trilogy | ✅ |   | In-game: High TAA | 4.19.0.0
 | Star Wars Jedi: Fallen Order | ✅ | ✅ |   | 4.21.2.0
 | State of Decay 2: Juggernaut Edition | ✅ |   |   | 4.13.2.0
