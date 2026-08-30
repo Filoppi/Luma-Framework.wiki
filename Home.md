@@ -49,7 +49,7 @@ Installation instructions:
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki#heavy-rain) |
 | Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#hollow-knight-silksong) |
 | INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki#inside) |
-| Metaphor: ReFantazio | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor.zip) | 🚧 | DLAA/FSRAA only | |
+| Metaphor: ReFantazio | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor.zip) | ✅ | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) | |
 | Just Cause 3 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
 | Lara Croft and the Temple of Osiris | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version |
 | Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
@@ -482,6 +482,12 @@ Installation instructions:
 * Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+
+##  Metaphor: ReFantazio
+* Added DLSS and FSR 3 Super Resolution
+* Added HDR output and improved SDR output (fixed banding from point sampler in color grading LUT)
+* Fixed broken Bloom kernels
+* Added frustum culling to shadow map passes for small performance improvement
 
 ## Nioh
 * HDR + reduced bloom + improved grading/tonemapping + HDR effect on videos
