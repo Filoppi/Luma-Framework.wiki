@@ -153,7 +153,8 @@ Installation instructions:
 | The Saboteur | Pumbo | 💡 |
 | REPLACED | Pumbo | 💡 |
 | Kingdom Come: Deliverance | * | 🚧 |
-| Metaphor: Fantazio | * | 🚧 |
+| Superliminal | Pumbo | 💡 |
+| Viewfinder | Pumbo | 💡 |
 
 # Unreal Engine 
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
