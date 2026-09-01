@@ -57,6 +57,7 @@ Installation instructions:
 | Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Mass Effect Legendary Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Legendary_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
+| Medal of Honor: Airborne | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Medal_of_Honor_Airborne-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
 | Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
 | Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
@@ -482,6 +483,18 @@ Installation instructions:
 * Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+
+## Medal of Honor: Airborne
+- Adds **HDR** output
+- Adds **SMAA** (game doesn't have anti-aliasing)
+- Forces **16× anisotropic filtering**
+- Adds **RCAS** sharpening
+- Adds **AutoHDR** for the pre-rendered videos
+- Adds exposure, saturation, and highlight-desaturation controls
+- Adds **HDR bloom** with independent **bloom** strength control
+- Adds separate **Scene Paper White** and **UI Paper White** controls
+- Adds output **dithering** (reduces banding)
+- Adds a **Hide Gameplay UI** toggle
 
 ##  Metaphor: ReFantazio
 * Added DLSS and FSR 3 Super Resolution
