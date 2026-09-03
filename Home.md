@@ -143,6 +143,7 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
+| Shadows of the Damned Hella Remastered | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
