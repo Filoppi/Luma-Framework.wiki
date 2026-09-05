@@ -58,7 +58,8 @@ Installation instructions:
 | Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Mass Effect Legendary Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Legendary_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
 | Medal of Honor: Airborne | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Medal_of_Honor_Airborne-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
-| Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅➕ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
+| Metal Gear Solid 4: Guns of the Patriots | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. |
+| Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
 | Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
 | Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) | ✅ |
@@ -99,7 +100,8 @@ Installation instructions:
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
 | Watch Dogs: Legion | Pumbo | 💡 |
-| Metal Gear Solid V | Pumbo | 💡 |
+| Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
+| Metal Gear Solid V: The Phantom Pain | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
