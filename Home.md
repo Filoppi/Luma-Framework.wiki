@@ -49,7 +49,7 @@ Installation instructions:
 | Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki#heavy-rain) |
 | Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#hollow-knight-silksong) |
 | INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki#inside) |
-| Metaphor: ReFantazio | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
+| Metaphor: ReFantazio | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
 | Just Cause 3 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
 | Lara Croft and the Temple of Osiris | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version |
 | Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
@@ -62,7 +62,7 @@ Installation instructions:
 | Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
 | Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
 | Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
-| Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5.zip) | ✅ |
+| Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ |
 | Prey | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
 | Shadows of Doubt | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
