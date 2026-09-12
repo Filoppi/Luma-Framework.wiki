@@ -14,302 +14,300 @@ Unless otherwise noted, all mods here have HDR added as a baseline; some have ad
 
 **Note:** If there is a Nexus Mods and GitHub version of a mod, the Nexus one is likely more stable but outdated.
 
-**FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon, which is more universal). 
+**FAQ:** Some games will use the same 32-bit / 64-bit Luma Unity addon.  This addon won't work in other Unity games that it wasn't designed for (in contrast to the RenoDX Unity addon, which is more universal).
 
 Backup Unity addon downloads: [**x32**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine-x32.zip) | [**x64**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)
 
 Installation instructions:
-- Extract all the files directly in the game's main executable folder (replace the previous ones if you are updating)
-- If you already had a ReShade installation (dxgi.dll), overwrite it unless it's the same version. If you have other mods that use the dxgi.dll file, find a way to proxy them
-- Boot the game
-- Press home to bring out the ReShade and Luma menus (if they don't appear, ReShade or Luma failed to install or run)
-- Customize the settings if you'd like; the defaults are already good and pick up on your display calibration
+* Extract all the files directly in the game's main executable folder (replace the previous ones if you are updating)
+* If you already had a ReShade installation (dxgi.dll), overwrite it unless it's the same version. If you have other mods that use the dxgi.dll file, find a way to proxy them
+* Boot the game
+* Press home to bring out the ReShade and Luma menus (if they don't appear, ReShade or Luma failed to install or run)
+* Customize the settings if you'd like; the defaults are already good and pick up on your display calibration
 
 # Completed Mods
 
 | Name | Author | Download Link |   Status   | Special Notes | Features |
 |------|--------|---------------|------------|---------------|----------|
-| Alfred Hitchcock – Vertigo | Pumbo | [**Unity 64-bit**](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| BioShock Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/bioshock/mods/94) | ✅ | |
-| BioShock 2 Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
-| Burnout Paradise Remastered | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered)
-| Borderlands GOTY Enhanced | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_GOTY_Enhanced.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced)
-| Borderlands 2 and The Pre-Sequel | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2-and-the-pre-sequel) |
-| Call of Duty: Black Ops III | XgarhontX | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii)
-| Cocoon | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Deus Ex: Human Revolution | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
-| Dishonored 2 + Death of the Outsider | Pumbo & Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 |
-| Fallout 4 | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only |
-| FAR: Changing Tides | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| FAR: Lone Sails | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Final Fantasy VII Remake | Izueh |[GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ |
-| Granblue Fantasy: Relink | Izueh | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ |
-| Greedfall | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ | DLSS only (no HDR atm)
-| Hatsune Miku: Project DIVA Mega Mix+ | XgarhontX | [![GameBanana Mod](https://img.shields.io/static/v1?label=GameBanana&message=Download&color=yellow&logo=gamebanana)](https://gamebanana.com/mods/644390) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hatsunemikuprojectdivamegamixplus/mods/15) | ✅ | If bugged, don't use Exclusive Fullscreen. Press (ALT + ENTER) to exit it. |
-| Heavy Rain | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki#heavy-rain) |
-| Hollow Knight: Silksong | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#hollow-knight-silksong) |
-| INSIDE | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki#inside) |
-| Metaphor: ReFantazio | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
-| Just Cause 3 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
-| Lara Croft and the Temple of Osiris | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version |
-| Lego City: Undercover | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ |
-| Mafia II: Definitive Edition | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-II-definitive-edition)
-| Mafia III | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
-| Mass Effect: Andromeda | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
-| Mass Effect Legendary Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Legendary_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
-| Medal of Honor: Airborne | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Medal_of_Honor_Airborne-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
-| Metal Gear Solid 4: Guns of the Patriots | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. |
-| Metro Redux (2033 and Last Light) | Jon | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. |
-| Middle-earth: Shadow of War | Garamond | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only |
-| Nioh | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh)
-| Persona 5 Royal | Idarion | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ |
-| Prey | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip) . [![Nexus Mods](https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange&logo=nexusmods)](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ |
-| Prince of Persia: The Lost Crown | Pumbo & Ersh | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Shadows of Doubt | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ |
-| Trine 5 | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ |
-| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-The_Witcher_2-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3** - set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt`<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024` | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
-| Thief | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ |
-| Thumper | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper)
-| Vanquish | Pumbo | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish)
-| Watch Dogs 2 | Pumbo+Miru | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2)
-| White Knuckle | Pumbo | [Unity 64-bit](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ |
-| Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm)
-| BioShock Infinite | Pumbo |  | 🚧 |
-| Final Fantasy XV |  |  | 🚧 |
-| Mirror's Edge Catalyst | Musa |  | 🚧 |
-| Quantum Break | Musa | [GitHub](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ |
-| Watch Dogs | Miru |  | 🚧 |
-| Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm)
-
+| Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
+| BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
+| Borderlands 2 and The Pre-Sequel | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_2_and_The_Pre-Sequel-x32.zip) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2-and-the-pre-sequel) |
+| Borderlands GOTY Enhanced | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Borderlands_GOTY_Enhanced.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
+| Burnout Paradise Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered) |
+| Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
+| Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Deus Ex: Human Revolution | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
+| Dishonored 2 + Death of the Outsider | Pumbo & Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 | | |
+| Fallout 4 | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only | |
+| FAR: Changing Tides | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| FAR: Lone Sails | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Final Fantasy VII Remake | Izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ | | |
+| Granblue Fantasy: Relink | Izueh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ | | |
+| Greedfall | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ | DLSS only (no HDR atm) | |
+| Hatsune Miku: Project DIVA Mega Mix+ | XgarhontX | [![GameBanana Mod][gb]](https://gamebanana.com/mods/644390)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/hatsunemikuprojectdivamegamixplus/mods/15) | ✅ | If bugged, don't use Exclusive Fullscreen. Press (ALT + ENTER) to exit it. | |
+| Heavy Rain | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Heavy_Rain.zip) | ✅ | Ultrawide might only work on Steam | [📌](https://github.com/Filoppi/Luma-Framework/wiki#heavy-rain) |
+| Hollow Knight: Silksong | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#hollow-knight-silksong) |
+| INSIDE | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki#inside) |
+| Just Cause 3 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
+| Lara Croft and the Temple of Osiris | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version | |
+| Lego City: Undercover | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#lego-city-undercover) |
+| Mafia II: Definitive Edition | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-ii-definitive-edition) |
+| Mafia III | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
+| Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
+| Mass Effect Legendary Edition | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Legendary_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
+| Mass Effect: Andromeda | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
+| Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
+| Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
+| Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
+| Metro Redux (2033 and Last Light) | Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | Requires using windowed/borderless windowed modes, either via mods or setting fullscreen off in the game's config file. | |
+| Middle-earth: Shadow of War | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only | |
+| Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
+| Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
+| Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
+| Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
+| Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt`<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
+| Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
+| Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
+| Trine 5 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ | | |
+| Vanquish | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
+| Watch Dogs 2 | Pumbo+Miru | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2) |
+| White Knuckle | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ | | |
+| Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm) | |
+| BioShock Infinite | Pumbo |  | 🚧 | | |
+| Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm) | |
+| Final Fantasy XV |  |  | 🚧 | | |
+| Mirror's Edge Catalyst | Musa |  | 🚧 | | |
+| Watch Dogs | Miru |  | 🚧 | | |
 
 # WIP Mods
+
 | Name | Author | Status |
 |------|--------|--------|
 | Alan Wake 2 | Pumbo | 💡 |
 | Alien: Isolation | Musa & Pumbo | 💡 |
+| Amnesia: The Bunker | Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
+| Atlas Fallen | Pumbo | 💡 |
 | Batman Arkham City + Origin | Pumbo & Musa | 💡 |
 | Beyond Two Souls | Pumbo | 🚧 |
+| Binary Domain | Pumbo | 💡 |
+| Crysis Remastered Series | Pumbo | 💡 |
+| Dark Souls Remastered | Pumbo | 💡 |
+| Dead Space 2 | Pumbo | 💡 |
+| Devil May Cry 4 | Pumbo | 💡 |
+| Devotion | Pumbo | 💡 |
+| Doom 3 | Pumbo | 💡 |
 | Dying Light | Pumbo & Musa | 🚧 |
-| Dying Light 2 | Pumbo & Musa | 🚧 | |
+| Dying Light 2 | Pumbo & Musa | 🚧 |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
+| Evil West | Pumbo | 💡 |
+| F.E.A.R. Series | Pumbo | 💡 |
+| Generation Zero | Pumbo | 💡 |
 | Get Even | Pumbo | 💡 |
-| L.A. Noire | Pumbo | 💡 |
-| Lost Planet 2 | Pumbo | 💡 |
-| Mad Max | Pumbo | 💡 |
+| Grand Theft Auto IV | Pumbo | 💡 |
+| Hellblade: Senua's Sacrifice | Pumbo | 💡 |
+| Homefront: The Revolution | Pumbo | 💡 |
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
-| Watch Dogs: Legion | Pumbo | 💡 |
+| Kingdom Come: Deliverance | * | 🚧 |
+| Kingdom Hearts III | Pumbo | 💡 |
+| Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
+| L.A. Noire | Pumbo | 💡 |
+| Life Is Strange 2 | Pumbo | 💡 |
+| Little Nightmares Series | Pumbo | 💡 |
+| Lost Planet 2 | Pumbo | 💡 |
+| Lucky's Tale | Pumbo | 💡 |
+| Mad Max | Pumbo | 💡 |
+| Max Payne 3 | Pumbo | 💡 |
+| Metal Gear Rising | Pumbo | 💡 |
 | Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
 | Metal Gear Solid V: The Phantom Pain | Pumbo | 💡 |
+| Mirror's Edge | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
-| Resident Evil 5 | Pumbo | 💡 |
-| Saints Row Series | Pumbo | 💡 |
-| Skate Story | Pumbo | 🚧 |
-| Sleeping Dogs | Pumbo | 💡 |
-| Trine 4 | Pumbo | 💡 |
-| Psychonauts 2 | Pumbo | 💡 |
+| Nioh II | Pumbo | 💡 |
+| Observer: System Redux | Pumbo | 💡 |
 | Ori and the Blind Forest | Pumbo | 💡 |
 | Ori and the Will of the Wisps | Pumbo | 💡 |
-| Dead Space 2 | Pumbo | 💡 |
-| Amnesia: The Bunker | Pumbo | 💡 |
-| SOMA | Pumbo | 💡 |
-| Generation Zero | Pumbo | 💡 |
-| Metal Gear Rising | Pumbo | 💡 |
-| Mirror's Edge | Pumbo | 💡 |
-| The Witness | Pumbo | 💡 |
-| Subnautica | Pumbo | 💡 |
-| Doom 3 | Pumbo | 💡 |
+| Psychonauts 2 | Pumbo | 💡 |
 | Rage 2 | Pumbo | 💡 |
-| Crysis Remastered Series | Pumbo | 💡 |
-| F.E.A.R. Series | Pumbo | 💡 |
-| Stalker Series | Pumbo | 💡 |
-| What Remains of Edith Finch | Pumbo | 💡 |
-| Life Is Strange 2 | Pumbo | 💡 |
-| Observer: System Redux | Pumbo | 💡 |
-| Homefront: The Revolution | Pumbo | 💡 |
-| Little Nightmares Series | Pumbo | 💡 |
-| Devotion | Pumbo | 💡 |
-| Lucky's Tale | Pumbo | 💡 |
-| Yooka-Replaylee | Pumbo | 💡 |
 | Renagade Ops Series | Pumbo | 💡 |
-| Devil May Cry 4 | Pumbo | 💡 |
-| Titanfall 2 | Pumbo | 💡 |
-| The Surge | Pumbo | 💡 |
-| Hellblade: Senua's Sacrifice | Pumbo | 💡 |
-| Kingdom Hearts III | Pumbo | 💡 |
-| System  Shock (2023) | Pumbo | 💡 |
-| Stray | Pumbo | 💡 |
-| The Medium | Pumbo | 💡 |
-| Shadow Warrior Series | Pumbo | 💡 |
-| Somerville | Pumbo | 💡 |
-| Grand Theft Auto IV | Pumbo | 💡 |
-| Evil West | Pumbo | 💡 |
-| Shadows of the Damned Hella Remastered | Pumbo | 💡 |
-| Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
-| Shenmue I & II | Pumbo | 💡 |
-| Max Payne 3 | Pumbo | 💡 |
-| Yakuza Kiwami I & II | Pumbo | 💡 |
-| Sonic X Shadow Generations | Pumbo | 💡 |
-| Dark Souls Remastered | Pumbo | 💡 |
-| Atlas Fallen | Pumbo | 💡 |
-| Steelrising | Pumbo | 💡 |
-| Sunset Overdrive | Pumbo | 💡 |
-| Singularity | Pumbo | 💡 |
-| Kingdoms of Amalur: Re-Reckoning | Pumbo | 💡 |
-| Nioh II | Pumbo | 💡 |
-| Binary Domain | Pumbo | 💡 |
-| The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
-| The Saboteur | Pumbo | 💡 |
 | REPLACED | Pumbo | 💡 |
-| Kingdom Come: Deliverance | * | 🚧 |
+| Resident Evil 5 | Pumbo | 💡 |
+| Saints Row Series | Pumbo | 💡 |
+| Shadow Warrior Series | Pumbo | 💡 |
+| Shadows of the Damned Hella Remastered | Pumbo | 💡 |
+| Shenmue I & II | Pumbo | 💡 |
+| Singularity | Pumbo | 💡 |
+| Skate Story | Pumbo | 🚧 |
+| Sleeping Dogs | Pumbo | 💡 |
+| SOMA | Pumbo | 💡 |
+| Somerville | Pumbo | 💡 |
+| Sonic X Shadow Generations | Pumbo | 💡 |
+| Stalker Series | Pumbo | 💡 |
+| Steelrising | Pumbo | 💡 |
+| Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
+| Stray | Pumbo | 💡 |
+| Subnautica | Pumbo | 💡 |
+| Sunset Overdrive | Pumbo | 💡 |
+| System  Shock (2023) | Pumbo | 💡 |
+| The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
+| The Medium | Pumbo | 💡 |
+| The Saboteur | Pumbo | 💡 |
+| The Surge | Pumbo | 💡 |
+| The Witness | Pumbo | 💡 |
+| Titanfall 2 | Pumbo | 💡 |
+| Trine 4 | Pumbo | 💡 |
+| Watch Dogs: Legion | Pumbo | 💡 |
+| What Remains of Edith Finch | Pumbo | 💡 |
+| Yakuza Kiwami I & II | Pumbo | 💡 |
+| Yooka-Replaylee | Pumbo | 💡 |
 
-# Unreal Engine 
+# Unreal Engine
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
 
 ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, and Native HDR, at the moment in requires DX11 (it might work in UE5 games too).**
 
-💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini  
+💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini
 
 | Name | DLSS/FSR | HDR | Notes | UE version |
 |------|--------|-------|-------|-------|
-| Abiotic Factor  | ✅ |   | -DX11 launch argument | 5.4.4.0
-| Abzu | ⛔ | ✅ |  | 4.12.5.0
-| Ace Combat 7: Skies Unknown | ✅ |   | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18
-| Agony UNRATED  | ✅ |   |   | 4.17.2.0
-| Alchemy Garden | ✅ |   |   | 4.27.2.0
-| Aliens: Fireteam Elite | ✅ | ✅ | | 4.25.0.0
-| Ancestors: The Humankind Odyssey | ✅ |   |   | 4.20.3.0
-| Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0
-| Ashen | ✅ | ✅ |   | 4.19.2
-| Aven Colony | ⛔ |   |   | 4.16.2.0
-| Biomutant | ✅ | ⛔  | In-game: AA "High" or "Max" | 4.18.0.0 
-| Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" | 4.21.2
-| Bloodstained: Ritual Of The Night | ✅ |   |  | 4.22.3.0
-| Borderlands 3 | 🚧 |   | Seems to have flickering issues | 4.20.3.0
-| Bramble: The Mountain King | 🚧 |   | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0
-| Breathedge | ✅ |   |   | 4.27.2.0
-| Bus Simulator 21 | ⛔ |   |   | 4.26.2.0
-| Call of the Sea | ✅ |   | In-game: Global quality "Epic" | 4.26.2.0
-| Chess Ultra | ✅ |   |   | 4.18.1.0
-| Circus Electrique | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 
-| Code Vein | ✅ |   | In-game: AA Highest | 4.18.3
-| Coral Island | ✅ |   |   | 4.27.7.0
-| Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0
-| Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
-| Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0
-| Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0
-| Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
-| Daemon x Machina | ⛔ |   | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0
-| Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0
-| Daylight | ⛔ |   |  | (?)
-| Daymare: 1998 | ✅ |   | <details><summary>Notes</summary>Works perfectly on its own but crashes if combined with OptiScaler or UUU.</details> | 4.20.2.0
-| Days Gone | ⛔ |   |   | 4.10.1.0
-| Dead Island 2 | ✅ |   | Requires `-dx11` launch argument | 4.25.0.0
-| DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0
-| Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0
-| DESOLATE  | ✅ |   |   | 4.25.4.0
-| Destroy All Humans! | ✅ |   | In-game: AA "Ultra" | 4.22.3.0
-| Destroy All Humans! – Clone Carnage | ⛔ |   |   | 4.22.3.0
-| Devil's Hunt  | ✅ |   |  | 4.21.1.0
-| Die Young | ✅ |   | In-game: TAA "High" or "Epic" | 4.25.0.0 
-| DNF Duel | ✅ |   | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 
-| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
-| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15
-| ECHO | 🚧 | ✅ | <details><summary>Issues</summary>DLAA stopped working after first level. While its working with AutoExposure: On light sources are strobing, with AutoExposure: Off antialiasing became much worse.</details> |  4.14.0.0
-| Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0
-| Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0
-| Ghostrunner  |  | ✅ | | 4.26.2.0
-| GigaBash | ⛔ |   |   | 4.27.2.0  
-| Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0
-| Grounded | ✅ | | | 4.27.2
-| Guilty Gear Strive | ✅ |   | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Gylt | ✅ |   |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2
-| Hellblade: Senua's Sacrifice  | ✅ |   | -DX11 launch argument | 4.25.0.0
-| Hell Let Loose  | ⛔ |   | blocked by Easy Anti-Cheat | 4.25.0.0
-| It Takes Two | 🚧 |   | Only works on the title screen sequence | 4.26
-| Just Die Already | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Kao the Kangaroo | ✅ |   | In-game: AA "High" |
-| Kholat | ⛔ |   |   | 4.7.5.3
-| Kid A Mnesia Exhibition  | ✅ |   |  | 4.26.2.0
-| KINGDOM HEARTS III + Re Mind (DLC) | ✅ |   | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17
-| Layers of Fear 2  | ✅ |   |   | 4.21.2.0
-| Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0
-| Life is Strange: 2 | ✅ |   |   | 4.16.3.0
-| Little Nightmares | ✅ |   |   | 4.13.1.0
-| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 4.27.2
-| Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2
-| Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | 
-| Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2
-| Maneater | ✅ |   |  | 4.25.0.0
-| Mothergunship | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Mordhau | ✅ |   |  | 4.26.2.0
-| NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |   | blocked by Easy Anti-Cheat | 4.16.3.0
-| No More Heroes 3 | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0
-| Octopath Traveler | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details>   |
-| Orcs Must Die! 3 | ✅ |   | In-game: AA quality "High"   | 4.27.1.0
-| Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2
-| Poppy Playtime | ⛔ |   |   | 5.2.1.0
-| Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0
-| Project : Wingman | ✅ | ✅ | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2
-| Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0
-| RAD | ✅ |   | In-game: AA "Ultra" |
-| Redeemer | ✅ |   |  | 4.19.0.0
-| Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0
-| Redout 2 | ✅ |   | -DX11 launch argument | 4.27.2.0
-| Relicta | ✅ |   |  | 4.25.0.0
-| Remnant: From the Ashes | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0
-| Rime | ⛔ | ✅ |  | 4.12.5.0
-| RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2
-| RUINER | ✅ |   |  | 4.23.0.0
-| Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | | 4.25.0.0
-| Scorn | ✅ | ✅ | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0
-| Selfloss | ✅ |   |  | 4.27.2.0
-| Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. |
-| Shenmue3 | ✅ |   |  | 4.20.3.0
-| Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0
-| Sherwood Extreme | 🚧 |   |  | 4.25.4.0
-| Sifu |  | ⛔ |  | 4.26.2.0
-| Snake Pass | ✅ |   |  | 4.14.1.0
-| Solar Ash | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0
-| Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1
-| Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2
-| SpongeBob SquarePants: The Cosmic Shake | ✅ |   | In-game: AA "Ultra" |
-| Spyro Reignited Trilogy | ✅ |   | In-game: High TAA | 4.19.0.0
-| Star Wars Jedi: Fallen Order | ✅ | ✅ |   | 4.21.2.0
-| State of Decay 2: Juggernaut Edition | ✅ |   |   | 4.13.2.0
-| Steel Rats | ✅ |   |  | 4.19.2.0
-| Stray | ✅ |   |   | 4.27.2
-| Styx: Shards of Darkness | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0
-| Submerged Hidden Depths | ✅ |   | In-game: AA "High" | 4.26.2.0
-| SUCCUBUS  | ✅ |   |   | 4.24.2.0
-| Supraland  | ✅ |   | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0
-| Tales of Arise | ✅ |   | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true | 4.20.3
-| Tandem A Tale of Shadows | ✅ |   |   | 4.26.2.0
-| Tekken 7 | ✅ |   | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0
-| Tell Me Why | ✅ |   |   | 4.20.3.0
-| Tetris Effect: Connected | ✅ |   | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0
-| The Ascent  | ✅ | ✅  | -DX11 launch argument | 4.26.4.0
-| The Awesome Adventures of Captain Spirit | ✅ |   |   | 4.16.3.0
-| The Dark Pictures Anthology: Man of Medan | ✅ |   |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0
-| The Gunk  | ✅ |   |  | 4.26.2.0
-| The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
-| The Pathless | ✅ |   |   |
-| The Sinking City |  | ✅ | The original works. Remastered unknown. | 4.20.1
-| The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
-| Tiny Tina's Wonderlands | ✅ |   |
-| Trek to Yomi | ✅ |   |  | 4.26.2.0
-| Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
-| Tyrant's Realm | ✅ | ✅ | | 4.25.4.0
-| Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1
-| Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0
-| Weird West | ✅ |   |   | 4.26.2.0
-| What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0
-| Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0
-
-
-
+| Abiotic Factor  | ✅ |   | -DX11 launch argument | 5.4.4.0 |
+| Abzu | ⛔ | ✅ |  | 4.12.5.0 |
+| Ace Combat 7: Skies Unknown | ✅ |   | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18 |
+| Agony UNRATED  | ✅ |   |   | 4.17.2.0 |
+| Alchemy Garden | ✅ |   |   | 4.27.2.0 |
+| Aliens: Fireteam Elite | ✅ | ✅ | | 4.25.0.0 |
+| Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0 |
+| Ancestors: The Humankind Odyssey | ✅ |   |   | 4.20.3.0 |
+| Ashen | ✅ | ✅ |   | 4.19.2 |
+| Aven Colony | ⛔ |   |   | 4.16.2.0 |
+| Biomutant | ✅ | ⛔  | In-game: AA "High" or "Max" | 4.18.0.0 |
+| Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" | 4.21.2 |
+| Bloodstained: Ritual Of The Night | ✅ |   |  | 4.22.3.0 |
+| Borderlands 3 | 🚧 |   | Seems to have flickering issues | 4.20.3.0 |
+| Bramble: The Mountain King | 🚧 |   | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0 |
+| Breathedge | ✅ |   |   | 4.27.2.0 |
+| Bus Simulator 21 | ⛔ |   |   | 4.26.2.0 |
+| Call of the Sea | ✅ |   | In-game: Global quality "Epic" | 4.26.2.0 |
+| Chess Ultra | ✅ |   |   | 4.18.1.0 |
+| Circus Electrique | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
+| Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0 |
+| Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0 |
+| Code Vein | ✅ |   | In-game: AA Highest | 4.18.3 |
+| Coral Island | ✅ |   |   | 4.27.7.0 |
+| Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0 |
+| Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 |
+| Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
+| Daemon x Machina | ⛔ |   | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0 |
+| Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0 |
+| Daylight | ⛔ |   |  | (?) |
+| Daymare: 1998 | ✅ |   | <details><summary>Notes</summary>Works perfectly on its own but crashes if combined with OptiScaler or UUU.</details> | 4.20.2.0 |
+| Days Gone | ⛔ |   |   | 4.10.1.0 |
+| Dead Island 2 | ✅ |   | Requires `-dx11` launch argument | 4.25.0.0 |
+| DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0 |
+| Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0 |
+| DESOLATE  | ✅ |   |   | 4.25.4.0 |
+| Destroy All Humans! | ✅ |   | In-game: AA "Ultra" | 4.22.3.0 |
+| Destroy All Humans! – Clone Carnage | ⛔ |   |   | 4.22.3.0 |
+| Devil's Hunt  | ✅ |   |  | 4.21.1.0 |
+| Die Young | ✅ |   | In-game: TAA "High" or "Epic" | 4.25.0.0 |
+| DNF Duel | ✅ |   | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 |
+| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
+| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
+| ECHO | 🚧 | ✅ | <details><summary>Issues</summary>DLAA stopped working after first level. While its working with AutoExposure: On light sources are strobing, with AutoExposure: Off antialiasing became much worse.</details> |  4.14.0.0 |
+| Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0 |
+| Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0 |
+| Ghostrunner  |  | ✅ | | 4.26.2.0 |
+| GigaBash | ⛔ |   |   | 4.27.2.0 |
+| Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0 |
+| Grounded | ✅ | | | 4.27.2 |
+| Guilty Gear Strive | ✅ |   | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Gylt | ✅ |   |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2 |
+| Hell Let Loose  | ⛔ |   | blocked by Easy Anti-Cheat | 4.25.0.0 |
+| Hellblade: Senua's Sacrifice  | ✅ |   | -DX11 launch argument | 4.25.0.0 |
+| It Takes Two | 🚧 |   | Only works on the title screen sequence | 4.26 |
+| Just Die Already | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Kao the Kangaroo | ✅ |   | In-game: AA "High" | |
+| Kholat | ⛔ |   |   | 4.7.5.3 |
+| Kid A Mnesia Exhibition  | ✅ |   |  | 4.26.2.0 |
+| KINGDOM HEARTS III + Re Mind (DLC) | ✅ |   | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17 |
+| Layers of Fear 2  | ✅ |   |   | 4.21.2.0 |
+| Life is Strange: 2 | ✅ |   |   | 4.16.3.0 |
+| Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0 |
+| Little Nightmares | ✅ |   |   | 4.13.1.0 |
+| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 4.27.2 |
+| Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
+| Maneater | ✅ |   |  | 4.25.0.0 |
+| Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | |
+| Mordhau | ✅ |   |  | 4.26.2.0 |
+| Mothergunship | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2 |
+| NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |   | blocked by Easy Anti-Cheat | 4.16.3.0 |
+| No More Heroes 3 | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
+| Octopath Traveler | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details>   | |
+| Orcs Must Die! 3 | ✅ |   | In-game: AA quality "High"   | 4.27.1.0 |
+| Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
+| Poppy Playtime | ⛔ |   |   | 5.2.1.0 |
+| Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0 |
+| Project : Wingman | ✅ | ✅ | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2 |
+| Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0 |
+| RAD | ✅ |   | In-game: AA "Ultra" | |
+| Redeemer | ✅ |   |  | 4.19.0.0 |
+| Redout 2 | ✅ |   | -DX11 launch argument | 4.27.2.0 |
+| Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0 |
+| Relicta | ✅ |   |  | 4.25.0.0 |
+| Remnant: From the Ashes | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0 |
+| Rime | ⛔ | ✅ |  | 4.12.5.0 |
+| RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2 |
+| RUINER | ✅ |   |  | 4.23.0.0 |
+| Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | 4.25.0.0 |
+| Scorn | ✅ | ✅ | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0 |
+| Selfloss | ✅ |   |  | 4.27.2.0 |
+| Shenmue3 | ✅ |   |  | 4.20.3.0 |
+| Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0 |
+| Sherwood Extreme | 🚧 |   |  | 4.25.4.0 |
+| Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. | |
+| Sifu |  | ⛔ |  | 4.26.2.0 |
+| Snake Pass | ✅ |   |  | 4.14.1.0 |
+| Solar Ash | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1 |
+| Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2 |
+| SpongeBob SquarePants: The Cosmic Shake | ✅ |   | In-game: AA "Ultra" | |
+| Spyro Reignited Trilogy | ✅ |   | In-game: High TAA | 4.19.0.0 |
+| Star Wars Jedi: Fallen Order | ✅ | ✅ |   | 4.21.2.0 |
+| State of Decay 2: Juggernaut Edition | ✅ |   |   | 4.13.2.0 |
+| Steel Rats | ✅ |   |  | 4.19.2.0 |
+| Stray | ✅ |   |   | 4.27.2 |
+| Styx: Shards of Darkness | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0 |
+| Submerged Hidden Depths | ✅ |   | In-game: AA "High" | 4.26.2.0 |
+| SUCCUBUS  | ✅ |   |   | 4.24.2.0 |
+| Supraland  | ✅ |   | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0 |
+| Tales of Arise | ✅ |   | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true | 4.20.3 |
+| Tandem A Tale of Shadows | ✅ |   |   | 4.26.2.0 |
+| Tekken 7 | ✅ |   | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0 |
+| Tell Me Why | ✅ |   |   | 4.20.3.0 |
+| Tetris Effect: Connected | ✅ |   | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0 |
+| The Ascent  | ✅ | ✅  | -DX11 launch argument | 4.26.4.0 |
+| The Awesome Adventures of Captain Spirit | ✅ |   |   | 4.16.3.0 |
+| The Dark Pictures Anthology: Man of Medan | ✅ |   |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0 |
+| The Gunk  | ✅ |   |  | 4.26.2.0 |
+| The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
+| The Pathless | ✅ |   |   | |
+| The Sinking City |  | ✅ | The original works. Remastered unknown. | 4.20.1 |
+| The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0 |
+| Tiny Tina's Wonderlands | ✅ |   | | |
+| Trek to Yomi | ✅ |   |  | 4.26.2.0 |
+| Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0 |
+| Tyrant's Realm | ✅ | ✅ | | 4.25.4.0 |
+| Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1 |
+| Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
+| Weird West | ✅ |   |   | 4.26.2.0 |
+| What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0 |
+| Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0 |
 
 # Mod Features
 
@@ -319,6 +317,33 @@ Installation instructions:
 * Fixes fog raising blacks
 * Improves quality of many post process effects
 * Includes the crash fix mod to fix the common crashes
+
+## Borderlands 2 and The Pre-Sequel
+* Adds **HDR** output
+* Replaces the game's `FXAA` with **SMAA**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds **HDR bloom** with independent **bloom** and **vignette** strength control
+* Adds a smoother **HDR depth-of-field** (toggle + strength)
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Borderlands GOTY Enhanced
+* Adds **HDR** output
+* Replaces the game's `FXAA` with **SMAA**
+* Replaces the game's `HBAO+` with **XeGTAO**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds independent **bloom** and **lens-flare** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Fixes the game's **movie memory leak** (RAM-growth crash on area transitions or pre-rendered cutscenes)
 
 ## Burnout Paradise Remastered
 * HDR rendering (16 bit, against original 8 bit rendering with no dynamic range) (including the reflections)
@@ -337,36 +362,9 @@ Installation instructions:
 * Fixed MSAA depth downscale not being done properly, lowering the quality of SSAO, DoF, Particles and Motion Blur
 * Improved particles rendering (they had issues with their additional depth downscale)
 * Improve UI look, given the fire boost effect was very HDR and was all clipped (it's tonemapped too now)
-* Fixed Videos playback being done in the wrong color space (BT.601), causing reds to shift, and added AutoHDR on videos 
+* Fixed Videos playback being done in the wrong color space (BT.601), causing reds to shift, and added AutoHDR on videos
 * Improved Ultrawide support by hiding unnecessary UI black bars that reduced the FOV and cropped UI out (this game does weird stuff in UW)
 * Added DoF toggle setting
-
-## Borderlands GOTY Enhanced
-* Adds **HDR** output
-* Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `HBAO+` with **XeGTAO**
-* Forces **16× anisotropic filtering**
-* Adds **RCAS** sharpening
-* Adds **AutoHDR** for the pre-rendered videos
-* Adds exposure, contrast, saturation, and highlight-desaturation controls
-* Adds independent **bloom** and **lens-flare** strength control
-* Adds separate **Scene Paper White** and **UI Paper White** controls
-* Adds output **dithering** (reduces banding)
-* Adds a **Hide Gameplay UI** toggle
-* Fixes the game's **movie memory leak** (RAM-growth crash on area transitions or pre-rendered cutscenes)
-
-## Borderlands 2 and The Pre-Sequel
-* Adds **HDR** output
-* Replaces the game's `FXAA` with **SMAA**
-* Forces **16× anisotropic filtering**
-* Adds **RCAS** sharpening
-* Adds **AutoHDR** for the pre-rendered videos
-* Adds exposure, contrast, saturation, and highlight-desaturation controls
-* Adds **HDR bloom** with independent **bloom** and **vignette** strength control
-* Adds a smoother **HDR depth-of-field** (toggle + strength)
-* Adds separate **Scene Paper White** and **UI Paper White** controls
-* Adds output **dithering** (reduces banding)
-* Adds a **Hide Gameplay UI** toggle
 
 ## Call of Duty: Black Ops III
 * Enables HDR output to preserve emissive/specular highlights previously lost in SDR
@@ -471,10 +469,17 @@ Installation instructions:
 * Boosted the city lights, cuz they were somewhat dim (optional)
 * Allow removal of Film Grain (not advised)
 
-## Mass Effect: Andromeda
-* Replaces the game's TAA with DLAA or FSR 3 Native AA
-* Replaces the game's FXAA with SMAA
-* Forces 16× anisotropic filtering
+## Mass Effect
+* Adds **HDR** output
+* Adds **SMAA** (game doesn't have anti-aliasing)
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, saturation, and highlight-desaturation controls
+* Adds **HDR bloom** with independent **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Mass Effect Legendary Edition
 * Works across the whole trilogy
@@ -488,19 +493,24 @@ Installation instructions:
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 
-## Medal of Honor: Airborne
-- Adds **HDR** output
-- Adds **SMAA** (game doesn't have anti-aliasing)
-- Forces **16× anisotropic filtering**
-- Adds **RCAS** sharpening
-- Adds **AutoHDR** for the pre-rendered videos
-- Adds exposure, saturation, and highlight-desaturation controls
-- Adds **HDR bloom** with independent **bloom** strength control
-- Adds separate **Scene Paper White** and **UI Paper White** controls
-- Adds output **dithering** (reduces banding)
-- Adds a **Hide Gameplay UI** toggle
+## Mass Effect: Andromeda
+* Replaces the game's TAA with DLAA or FSR 3 Native AA
+* Replaces the game's FXAA with SMAA
+* Forces 16× anisotropic filtering
 
-##  Metaphor: ReFantazio
+## Medal of Honor: Airborne
+* Adds **HDR** output
+* Adds **SMAA** (game doesn't have anti-aliasing)
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, saturation, and highlight-desaturation controls
+* Adds **HDR bloom** with independent **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Metaphor: ReFantazio
 * Added DLSS and FSR 3 Super Resolution
 * Added HDR output and improved SDR output (fixed banding from point sampler in color grading LUT)
 * Fixed broken Bloom kernels
@@ -550,3 +560,9 @@ Installation instructions:
 ## Watch Dogs 2
 * Added HDR tonemapping+output
 * Fixed shadow flickering heavily
+
+<!-- Download badge definitions. Referenced from the Completed Mods table. -->
+[gh]: https://img.shields.io/static/v1?label=GitHub&message=Download&color=24292e&logo=github&logoColor=white
+[gh-unity]: https://img.shields.io/static/v1?label=GitHub&message=Unity%2064-bit&color=24292e&logo=github&logoColor=white
+[nexus]: https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange
+[gb]: https://img.shields.io/static/v1?label=GameBanana&message=Download&color=yellow&logo=gamebanana
