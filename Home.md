@@ -45,7 +45,7 @@ Installation instructions:
 | FAR: Lone Sails | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Far Cry 5 | HenDGS | [![GitHub][gh]](https://github.com/HenDGS/fc5-dlss/releases/latest)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/farcry5/mods/258) | ✅ | DLSS/DLAA; borderless native scRGB HDR support. RenoDX is optional. | |
 | Final Fantasy VII Remake | izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ | | |
-| [Final Fantasy XV](#final-fantasy-xv) | izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_XV.zip)  | ✅ | DLSS + HDR and more. | |
+| Final Fantasy XV | izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_XV.zip)  | ✅ | DLSS + HDR and more. | [📌](#final-fantasy-xv)|
 | Granblue Fantasy: Relink | Izueh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ | | |
 | Greedfall | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ | DLSS only (no HDR atm) | |
 | Hatsune Miku: Project DIVA Mega Mix+ | XgarhontX | [![GameBanana Mod][gb]](https://gamebanana.com/mods/644390)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/hatsunemikuprojectdivamegamixplus/mods/15) | ✅ | If bugged, don't use Exclusive Fullscreen. Press (ALT + ENTER) to exit it. | |
