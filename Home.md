@@ -44,7 +44,8 @@ Installation instructions:
 | FAR: Changing Tides | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | FAR: Lone Sails | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Far Cry 5 | HenDGS | [![GitHub][gh]](https://github.com/HenDGS/fc5-dlss/releases/latest)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/farcry5/mods/258) | ✅ | DLSS/DLAA; borderless native scRGB HDR support. RenoDX is optional. | |
-| Final Fantasy VII Remake | Izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ | | |
+| Final Fantasy VII Remake | izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_VII_Remake.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/finalfantasy7remake/mods/1974) | ✅ | | |
+| [Final Fantasy XV](#final-fantasy-xv) | izueh |[![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Final_Fantasy_XV.zip)  | ✅ | DLSS + HDR and more. | |
 | Granblue Fantasy: Relink | Izueh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Granblue_Fantasy_Relink.zip) | ✅ | | |
 | Greedfall | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-GreedFall.zip) | ✅ | DLSS only (no HDR atm) | |
 | Hatsune Miku: Project DIVA Mega Mix+ | XgarhontX | [![GameBanana Mod][gb]](https://gamebanana.com/mods/644390)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/hatsunemikuprojectdivamegamixplus/mods/15) | ✅ | If bugged, don't use Exclusive Fullscreen. Press (ALT + ENTER) to exit it. | |
@@ -80,7 +81,6 @@ Installation instructions:
 | Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm) | |
 | BioShock Infinite | Pumbo |  | 🚧 | | |
 | Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm) | |
-| Final Fantasy XV |  |  | 🚧 | | |
 | Mirror's Edge Catalyst | Musa |  | 🚧 | | |
 | Watch Dogs | Miru |  | 🚧 | | |
 
@@ -407,6 +407,16 @@ Installation instructions:
 * Fixes projectile decals being fully black and not displaying normal maps properly
 * Fixes ambient occlusion having screen space noise, that made it visually intrusive
 * The UI scaling fix is integrated in the mod, and is customizable with a slider to have UI of your preferred size
+
+## Final Fantasy XV
+
+* Improved HDR grading:
+  - Disabled incorrect gamut compression used in vanilla grading.
+  - Restore SDR tonemap curve in HDR mode (Less constrasty).
+  - Extended HDR highlights.
+* Added DLSS/FSR AA and upscaling.
+* Fixed visible dithering patterns like in hair and dirt overlays.
+* Added custom sharpness controls.
 
 ## Heavy Rain
 * Adds HDR rendering (the game just clipped)
