@@ -335,10 +335,12 @@ Installation instructions:
 
 ## Borderlands GOTY Enhanced
 * Adds **HDR** output
+* Adds **DLAA** and **FSR 3 Native AA**
 * Replaces the game's `FXAA` with **SMAA**
 * Replaces the game's `HBAO+` with **XeGTAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds independent **bloom** and **lens-flare** strength control
