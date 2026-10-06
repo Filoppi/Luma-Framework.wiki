@@ -499,12 +499,15 @@ Installation instructions:
 ## Mass Effect Legendary Edition
 * Works across the whole trilogy
 * Adds a true **HDR** output (replaces the game's AutoHDR-like HDR)
+* Adds **DLSS** and **FSR 3** Super Resolution with a render scale slider
 * Replaces the game's `FXAA` with **SMAA**
 * Replaces the game's `HBAO+` with **XeGTAO** ambient occlusion
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
-* Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Replaces the game's bloom with **HDR bloom**, with independent **bloom**, **vignette**, and **film-grain** strength control
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 
