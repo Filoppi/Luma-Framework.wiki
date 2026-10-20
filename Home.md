@@ -59,7 +59,7 @@ Installation instructions:
 | Mafia III | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
 | Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
-| Mass Effect: Andromeda | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | DLAA/FSR 3 Native AA only | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
+| Mass Effect: Andromeda | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mass_Effect_Andromeda.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
 | Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
@@ -71,7 +71,7 @@ Installation instructions:
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
-| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt`<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
+| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
 | Trine 5 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ | | |
@@ -524,9 +524,19 @@ Installation instructions:
 * Adds a **Hide Gameplay UI** toggle
 
 ## Mass Effect: Andromeda
-* Replaces the game's TAA with DLAA or FSR 3 Native AA
-* Replaces the game's FXAA with SMAA
-* Forces 16× anisotropic filtering
+* Replaces the game's **HDR** tonemap
+* Replaces the game's `TAA` with **DLSS** and **FSR 3** Super Resolution with a render scale slider
+* Replaces the game's `FXAA` with **SMAA**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Fixes the game's TAA jitter, and adds a toggle to turn off its TAA sharpening
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds **bloom**, **vignette**, **film-grain**, and **chromatic aberration** strength controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Medal of Honor: Airborne
 * Adds **HDR** output
@@ -561,10 +571,12 @@ Installation instructions:
 
 ## The Witcher 2: Assassins of Kings Enhanced Edition
 * Adds **HDR** output
+* Adds **DLSS** and **FSR 3** Super Resolution with a render scale slider
 * Replaces the game's `FXAA` with **SMAA**
 * Replaces the game's `SSAO` with **XeGTAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds separate **Scene Paper White** and **UI Paper White** controls
