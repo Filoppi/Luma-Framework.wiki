@@ -11,3 +11,4 @@
   * [Just Cause 3](https://github.com/Filoppi/Luma-Framework/wiki/Just-Cause-3-%E2%80%90-HDR-images)
   * [Thumper](https://github.com/Filoppi/Luma-Framework/wiki/Thumper-%E2%80%90-HDR-images)
   * [Persona 5 Royal](https://github.com/Filoppi/Luma-Framework/wiki/Persona-5-Royal-Showcase)
+  * [Metro Redux](https://github.com/Filoppi/Luma-Framework/wiki/Metro-Redux-images)
