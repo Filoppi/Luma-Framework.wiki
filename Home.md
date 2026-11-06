@@ -55,6 +55,7 @@ Installation instructions:
 | Just Cause 3 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
 | Lara Croft and the Temple of Osiris | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version | |
 | Lego City: Undercover | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#lego-city-undercover) |
+| Mafia: Definitive Edition | williamstosh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_Definitive_Edition.zip) | ✅ | DLAA only (no HDR). Requires an RTX GPU.<br>Set the in-game Anti-Aliasing to Low. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-definitive-edition) |
 | Mafia II: Definitive Edition | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-ii-definitive-edition) |
 | Mafia III | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
@@ -62,15 +63,19 @@ Installation instructions:
 | Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
 | Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
+| Metal Gear Solid V: The Phantom Pain | Valerian | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip) | ✅ | FSR 4 / FSR 3 / DLSS only (no HDR).<br>Requires Motion Blur on and Post-Processing High or above. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-solid-v-the-phantom-pain) |
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
 | Metro Redux (2033 and Last Light) | Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | | |
 | Middle-earth: Shadow of War | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only | |
+| NieR Replicant | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-NieR_Replicant.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nier-replicant) |
 | Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
 | Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
 | Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
+| Saints Row: The Third Remastered | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Saints_Row_The_Third_Remastered.zip) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR 3, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Sunset Overdrive | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Sunset_Overdrive.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
@@ -126,7 +131,6 @@ Installation instructions:
 | Max Payne 3 | Pumbo | 💡 |
 | Metal Gear Rising | Pumbo | 💡 |
 | Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
-| Metal Gear Solid V: The Phantom Pain | Pumbo | 💡 |
 | Mirror's Edge | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
@@ -153,7 +157,6 @@ Installation instructions:
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Stray | Pumbo | 💡 |
 | Subnautica | Pumbo | 💡 |
-| Sunset Overdrive | Pumbo | 💡 |
 | System  Shock (2023) | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 | The Medium | Pumbo | 💡 |
@@ -459,6 +462,13 @@ Installation instructions:
 * Improved post process and AA
 * Fixed cutscenes being stretched in Ultrawide (use the Rose UW mod for the rest)
 
+## Mafia: Definitive Edition
+* Replaces the game's forced temporal AA with **DLAA**
+* Cancels the game's second temporal resolve, which overwrote DLAA on characters, skin and transparencies
+* Fixes motion vectors scale and captures the main depth for DLSS
+* Adds optional **RCAS** sharpening
+* Keeps the game's own tonemapping and output (no HDR)
+
 ## Mafia II: Definitive Edition
 * Added HDR rendering and tonemapping+output
 * Added SDR tonemapping (the game had none, it simply just clipped)
@@ -550,11 +560,22 @@ Installation instructions:
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 
+## Metal Gear Solid V: The Phantom Pain
+* Replaces the game's `FXAA` with **FSR 4**, **FSR 3** or **DLSS** at native resolution (DLSS is untested)
+* Rebuilds camera motion vectors from depth in full precision (the game's velocity buffer is 8 bit)
+* Doesn't load in Metal Gear Online
+
 ## Metaphor: ReFantazio
 * Added DLSS and FSR 3 Super Resolution
 * Added HDR output and improved SDR output (fixed banding from point sampler in color grading LUT)
 * Fixed broken Bloom kernels
 * Added frustum culling to shadow map passes for small performance improvement
+
+## NieR Replicant
+* Adds **HDR** output
+* Adds **DLSS** and **FSR** Super Resolution
+* Fixes fog artefacts with dynamic resolution scaling
+* Fixes particles randomly disappearing
 
 ## Nioh
 * HDR + reduced bloom + improved grading/tonemapping + HDR effect on videos
@@ -568,6 +589,33 @@ Installation instructions:
 ## Prey
 * See Nexus link
 * Upcoming: DLSS improvements, Custom FoV improvements, performance improvements, HDR improvements
+
+## Saints Row: The Third Remastered
+* Adds **HDR** output
+* Replaces the game's `TAA` with **DLAA** and **FSR 3 Native AA**
+* Replaces the game's `FXAA` with **SMAA**
+* Replaces the game's `SSAO` with **XeGTAO**
+* Forces **16× anisotropic filtering**
+* Fixes the game's TAA jitter
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and color grading controls
+* Adds **vignette** and **film-grain** strength controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Sunset Overdrive
+* Adds **HDR** output
+* Adds **DLAA** and **FSR 3 Native AA**
+* Replaces the game's `SMAA` with a sharper **SMAA**, with optional **SMAA T2x**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and color grading controls
+* Adds **bloom** and **film-grain** strength controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Fixes the "corrupted save" warning at every start
 
 ## The Witcher 2: Assassins of Kings Enhanced Edition
 * Adds **HDR** output
