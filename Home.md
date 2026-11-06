@@ -562,8 +562,6 @@ Installation instructions:
 
 ## Metal Gear Solid V: The Phantom Pain
 * Replaces the game's `FXAA` with **FSR 4**, **FSR 3** or **DLSS** at native resolution (DLSS is untested)
-* Rebuilds camera motion vectors from depth in full precision (the game's velocity buffer is 8 bit)
-* Doesn't load in Metal Gear Online
 
 ## Metaphor: ReFantazio
 * Added DLSS and FSR 3 Super Resolution
