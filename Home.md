@@ -32,9 +32,9 @@ Installation instructions:
 | Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
-| Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
+| Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
 | Borderlands GOTY Enhanced | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandsgotyenhanced/mods/103) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
-| Borderlands: The Pre-Sequel | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandspresequel/mods/108) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-the-pre-sequel) |
+| Borderlands: The Pre-Sequel | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandspresequel/mods/108) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-the-pre-sequel) |
 | Burnout Paradise Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered) |
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
 | Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
@@ -325,22 +325,24 @@ Installation instructions:
 
 ## Borderlands 2
 * Adds **HDR** output
-* Replaces the game's `FXAA` with **SMAA**
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds **HDR bloom** with independent **bloom** and **vignette** strength control
-* Adds a smoother **HDR depth-of-field** (toggle + strength)
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+* Fixes out-of-memory crashes with the **UHD Texture Pack**
 
 ## Borderlands GOTY Enhanced
 * Adds **HDR** output
-* Adds **DLAA** and **FSR 3 Native AA**
-* Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `HBAO+` with **XeGTAO**
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
+* Replaces the game's `HBAO+` with **GT-VBAO** or **XeGTAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **NVIDIA Reflex**
@@ -354,16 +356,18 @@ Installation instructions:
 
 ## Borderlands: The Pre-Sequel
 * Adds **HDR** output
-* Replaces the game's `FXAA` with **SMAA**
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds **HDR bloom** with independent **bloom** and **vignette** strength control
-* Adds a smoother **HDR depth-of-field** (toggle + strength)
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+* Fixes out-of-memory crashes with the **UHD Texture Pack**
 
 ## Burnout Paradise Remastered
 * HDR rendering (16 bit, against original 8 bit rendering with no dynamic range) (including the reflections)
