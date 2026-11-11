@@ -154,6 +154,7 @@ Installation instructions:
 | Sonic X Shadow Generations | Pumbo | 💡 |
 | Stalker Series | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
+| Shadows of the Damned: Hella Remastered | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Stray | Pumbo | 💡 |
 | Subnautica | Pumbo | 💡 |
