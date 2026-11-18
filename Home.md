@@ -70,6 +70,7 @@ Installation instructions:
 | NieR Replicant | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-NieR_Replicant.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nier-replicant) |
 | Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
 | Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
+| Persona 5 Strikers | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/persona5strikers/mods/17) | ✅ | Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#persona-5-strikers) |
 | Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
@@ -588,6 +589,19 @@ Installation instructions:
 * Add Vignette toggle
 * Fix most materials not using anisotropic filtering, looking extremely blurry
 * Added FXAA (game had no AA)
+
+## Persona 5 Strikers
+* Adds **HDR** output
+* Adds **DLSS**, **FSR 3/4** and **XeSS** Super Resolution with a render scale slider
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
+* Replaces the game's `SSAO` with **XeGTAO**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds exposure, saturation, highlight-desaturation, and color grading controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds a **bloom** strength control
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Prey
 * See Nexus link
