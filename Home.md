@@ -114,7 +114,6 @@ Installation instructions:
 | Evil West | Pumbo | 💡 |
 | F.E.A.R. Series | Pumbo | 💡 |
 | Generation Zero | Pumbo | 💡 |
-| Get Even | Pumbo | 💡 |
 | Grand Theft Auto IV | Pumbo | 💡 |
 | Hellblade: Senua's Sacrifice | Pumbo | 💡 |
 | Homefront: The Revolution | Pumbo | 💡 |
@@ -145,7 +144,6 @@ Installation instructions:
 | Resident Evil 5 | Pumbo | 💡 |
 | Saints Row Series | Pumbo | 💡 |
 | Shadow Warrior Series | Pumbo | 💡 |
-| Shadows of the Damned Hella Remastered | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Singularity | Pumbo | 💡 |
 | Skate Story | Pumbo | 🚧 |
@@ -315,6 +313,8 @@ Installation instructions:
 | Weird West | ✅ |   |   | 4.26.2.0 |
 | What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0 |
 | Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0 |
+| Shadows of the Damned: Hella Remastered | ⛔ | ✅ | UE3
+| Get Even | ⛔ | ✅ | UE3
 
 # Mod Features
 
