@@ -82,7 +82,7 @@ Installation instructions:
 | Alien: Isolation | Musa & Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Batman Arkham City + Origin | Pumbo & Musa | 💡 |
-| Beyond Two Souls | Pumbo | 🚧 |
+| Beyond: Two Souls | Pumbo | 🚧 |
 | Dying Light | Pumbo & Musa | 🚧 |
 | Dying Light 2 | Pumbo & Musa | 🚧 | |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
