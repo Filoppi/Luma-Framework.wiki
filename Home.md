@@ -61,7 +61,7 @@ Installation instructions:
 | Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
 | Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
 | Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
-| Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | Requires **dgVoodoo2 v2.81.3** or **dgVoodoo2 v2.87.3**<details><summary>dgVoodoo2 setup</summary>Set these in `dgVoodoo.conf`:<br>**[General]**<br>• `OutputAPI`: `d3d11_fl11_0`<br>**[DirectX]**<br>• `VideoCard`: `geforce_9800_gt` *(fixes dynamic shadows)*<br>• `dgVoodooWatermark`: `false` *(removes the dgVoodoo watermark)*<br>• `VRAM`: `1024`</details> | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
+| Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
 | Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
 | Metal Gear Solid V: The Phantom Pain | Valerian | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip) | ✅ | FSR 4 / FSR 3 / DLSS only (no HDR).<br>Requires Motion Blur on and Post-Processing High or above. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-solid-v-the-phantom-pain) |
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
@@ -558,11 +558,13 @@ Installation instructions:
 
 ## Medal of Honor: Airborne
 * Adds **HDR** output
-* Adds **SMAA** (game doesn't have anti-aliasing)
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Adds **SMAA** or **SMAA T2x** (game doesn't have anti-aliasing)
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
-* Adds exposure, saturation, and highlight-desaturation controls
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds **HDR bloom** with independent **bloom** strength control
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
