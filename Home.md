@@ -59,6 +59,7 @@ Installation instructions:
 | Mafia II: Definitive Edition | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_II_Definitive_Edition.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-ii-definitive-edition) |
 | Mafia III | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_III.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-iii) |
 | Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
+| Mass Effect 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect2/mods/465) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-2) |
 | Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
 | Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
@@ -522,6 +523,20 @@ Installation instructions:
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, and highlight-desaturation controls
 * Adds **HDR bloom** with independent **bloom** and **vignette** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Mass Effect 2
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Adds **SMAA** or **SMAA T2x** (game doesn't have anti-aliasing)
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
