@@ -77,6 +77,8 @@ Installation instructions:
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
 | Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
+| Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
+| Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
 | Saints Row: The Third Remastered | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Saints_Row_The_Third_Remastered.zip) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR 3, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Sunset Overdrive | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Sunset_Overdrive.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
@@ -653,6 +655,36 @@ Installation instructions:
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
 * Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Saints Row: Gat out of Hell
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Adds **SMAA** or **SMAA T2x**
+* Replaces the game's `MSAA` with an HDR-aware **MSAA** with alpha to coverage
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **HDR bloom** with independent **bloom**, **vignette**, and **film-grain** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Saints Row: The Third
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Adds **SMAA** or **SMAA T2x**
+* Replaces the game's `MSAA` with an HDR-aware **MSAA** with alpha to coverage
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **HDR bloom** with independent **bloom** strength control
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
