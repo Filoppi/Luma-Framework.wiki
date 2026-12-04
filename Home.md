@@ -686,14 +686,15 @@ Installation instructions:
 
 ## The Witcher 2: Assassins of Kings Enhanced Edition
 * Adds **HDR** output
-* Adds **DLSS** and **FSR 3** Super Resolution with a render scale slider
+* Adds **DLSS**, **FSR 3/4** and **XeSS** Super Resolution with a render scale slider
 * Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `SSAO` with **XeGTAO**
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
-* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** and **vignette** strength controls
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
