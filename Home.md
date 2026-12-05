@@ -79,7 +79,7 @@ Installation instructions:
 | Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
 | Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
 | Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
-| Saints Row: The Third Remastered | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Saints_Row_The_Third_Remastered.zip) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR 3, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
+| Saints Row: The Third Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3remaster/mods/57) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR/XeSS and SMAA T2x, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Sunset Overdrive | DristoforColumb | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Sunset_Overdrive.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
@@ -690,16 +690,18 @@ Installation instructions:
 * Adds a **Hide Gameplay UI** toggle
 
 ## Saints Row: The Third Remastered
-* Adds **HDR** output
-* Replaces the game's `TAA` with **DLAA** and **FSR 3 Native AA**
-* Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `SSAO` with **XeGTAO**
+* Fixes the game's native **HDR** output
+* Replaces the game's `TAA` with **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA**, or its `TAA` with **SMAA T2x**
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Forces **16× anisotropic filtering**
 * Fixes the game's TAA jitter
 * Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
-* Adds exposure, contrast, saturation, and color grading controls
-* Adds **vignette** and **film-grain** strength controls
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom**, **vignette**, and **film-grain** strength controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 
