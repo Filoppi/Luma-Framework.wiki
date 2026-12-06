@@ -30,6 +30,7 @@ Installation instructions:
 | Name | Author | Download Link |   Status   | Special Notes | Features |
 |------|--------|---------------|------------|---------------|----------|
 | Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
 | BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
 | Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
@@ -322,6 +323,28 @@ Installation instructions:
 | Get Even | ⛔ | ✅ | UE3
 
 # Mod Features
+
+## Bayonetta
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Adds **SMAA** or **SMAA T2x**
+* Replaces the game's `bloom` with a higher-resolution **bloom**
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Adds **high-resolution shadows**
+* Keeps shadow softness, depth of field and SSAO at their 720p size at higher resolutions
+* Replaces the game's frame limiter with a precise one
+* Runs the real-time cutscenes at **60 fps**
+* Precompiles shaders to reduce stutter the first time an effect appears
 
 ## BioShock 2 Remastered
 * Adds HDR and SDR tonemapping support (the game just clipped)
