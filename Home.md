@@ -65,6 +65,7 @@ Installation instructions:
 | Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
 | Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
+| Metal Gear Rising: Revengeance | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/metalgearrisingrevengeance/mods/1195) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS.<br>Large Address Aware patch recommended. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-rising-revengeance) |
 | Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
 | Metal Gear Solid V: The Phantom Pain | Valerian | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip) | ✅ | FSR 4 / FSR 3 / DLSS only (no HDR).<br>Requires Motion Blur on and Post-Processing High or above. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-solid-v-the-phantom-pain) |
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
@@ -137,7 +138,6 @@ Installation instructions:
 | Lucky's Tale | Pumbo | 💡 |
 | Mad Max | Pumbo | 💡 |
 | Max Payne 3 | Pumbo | 💡 |
-| Metal Gear Rising | Pumbo | 💡 |
 | Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
@@ -626,6 +626,23 @@ Installation instructions:
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+
+## Metal Gear Rising: Revengeance
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Adds **SMAA** or **SMAA T2x**
+* Replaces the game's `bloom` with a higher-resolution **bloom**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Works with Steam006's **PC Fix** (its ReShade version)
 
 ## Metal Gear Solid V: The Phantom Pain
 * Replaces the game's `FXAA` with **FSR 4**, **FSR 3** or **DLSS** at native resolution (DLSS is untested)
