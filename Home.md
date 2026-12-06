@@ -85,6 +85,7 @@ Installation instructions:
 | Sunset Overdrive | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/sunsetoverdrive/mods/13) | ✅ | Enable SSAO in Video (Advanced) for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
+| Thief: The Dark Project Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1578429029436883155/1578429029436883155) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-the-dark-project-remastered) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
 | Trine 5 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ | | |
 | Vanquish | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
@@ -764,6 +765,20 @@ Installation instructions:
 * Improved SDR tonemapping
 * Improved sun shafts quality
 
+## Thief: The Dark Project Remastered
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `SMAA` with **SMAA** or **SMAA T2x**
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Fixes the pre-rendered videos' colors (the game decoded the BT.709 videos with the BT.601 matrix)
+
 ## Thumper
 * Fix Ultrawide Vignette being way stronger than at 16:9
 * Allow disabling lens distortion
@@ -784,3 +799,4 @@ Installation instructions:
 [gh-unity]: https://img.shields.io/static/v1?label=GitHub&message=Unity%2064-bit&color=24292e&logo=github&logoColor=white
 [nexus]: https://img.shields.io/static/v1?label=Nexus%20Mods&message=Download&color=orange
 [gb]: https://img.shields.io/static/v1?label=GameBanana&message=Download&color=yellow&logo=gamebanana
+[discord]: https://img.shields.io/static/v1?label=Discord&message=Download&color=5865F2&logo=discord&logoColor=white
