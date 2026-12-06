@@ -70,6 +70,7 @@ Installation instructions:
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
 | Metro Redux (2033 and Last Light) | Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | | |
 | Middle-earth: Shadow of War | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only | |
+| Mirror's Edge | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/mirrorsedge/mods/41) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mirrors-edge) |
 | NieR Replicant | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-NieR_Replicant.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nier-replicant) |
 | Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
 | Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
@@ -138,7 +139,6 @@ Installation instructions:
 | Max Payne 3 | Pumbo | 💡 |
 | Metal Gear Rising | Pumbo | 💡 |
 | Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
-| Mirror's Edge | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
 | Observer: System Redux | Pumbo | 💡 |
@@ -635,6 +635,21 @@ Installation instructions:
 * Added HDR output and improved SDR output (fixed banding from point sampler in color grading LUT)
 * Fixed broken Bloom kernels
 * Added frustum culling to shadow map passes for small performance improvement
+
+## Mirror's Edge
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Adds **SMAA** or **SMAA T2x**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## NieR Replicant
 * Adds **HDR** output
