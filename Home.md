@@ -90,7 +90,7 @@ Installation instructions:
 | Thief: The Dark Project Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/thiefthedarkprojectremastered/mods/2) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-the-dark-project-remastered) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
 | Trine 5 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ | | |
-| Vanquish | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Vanquish-x32.zip) | ✅ | Requires dgVoodoo to DX11 (separate download) | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
+| Vanquish | DristoforColumb & Pumbo | [![Nexus Mods][nexus]](https://www.nexusmods.com/vanquish/mods/13) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS.<br>Frame rate fixes need the Steam version. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
 | Watch Dogs 2 | Pumbo+Miru | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2) |
 | White Knuckle | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ | | |
 | Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm) | |
@@ -816,11 +816,21 @@ Installation instructions:
 * Allow disabling lens distortion
 
 ## Vanquish
-* Added HDR rendering and tonemapping+output (the game didn't have any despite having a setting to enable HDR rendering)
-* Added better SDR mode with tonemapping (the game was just clipped)
-* Reworked color grading to look better on modern displays (e.g. less hue shifts, less crushed blacks, etc)
-* Improved FXAA implementation
-* Fixed bloom from being highly unstable (not downscaled properly) and stretched in ultrawide
+* Adds **HDR** output
+* Improves SDR tonemapping
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
+* Replaces the game's `bloom` with a higher-resolution **bloom**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Fixes the gameplay bugs at frame rates over 30 FPS (homing, aiming, beam damage, stuns and timers)
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Watch Dogs 2
 * Added HDR tonemapping+output
