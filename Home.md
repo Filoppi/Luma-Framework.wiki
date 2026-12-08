@@ -39,6 +39,7 @@ Installation instructions:
 | Burnout Paradise Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered) |
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
 | Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
+| Dark Souls Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579802170818039808) | 🚧 | In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS/Luma TAA and SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered) |
 | Deus Ex: Human Revolution | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa & Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 | | |
 | Fallout 4 | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only | |
@@ -79,7 +80,7 @@ Installation instructions:
 | Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
-| Resident Evil 4 (2005) | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794) | ✅ | Large Address Aware patch required.<br>In-game Anti-Aliasing on for the Luma MSAA. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#resident-evil-4-2005) |
+| Resident Evil 4 (2005) | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794) | 🚧 | Large Address Aware patch required.<br>In-game Anti-Aliasing on for the Luma MSAA. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#resident-evil-4-2005) |
 | Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
 | Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
 | Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
@@ -113,7 +114,6 @@ Installation instructions:
 | Beyond Two Souls | Pumbo | 🚧 |
 | Binary Domain | Pumbo | 💡 |
 | Crysis Remastered Series | Pumbo | 💡 |
-| Dark Souls Remastered | Pumbo | 💡 |
 | Dead Space 2 | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
@@ -429,6 +429,20 @@ Installation instructions:
 * “Fake WCG” via Rec.709 decode
 * AutoHDR for loading movies (PumboAutoHDR by Filoppi)
 * Key visual sliders: Bloom, Lens Dirt, X-ray Outline, Motion Blur, ADS Sights, etc.
+
+## Dark Souls Remastered
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4**, **XeSS** and **Luma TAA** as native-resolution anti-aliasing
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
+* Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## Deus Ex: Human Revolution
 * Fully restores the original post process color grading and bloom (the DC removed color grading and worsened bloom) (this is similar to the Gold Filter Restoration mod, however Luma automatically selects the right color filter by level, as it used to be, instead of using a fixed preset)
