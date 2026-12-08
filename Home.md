@@ -84,7 +84,7 @@ Installation instructions:
 | Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
-| Resident Evil 4 (2005) | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794) | 🚧 | Large Address Aware patch required.<br>In-game Anti-Aliasing on for the Luma MSAA. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#resident-evil-4-2005) |
+| Resident Evil 4 (2005) | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794) | 🚧 | Large Address Aware patch required.<br>In-game Anti-Aliasing on for the Luma MSAA, off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#resident-evil-4-2005) |
 | Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
 | Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
 | Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
@@ -755,6 +755,7 @@ Installation instructions:
 
 ## Resident Evil 4 (2005)
 * Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
 * Replaces the game's `MSAA` with a more accurate **MSAA**
 * Adds **SMAA**
 * Forces **16× anisotropic filtering**
