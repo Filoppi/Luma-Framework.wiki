@@ -40,6 +40,9 @@ Installation instructions:
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
 | Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Dark Souls Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579802170818039808) | 🚧 | In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS and SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered) |
+| Dead Space | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
+| Dead Space 2 | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
+| Dead Space 3 | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
 | Deus Ex: Human Revolution | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa & Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 | | |
 | Fallout 4 | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only | |
@@ -115,7 +118,6 @@ Installation instructions:
 | Beyond Two Souls | Pumbo | 🚧 |
 | Binary Domain | Pumbo | 💡 |
 | Crysis Remastered Series | Pumbo | 💡 |
-| Dead Space 2 | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
 | Doom 3 | Pumbo | 💡 |
@@ -441,6 +443,20 @@ Installation instructions:
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
 * Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Dead Space Trilogy
+* One mod for **Dead Space**, **Dead Space 2** and **Dead Space 3**
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's anti-aliasing with **SMAA** or **SMAA T2x**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
