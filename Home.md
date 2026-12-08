@@ -30,11 +30,11 @@ Installation instructions:
 | Name | Author | Download Link |   Status   | Special Notes | Features |
 |------|--------|---------------|------------|---------------|----------|
 | Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
-| Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
+| Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
 | BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
 | Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
-| Borderlands GOTY Enhanced | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandsgotyenhanced/mods/103) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
+| Borderlands GOTY Enhanced | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandsgotyenhanced/mods/103) | ✅ | Enable Anti-Aliasing for SMAA and RCAS.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
 | Borderlands: The Pre-Sequel | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandspresequel/mods/108) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-the-pre-sequel) |
 | Burnout Paradise Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered) |
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
@@ -67,16 +67,16 @@ Installation instructions:
 | Mass Effect | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect/mods/291) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect) |
 | Mass Effect 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect2/mods/465) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-2) |
 | Mass Effect 3 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffect3/mods/1082) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-3) |
-| Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
-| Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
+| Mass Effect Legendary Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectlegendaryedition/mods/3413) | ✅ | Enable Anti-Aliasing for SMAA and RCAS.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-legendary-edition) |
+| Mass Effect: Andromeda | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/masseffectandromeda/mods/1351) | ✅ | In-game Anti-Aliasing: TAA for DLSS/FSR, FXAA for SMAA. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mass-effect-andromeda) |
 | Medal of Honor: Airborne | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/medalofhonorairborne/mods/14) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#medal-of-honor-airborne) |
-| Metal Gear Rising: Revengeance | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/metalgearrisingrevengeance/mods/1195) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS.<br>Large Address Aware patch recommended. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-rising-revengeance) |
+| Metal Gear Rising: Revengeance | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/metalgearrisingrevengeance/mods/1195) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x.<br>Large Address Aware patch recommended. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-rising-revengeance) |
 | Metal Gear Solid 4: Guns of the Patriots | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_4_Guns_of_the_Patriots.zip) | ✅ | Compatible with all other fix mods. | |
 | Metal Gear Solid V: The Phantom Pain | Valerian | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metal_Gear_Solid_V_The_Phantom_Pain.zip) | ✅ | FSR 4 / FSR 3 / DLSS only (no HDR).<br>Requires Motion Blur on and Post-Processing High or above. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metal-gear-solid-v-the-phantom-pain) |
 | Metaphor: ReFantazio | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metaphor_ReFantazio.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#metaphor-refantazio) |
 | Metro Redux (2033 and Last Light) | Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Metro_Redux.zip) | ✅ | | |
 | Middle-earth: Shadow of War | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Middle-earth_Shadow_of_War.zip) | 🚧 | DLSS Only | |
-| Mirror's Edge | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/mirrorsedge/mods/41) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mirrors-edge) |
+| Mirror's Edge | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/mirrorsedge/mods/41) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mirrors-edge) |
 | NieR Replicant | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-NieR_Replicant.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nier-replicant) |
 | Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
 | Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
@@ -85,13 +85,13 @@ Installation instructions:
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Quantum Break | Musa | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Quantum_Break.zip) | ✅ | | |
 | Resident Evil 4 (2005) | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579524449210998794/1579524449210998794) | 🚧 | Large Address Aware patch required.<br>In-game Anti-Aliasing on for the Luma MSAA. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#resident-evil-4-2005) |
-| Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
-| Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
-| Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
+| Saints Row IV: Re-Elected | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow4/mods/107) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-iv-re-elected) |
+| Saints Row: Gat out of Hell | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrowgatoutofhell/mods/8) | ✅ | Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-gat-out-of-hell) |
+| Saints Row: The Third | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3/mods/60) | ✅ | DirectX 11 mode.<br>Ambient Occlusion Medium or High for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third) |
 | Saints Row: The Third Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3remaster/mods/57) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR/XeSS and SMAA T2x, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Sunset Overdrive | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/sunsetoverdrive/mods/13) | ✅ | Enable SSAO in Video (Advanced) for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
-| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
+| The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
 | Thief: The Dark Project Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/thiefthedarkprojectremastered/mods/2) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-the-dark-project-remastered) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
@@ -99,6 +99,9 @@ Installation instructions:
 | Vanquish | DristoforColumb & Pumbo | [![Nexus Mods][nexus]](https://www.nexusmods.com/vanquish/mods/13) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS.<br>Frame rate fixes need the Steam version. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
 | Watch Dogs 2 | Pumbo+Miru | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2) |
 | White Knuckle | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ | | |
+| Yakuza 3 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
+| Yakuza 4 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
+| Yakuza 5 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm) | |
 | BioShock Infinite | Pumbo |  | 🚧 | | |
 | Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm) | |
@@ -332,7 +335,7 @@ Installation instructions:
 ## Bayonetta
 * Adds **HDR** output
 * Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
-* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Replaces the game's `MSAA` with an HDR-aware **MSAA** with alpha to coverage
 * Adds **SMAA** or **SMAA T2x**
 * Replaces the game's `bloom` with a higher-resolution **bloom**
 * Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
@@ -622,7 +625,7 @@ Installation instructions:
 ## Mass Effect 3
 * Adds **HDR** output
 * Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
-* Replaces the game's FXAA with **SMAA** or **SMAA T2x**
+* Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **NVIDIA Reflex**
@@ -636,9 +639,9 @@ Installation instructions:
 ## Mass Effect Legendary Edition
 * Works across the whole trilogy
 * Adds a true **HDR** output (replaces the game's AutoHDR-like HDR)
-* Adds **DLSS** and **FSR 3** Super Resolution with a render scale slider
+* Adds **DLSS** and **FSR 3/4** Super Resolution with a render scale slider
 * Replaces the game's `FXAA` with **SMAA**
-* Replaces the game's `HBAO+` with **XeGTAO** ambient occlusion
+* Replaces the game's `HBAO+` with **XeGTAO** or **GT-VBAO** ambient occlusion
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **NVIDIA Reflex**
@@ -650,7 +653,7 @@ Installation instructions:
 
 ## Mass Effect: Andromeda
 * Replaces the game's **HDR** tonemap
-* Replaces the game's `TAA` with **DLSS** and **FSR 3** Super Resolution with a render scale slider
+* Replaces the game's `TAA` with **DLSS** and **FSR 3/4** Super Resolution with a render scale slider
 * Replaces the game's `FXAA` with **SMAA**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
@@ -680,7 +683,7 @@ Installation instructions:
 ## Metal Gear Rising: Revengeance
 * Adds **HDR** output
 * Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
-* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Replaces the game's `MSAA` with an HDR-aware **MSAA** with alpha to coverage
 * Adds **SMAA** or **SMAA T2x**
 * Replaces the game's `bloom` with a higher-resolution **bloom**
 * Forces **16× anisotropic filtering**
@@ -706,7 +709,7 @@ Installation instructions:
 ## Mirror's Edge
 * Adds **HDR** output
 * Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
-* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Replaces the game's `MSAA` with an HDR-aware **MSAA** with alpha to coverage
 * Adds **SMAA** or **SMAA T2x**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
@@ -754,10 +757,12 @@ Installation instructions:
 * Adds **HDR** output
 * Replaces the game's `MSAA` with a more accurate **MSAA**
 * Adds **SMAA**
+* Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
 * Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds CRT **Game Gamma** (2.35) and **White Point** (D93) options
 * Adds **bloom** strength and **frame blending** controls
 * Adds a **Scene Paper White** control
 * Adds output **dithering** (reduces banding)
@@ -810,13 +815,13 @@ Installation instructions:
 * Adds a **Hide Gameplay UI** toggle
 
 ## Saints Row: The Third Remastered
-* Fixes the game's native **HDR** output
+* Replaces the game's own HDR with **HDR** output
 * Replaces the game's `TAA` with **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
 * Replaces the game's `FXAA` with **SMAA**, or its `TAA` with **SMAA T2x**
 * Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Forces **16× anisotropic filtering**
 * Fixes the game's TAA jitter
-* Adds **RCAS** sharpening
+* Replaces the game's `Sharpen` with **RCAS** sharpening
 * Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
@@ -847,7 +852,7 @@ Installation instructions:
 * Replaces the game's `FXAA` with **SMAA**
 * Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Forces **16× anisotropic filtering**
-* Adds **RCAS** sharpening
+* Replaces the game's `Sharpen` with **RCAS** sharpening
 * Adds **NVIDIA Reflex**
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
@@ -899,6 +904,21 @@ Installation instructions:
 ## Watch Dogs 2
 * Added HDR tonemapping+output
 * Fixed shadow flickering heavily
+
+## Yakuza Remastered Collection
+* One mod for **Yakuza 3 Remastered**, **Yakuza 4 Remastered** and **Yakuza 5 Remastered**
+* Adds **HDR** output
+* Replaces the game's `CMAA2`/`FXAA` with **SMAA**
+* Replaces the game's `CAS` with **RCAS** sharpening
+* Replaces the game's `SSAO` with **XeGTAO**
+* Replaces the game's `bloom` with a smoother **bloom**
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 <!-- Download badge definitions. Referenced from the Completed Mods table. -->
 [gh]: https://img.shields.io/static/v1?label=GitHub&message=Download&color=24292e&logo=github&logoColor=white
