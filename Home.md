@@ -39,7 +39,7 @@ Installation instructions:
 | Burnout Paradise Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Burnout_Paradise_Remastered-x32.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#burnout-paradise-remastered) |
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
 | Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
-| Dark Souls Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579802170818039808) | 🚧 | In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS/Luma TAA and SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered) |
+| Dark Souls Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579802170818039808) | 🚧 | In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS and SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered) |
 | Deus Ex: Human Revolution | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa & Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 | | |
 | Fallout 4 | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only | |
@@ -55,6 +55,7 @@ Installation instructions:
 | Hollow Knight: Silksong | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/hollowknightsilksong/mods/23) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#hollow-knight-silksong) |
 | INSIDE | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-INSIDE.zip) | ✅ | Not compatible with Xbox Store version | [📌](https://github.com/Filoppi/Luma-Framework/wiki#inside) |
 | Just Cause 3 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Just_Cause_3.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#just-cause-3) |
+| Kung Fu Panda | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1575852000698961990) | 🚧 | In-game FSAA off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#kung-fu-panda) |
 | Lara Croft and the Temple of Osiris | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lara_Croft_and_the_Temple_of_Osiris-x32.zip) | ✅ | Not compatible with Xbox Store version | |
 | Lego City: Undercover | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Lego_City_Undercover.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#lego-city-undercover) |
 | Mafia: Definitive Edition | williamstosh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Mafia_Definitive_Edition.zip) | ✅ | DLAA only (no HDR). Requires an RTX GPU.<br>Set the in-game Anti-Aliasing to Low. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#mafia-definitive-edition) |
@@ -432,7 +433,7 @@ Installation instructions:
 
 ## Dark Souls Remastered
 * Adds **HDR** output
-* Adds **DLAA**, **FSR 3/4**, **XeSS** and **Luma TAA** as native-resolution anti-aliasing
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
 * Replaces the game's `FXAA` with **SMAA** or **SMAA T2x**
 * Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Adds **RCAS** sharpening
@@ -506,6 +507,24 @@ Installation instructions:
 * Allow disabling the anamorphic bloom (it was stretched horizontally)
 * Fixed Anisotropic Filter 16x still not affecting many surfaces
 * Fix Motion Blur shutter speed being affected by frame rate, meaning Motion Blur would be ~invisible at high fps
+
+## Kung Fu Panda
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Replaces the game's `MSAA` with an HDR-aware **MSAA**
+* Adds **SMAA** or **SMAA T2x**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
+* Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+* Removes the game's **30 FPS cap**, at the right game speed
+* Adds the display's **native resolution** to the game's options
+* Adds **high-resolution shadows**, and cleaner depth of field and water edges
 
 ## Lego City: Undercover
 * HDR tonemapping
