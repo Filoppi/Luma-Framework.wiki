@@ -289,7 +289,7 @@ Installation instructions:
 | Shenmue3 | ✅ |   |  | 4.20.3.0 |
 | Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0 |
 | Sherwood Extreme | 🚧 |   |  | 4.25.4.0 |
-| Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA. | |
+| Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA and `-dx11` launch argument. | |
 | Sifu |  | ⛔ |  | 4.26.2.0 |
 | Snake Pass | ✅ |   |  | 4.14.1.0 |
 | Solar Ash | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
