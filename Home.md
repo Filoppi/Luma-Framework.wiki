@@ -91,6 +91,7 @@ Installation instructions:
 | Saints Row: The Third Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3remaster/mods/57) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR/XeSS and SMAA T2x, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Sunset Overdrive | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/sunsetoverdrive/mods/13) | ✅ | Enable SSAO in Video (Advanced) for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
+| Tales from the Borderlands | DristoforColumb | [![Discord][discord]](DISCORD_LINK) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#tales-from-the-borderlands) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
 | Thief: The Dark Project Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/thiefthedarkprojectremastered/mods/2) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-the-dark-project-remastered) |
@@ -834,7 +835,7 @@ Installation instructions:
 ## Sunset Overdrive
 * Adds **HDR** output
 * Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
-* Replaces the game's `SMAA` with a sharper **SMAA**, with optional **SMAA T2x**
+* Improves the game's `SMAA` and `SMAA T2x`
 * Replaces the game's `SSAO` with **XeGTAO** or **GT-VBAO**
 * Forces **16× anisotropic filtering**
 * Adds **RCAS** sharpening
@@ -846,6 +847,19 @@ Installation instructions:
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 * Fixes the "corrupted save" warning at every start
+
+## Tales from the Borderlands
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Improves the game's `SMAA` and adds **SMAA T2x**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation, and highlight-desaturation controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
 
 ## The Witcher 2: Assassins of Kings Enhanced Edition
 * Adds **HDR** output
