@@ -91,6 +91,7 @@ Installation instructions:
 | Saints Row: The Third Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/saintsrow3remaster/mods/57) | ✅ | In-game Anti-Aliasing: TAA for DLAA/FSR/XeSS and SMAA T2x, FXAA for SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#saints-row-the-third-remastered) |
 | Shadows of Doubt | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Sunset Overdrive | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/sunsetoverdrive/mods/13) | ✅ | Enable SSAO in Video (Advanced) for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#sunset-overdrive) |
+| System Shock 2: 25th Anniversary Remaster | Ostad | [![Nexus Mods][nexus]](https://www.nexusmods.com/systemshock225thanniversaryremaster/mods/25) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#system-shock-2-25th-anniversary-remaster) |
 | Tales from the Borderlands | DristoforColumb | [![Discord][discord]](DISCORD_LINK) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#tales-from-the-borderlands) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
@@ -847,6 +848,16 @@ Installation instructions:
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
 * Fixes the "corrupted save" warning at every start
+
+## System Shock 2: 25th Anniversary Remaster
+* Adds **HDR** output (scRGB or HDR10)
+* Upgrades the lighting to HDR, with adjustable highlights for light pools, reflections, and lamps & screens (or an **Auto Boost** option)
+* Adds hue and saturation correction toward the original look
+* Replaces the game's `ASSAO` with full-resolution **XeGTAO**
+* Adds **Luma Bloom** with intensity and threshold controls
+* Makes the game's `SMAA` work in HDR
+* Adds **AutoHDR** and debanding for the pre-rendered videos
+* Adds output **dithering** (reduces banding)
 
 ## Tales from the Borderlands
 * Adds **HDR** output
