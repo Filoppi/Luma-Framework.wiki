@@ -850,7 +850,7 @@ Installation instructions:
 * Fixes the "corrupted save" warning at every start
 
 ## System Shock 2: 25th Anniversary Remaster
-* Adds **HDR** output (scRGB or HDR10)
+* Adds **HDR** output (HDR10)
 * Upgrades the lighting to HDR, with adjustable highlights for light pools, reflections, and lamps & screens (or an **Auto Boost** option)
 * Adds hue and saturation correction toward the original look
 * Replaces the game's `ASSAO` with full-resolution **XeGTAO**
