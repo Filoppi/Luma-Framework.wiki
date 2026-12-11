@@ -94,6 +94,7 @@ Installation instructions:
 | System Shock 2: 25th Anniversary Remaster | Ostad | [![Nexus Mods][nexus]](https://www.nexusmods.com/systemshock225thanniversaryremaster/mods/25) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#system-shock-2-25th-anniversary-remaster) |
 | Tales from the Borderlands | DristoforColumb | [![Discord][discord]](DISCORD_LINK) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#tales-from-the-borderlands) |
 | The Witcher 2: Assassins of Kings Enhanced Edition | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/witcher2/mods/1180) | ✅ | Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-witcher-2-assassins-of-kings-enhanced-edition) |
+| The Wolf Among Us Remastered | Ostad | [![Nexus Mods][nexus]](https://www.nexusmods.com/thewolfamongusremastered/mods/27) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#the-wolf-among-us-remastered) |
 | Thief (2014) | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thief_.2014.zip) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-2014) |
 | Thief: The Dark Project Remastered | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/thiefthedarkprojectremastered/mods/2) | ✅ | Renderer: Direct3D 11.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thief-the-dark-project-remastered) |
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
@@ -886,6 +887,17 @@ Installation instructions:
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
+
+## The Wolf Among Us Remastered
+* Adds **HDR** output (HDR10)
+* Adds **DLSS**, **FSR 3/4** and **XeSS** Super Resolution with a render scale slider, replacing the game's `MSAA` + temporal AA resolve
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Fixes the game's `bloom` (color fringing from its 8-bit packing, blocky upscaling)
+* Adds highlight rolloff strength and mode controls
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Improves SDR tonemapping (optional)
+* Adds output **dithering** (reduces banding)
 
 ## Thief (2014)
 * HDR rendering and tonemapping
