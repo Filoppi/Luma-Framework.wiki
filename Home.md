@@ -40,11 +40,14 @@ Installation instructions:
 | Call of Duty: Black Ops III | XgarhontX | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Call_of_Duty_Black_Ops_3.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/callofdutyblackops3/mods/28) | ✅ | You may get banned on official public matchmaking.<br>Avoid online/public modes. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#call-of-duty-black-ops-iii) |
 | Cocoon | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Dark Souls Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1579802170818039808) | 🚧 | In-game Anti-Aliasing FXAA or Off for DLAA/FSR/XeSS and SMAA.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dark-souls-remastered) |
+| Dead Island Definitive Edition | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1580978318931402853) | 🚧 | Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-island-and-dying-light) |
+| Dead Island Riptide Definitive Edition | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1580978318931402853) | 🚧 | Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-island-and-dying-light) |
 | Dead Space | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
 | Dead Space 2 | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
 | Dead Space 3 | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1573653633076302015) | 🚧 | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-space-trilogy) |
 | Deus Ex: Human Revolution | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Deus_Ex_Human_Revolution_Director.s_Cut-x32.zip) | ✅➕ | Not compatible with Boris ENB (DX9).<br>Works on DE and original Edition.<br>The Gold Filter Restoration mod is redundant with this | [📌](https://github.com/Filoppi/Luma-Framework/wiki#deus-ex-human-revolution)|
 | Dishonored 2 + Death of the Outsider | Pumbo & Musa & Jon | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Dishonored_2.zip) | 🚧 | | |
+| Dying Light | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1580978318931402853) | 🚧 | Enable Ambient Occlusion for XeGTAO.<br>Turn NVIDIA HBAO+ off for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#dead-island-and-dying-light) |
 | Fallout 4 | Garamond | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Fallout_4.zip) | 🚧 | DLSS+GTAO Only | |
 | FAR: Changing Tides | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | FAR: Lone Sails | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
@@ -127,7 +130,6 @@ Installation instructions:
 | Devil May Cry 4 | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
 | Doom 3 | Pumbo | 💡 |
-| Dying Light | Pumbo & Musa | 🚧 |
 | Dying Light 2 | Pumbo & Musa | 🚧 |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
 | Evil West | Pumbo | 💡 |
@@ -449,6 +451,22 @@ Installation instructions:
 * Adds **AutoHDR** for the pre-rendered videos
 * Adds exposure, contrast, saturation, highlight-desaturation, and color grading controls
 * Adds **bloom** strength control
+* Adds separate **Scene Paper White** and **UI Paper White** controls
+* Adds output **dithering** (reduces banding)
+* Adds a **Hide Gameplay UI** toggle
+
+## Dead Island and Dying Light
+* One mod for **Dead Island Definitive Edition**, **Dead Island Riptide Definitive Edition** and **Dying Light**
+* Adds **HDR** output
+* Adds **DLAA**, **FSR 3/4** and **XeSS** as native-resolution anti-aliasing
+* Improves vanilla **SMAA T2x** and adds **SMAA**
+* Replaces the game's ambient occlusion with **XeGTAO** or **GT-VBAO**
+* Forces **16× anisotropic filtering**
+* Adds **RCAS** sharpening
+* Adds **NVIDIA Reflex**
+* Adds **AutoHDR** for the pre-rendered videos
+* Adds exposure, contrast, saturation and highlight-desaturation controls
+* Adds film grain and chromatic aberration strength controls
 * Adds separate **Scene Paper White** and **UI Paper White** controls
 * Adds output **dithering** (reduces banding)
 * Adds a **Hide Gameplay UI** toggle
