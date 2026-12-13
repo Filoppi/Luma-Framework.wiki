@@ -290,6 +290,7 @@ Installation instructions:
 | The Suicide of Rachel Foster | ✅ |   | In-game: Quality setting at least "High" | 4.21.2
 | The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
+| Transient | ✅ |   | In-game: AA "Very High" | 4.25.0.0
 | Trek to Yomi | ✅ |   |  | 4.26.2.0
 | Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0
 | Tyrant's Realm | ✅ | ✅ | | 4.25.4.0
