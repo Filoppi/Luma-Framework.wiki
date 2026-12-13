@@ -287,6 +287,7 @@ Installation instructions:
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2
 | The Pathless | ✅ |   |   |
 | The Sinking City |  | ✅ | The original works. Remastered unknown. | 4.20.1
+| The Suicide of Rachel Foster | ✅ |   | In-game: Quality setting at least "High" | 4.21.2
 | The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0
 | Tiny Tina's Wonderlands | ✅ |   |
 | Trek to Yomi | ✅ |   |  | 4.26.2.0
