@@ -124,18 +124,18 @@ Installation instructions:
 | Amnesia: The Bunker | Pumbo | 💡 |
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Atlas Fallen | Pumbo | 💡 |
-| Batman Arkham City + Origin | Pumbo & Musa | 💡 |
+| Batman Arkham City + Origin | Pumbo & Musa | 🚧 |
 | Beyond: Two Souls | Pumbo | 🚧 |
 | Binary Domain | Pumbo | 💡 |
 | Crysis Remastered Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
 | Devotion | Pumbo | 💡 |
-| Doom 3 | Pumbo | 💡 |
+| Doom 3 (done by others?) | Pumbo | 💡 |
 | Dying Light 2 | Pumbo & Musa | 🚧 |
 | Everybody's Gone to the Rapture | Pumbo | 💡 |
 | F.E.A.R. Series | Pumbo | 💡 |
 | Generation Zero | Pumbo | 💡 |
-| Grand Theft Auto IV | Pumbo | 💡 |
+| Grand Theft Auto IV (done by others?) | Pumbo | 💡 |
 | Homefront: The Revolution | Pumbo | 💡 |
 | Just Cause 2 | Pumbo | 💡 |
 | Just Cause 4 | Pumbo | 💡 |
@@ -149,15 +149,13 @@ Installation instructions:
 | Metal Gear Solid 3: Snake Eater | Pumbo | 💡 |
 | Nier: Automata | Pumbo | 💡 |
 | Nioh II | Pumbo | 💡 |
-| Observer: System Redux | Pumbo | 💡 |
 | Ori and the Blind Forest | Pumbo | 💡 |
 | Ori and the Will of the Wisps | Pumbo | 💡 |
 | Rage 2 | Pumbo | 💡 |
 | Renagade Ops Series | Pumbo | 💡 |
 | REPLACED | Pumbo | 💡 |
 | Resident Evil 5 | Pumbo | 💡 |
-| Saints Row Series | Pumbo | 💡 |
-| Shadow Warrior Series | Pumbo | 💡 |
+| Shadow Warrior 2 | Pumbo | 💡 |
 | Shenmue I & II | Pumbo | 💡 |
 | Singularity | Pumbo | 💡 |
 | Sleeping Dogs | Pumbo | 💡 |
@@ -170,9 +168,9 @@ Installation instructions:
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Subnautica | Pumbo | 💡 |
 | Superliminal | Pumbo | 💡 |
-| System  Shock (2023) | Pumbo | 💡 |
+| System  Shock (2023) (UE Generic mod) | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
-| The Medium | Pumbo | 💡 |
+| The Medium (UE Generic mod) | Pumbo | 💡 |
 | The Saboteur | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
 | The Town of Light | Pumbo | 💡 |
