@@ -188,6 +188,7 @@ Installation instructions:
 | Chess Ultra | ✅ |   |   | 4.18.1.0
 | Circus Electrique | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 
 | Code Vein | ✅ |   | In-game: AA Highest | 4.18.3
+| Conarium | ✅ | ✅ | In-game: AA quality "Very High" | 4.14.3.0
 | Coral Island | ✅ |   |   | 4.27.7.0
 | Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0
 | Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 
