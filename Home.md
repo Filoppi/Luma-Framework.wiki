@@ -185,7 +185,17 @@ Installation instructions:
 # Unreal Engine
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
 
-ℹ️ **Generic mod that replaces default UE4 TAA implementation with DLSS (DLAA) or FSR3, and Native HDR, at the moment in requires DX11 (it might work in UE5 games too).**
+ℹ️ **Generic mod for Unreal Engine games. It replaces the default UE4 TAA with DLSS (DLAA) or FSR 3, adds native HDR and ultrawide support, and fixes many other issues. At the moment it requires DX11.**
+
+**🆕 New in the latest version:**
+- New generic HDR implementation for UE3, UE4 and UE5, directly replacing the combined LUT generation shaders.
+- Extended Unreal's original Filmic tonemapper to HDR, preserving the SDR look, color grading LUTs, highlight hue and chrominance.
+- Support for the older UE4 and UE3 tonemappers too, including pre-4.8 games.
+- Automatic detection of the engine version, game and shader permutations, including some custom engine layouts.
+- Higher precision and resolution LUTs, extended dynamic range, raised blacks reduction and gamut mapping.
+- Camera manipulation, game speed controls, high DPI fixes and an in-game Unreal console variable editor with autocomplete.
+- Perfect ultrawide support in all UE4 and UE5 games.
+- Specific support for *Borderlands 3*, *Tiny Tina's Wonderlands*, *Grounded*, *Get Even*, *Shadows of the Damned* and *Little Nightmares Enhanced Edition*.
 
 💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini
 
