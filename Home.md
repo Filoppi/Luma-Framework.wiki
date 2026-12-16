@@ -109,9 +109,9 @@ Installation instructions:
 | Yakuza 3 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Yakuza 4 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Yakuza 5 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
-| Batman Arkham Knight |  |  | 🚧 | DLSS only (no HDR atm) | |
+| Batman Arkham Knight | Garamond |  | 🚧 | DLSS only (no HDR atm) | |
 | BioShock Infinite | Pumbo |  | 🚧 | | |
-| Deus Ex: Mankind Divided |  |  | 🚧 | DLSS only (no HDR atm) | |
+| Deus Ex: Mankind Divided | Garamond |  | 🚧 | DLSS only (no HDR atm) | |
 | Mirror's Edge Catalyst | Musa |  | 🚧 | | |
 | Watch Dogs | Miru |  | 🚧 | | |
 
@@ -125,7 +125,7 @@ Installation instructions:
 | Assassin's Creed (1) | Pumbo | 💡 |
 | Atlas Fallen | Pumbo | 💡 |
 | Batman Arkham City + Origin | Pumbo & Musa | 💡 |
-| Beyond Two Souls | Pumbo | 🚧 |
+| Beyond: Two Souls | Pumbo | 🚧 |
 | Binary Domain | Pumbo | 💡 |
 | Crysis Remastered Series | Pumbo | 💡 |
 | Devil May Cry 4 | Pumbo | 💡 |
@@ -172,19 +172,23 @@ Installation instructions:
 | Somerville | Pumbo | 💡 |
 | Sonic X Shadow Generations | Pumbo | 💡 |
 | Stalker Series | Pumbo | 💡 |
+| Starfield | Pumbo | 💡 |
 | Steelrising | Pumbo | 💡 |
 | Shadows of the Damned: Hella Remastered | Pumbo | 💡 |
 | Stranger of Paradise: Final Fantasy Origin | Pumbo | 💡 |
 | Stray | Pumbo | 💡 |
 | Subnautica | Pumbo | 💡 |
+| Superliminal | Pumbo | 💡 |
 | System  Shock (2023) | Pumbo | 💡 |
 | The Legend of Zelda: Breath of the Wild | Pumbo | 💡 |
 | The Medium | Pumbo | 💡 |
 | The Saboteur | Pumbo | 💡 |
 | The Surge | Pumbo | 💡 |
+| The Town of Light | Pumbo | 💡 |
 | The Witness | Pumbo | 💡 |
 | Titanfall 2 | Pumbo | 💡 |
 | Trine 4 | Pumbo | 💡 |
+| Viewfinder | Pumbo | 💡 |
 | Watch Dogs: Legion | Pumbo | 💡 |
 | What Remains of Edith Finch | Pumbo | 💡 |
 | Yakuza Kiwami I & II | Pumbo | 💡 |
@@ -197,144 +201,165 @@ Installation instructions:
 
 💻 Setting changes listed in Notes may require 3rd party tools such as UUU or UE4SS to activate console or change/add to Engine.ini
 
-| Name | DLSS/FSR | HDR | Notes | UE version |
-|------|--------|-------|-------|-------|
-| Abiotic Factor  | ✅ |   | -DX11 launch argument | 5.4.4.0 |
-| Abzu | ⛔ | ✅ |  | 4.12.5.0 |
-| Ace Combat 7: Skies Unknown | ✅ |   | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18 |
-| Agony UNRATED  | ✅ |   |   | 4.17.2.0 |
-| Alchemy Garden | ✅ |   |   | 4.27.2.0 |
-| Aliens: Fireteam Elite | ✅ | ✅ | | 4.25.0.0 |
-| Ancestors Legacy | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0 |
-| Ancestors: The Humankind Odyssey | ✅ |   |   | 4.20.3.0 |
-| Ashen | ✅ | ✅ |   | 4.19.2 |
-| Aven Colony | ⛔ |   |   | 4.16.2.0 |
-| Biomutant | ✅ | ⛔  | In-game: AA "High" or "Max" | 4.18.0.0 |
-| Blair Witch | ✅ |   | In-game: TXAA, res. scalability "Full" | 4.21.2 |
-| Bloodstained: Ritual Of The Night | ✅ |   |  | 4.22.3.0 |
-| Borderlands 3 | 🚧 |   | Seems to have flickering issues | 4.20.3.0 |
-| Bramble: The Mountain King | 🚧 |   | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0 |
-| Breathedge | ✅ |   |   | 4.27.2.0 |
-| Bus Simulator 21 | ⛔ |   |   | 4.26.2.0 |
-| Call of the Sea | ✅ |   | In-game: Global quality "Epic" | 4.26.2.0 |
-| Chess Ultra | ✅ |   |   | 4.18.1.0 |
-| Circus Electrique | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
-| Clash: Artifacts of Chaos | ✅ |   | In-game: AA quality "Very High" | 4.27.2.0 |
-| Close to the Sun | ✅ |   | In-game: AA  4X | 4.18.0.0 |
-| Code Vein | ✅ |   | In-game: AA Highest | 4.18.3 |
-| Coral Island | ✅ |   |   | 4.27.7.0 |
-| Crab Champions | ✅ |   | In-game: High Anti-aliasing Type | 4.27.2.0 |
-| Crash Bandicoot 4: It's About Time | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 |
-| Cygni: All Guns Blazing | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
-| Daemon x Machina | ⛔ |   | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0 |
-| Darksiders 3 | ✅ |   | In-game: AA Epic | 4.19.2.0 |
-| Daylight | ⛔ |   |  | (?) |
-| Daymare: 1998 | ✅ |   | <details><summary>Notes</summary>Works perfectly on its own but crashes if combined with OptiScaler or UUU.</details> | 4.20.2.0 |
-| Days Gone | ⛔ |   |   | 4.10.1.0 |
-| Dead Island 2 | ✅ |   | Requires `-dx11` launch argument | 4.25.0.0 |
-| DEADLINE DELIVERY | ✅ |   | In-game: "Ultra" | 4.27.2.0 |
-| Deceive Inc. | ⛔ |   | blocked by Easy Anti-Cheat | 4.27.2.0 |
-| DESOLATE  | ✅ |   |   | 4.25.4.0 |
-| Destroy All Humans! | ✅ |   | In-game: AA "Ultra" | 4.22.3.0 |
-| Destroy All Humans! – Clone Carnage | ⛔ |   |   | 4.22.3.0 |
-| Devil's Hunt  | ✅ |   |  | 4.21.1.0 |
-| Die Young | ✅ |   | In-game: TAA "High" or "Epic" | 4.25.0.0 |
-| DNF Duel | ✅ |   | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
-| Dragon Ball Z: Kakarot | ✅ |   | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 |
-| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
-| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
-| ECHO | 🚧 | ✅ | <details><summary>Issues</summary>DLAA stopped working after first level. While its working with AutoExposure: On light sources are strobing, with AutoExposure: Off antialiasing became much worse.</details> |  4.14.0.0 |
-| Eriksholm: The Stolen Dream | ✅ |   |  | 5.4.4.0 |
-| Filament | ✅ |   | In game: AA "High" or "Very High" | 4.24.3.0 |
-| Ghostrunner  |  | ✅ | | 4.26.2.0 |
-| GigaBash | ⛔ |   |   | 4.27.2.0 |
-| Goat Simulator 3 | ✅ |   | In-game: High AA | 4.27.2.0 |
-| Grounded | ✅ | | | 4.27.2 |
-| Guilty Gear Strive | ✅ |   | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
-| Gylt | ✅ |   |  Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2 |
-| Hell Let Loose  | ⛔ |   | blocked by Easy Anti-Cheat | 4.25.0.0 |
-| Hellblade: Senua's Sacrifice  | ✅ |   | -DX11 launch argument | 4.25.0.0 |
-| It Takes Two | 🚧 |   | Only works on the title screen sequence | 4.26 |
-| Just Die Already | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
-| Kao the Kangaroo | ✅ |   | In-game: AA "High" | |
-| Kholat | ⛔ |   |   | 4.7.5.3 |
-| Kid A Mnesia Exhibition  | ✅ |   |  | 4.26.2.0 |
-| KINGDOM HEARTS III + Re Mind (DLC) | ✅ |   | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17 |
-| Layers of Fear 2  | ✅ |   |   | 4.21.2.0 |
-| Life is Strange: 2 | ✅ |   |   | 4.16.3.0 |
-| Life is Strange: True Colors | 🚧 |   | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0 |
-| Little Nightmares | ✅ |   |   | 4.13.1.0 |
-| Little Nightmares Enhanced Edition |  | ✅ | -DX11 launch argument. The original works. Remastered unknown. | 4.27.2 |
-| Little Nightmares III | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
-| Maneater | ✅ |   |  | 4.25.0.0 |
-| Master Detective Archives: RAIN CODE Plus | ✅ |   | In-game: AA quality "High", resolution slider at max | |
-| Mordhau | ✅ |   |  | 4.26.2.0 |
-| Mothergunship | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
-| Mutant Year Zero: Road to Eden | ✅ |   | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2 |
-| NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |   | blocked by Easy Anti-Cheat | 4.16.3.0 |
-| No More Heroes 3 | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
-| Octopath Traveler | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details>   | |
-| Orcs Must Die! 3 | ✅ |   | In-game: AA quality "High"   | 4.27.1.0 |
-| Persona 3 Reload | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
-| Poppy Playtime | ⛔ |   |   | 5.2.1.0 |
-| Predecessor | ⛔ |   | blocked by Easy Anti-Cheat  | 5.4.4.0 |
-| Project : Wingman | ✅ | ✅ | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2 |
-| Psychonauts 2 | ✅ |   | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0 |
-| RAD | ✅ |   | In-game: AA "Ultra" | |
-| Redeemer | ✅ |   |  | 4.19.0.0 |
-| Redout 2 | ✅ |   | -DX11 launch argument | 4.27.2.0 |
-| Redout: Enhanced Edition | ✅ |   | -DX11 launch argument | 4.27.2.0 |
-| Relicta | ✅ |   |  | 4.25.0.0 |
-| Remnant: From the Ashes | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0 |
-| Rime | ⛔ | ✅ |  | 4.12.5.0 |
-| RoboQuest | ✅ |   | In-game: TAA, Quality "3" | 4.26.2 |
-| RUINER | ✅ |   |  | 4.23.0.0 |
-| Scarlet Nexus | ✅ | ✅ | In-game: AA "TXAA" | 4.25.0.0 |
-| Scorn | ✅ | ✅ | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0 |
-| Selfloss | ✅ |   |  | 4.27.2.0 |
-| Shenmue3 | ✅ |   |  | 4.20.3.0 |
-| Sherlock Holmes Chapter One | 🚧 |   | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0 |
-| Sherwood Extreme | 🚧 |   |  | 4.25.4.0 |
-| Shin Megami Tensei V: Vengeance | ✅ |   | Needs Lyall's Fix to force TAA and `-dx11` launch argument. | |
-| Sifu |  | ⛔ |  | 4.26.2.0 |
-| Snake Pass | ✅ |   |  | 4.14.1.0 |
-| Solar Ash | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
-| Song of Nunu | 🚧 |   | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1 |
-| Spirit of the North | ✅ |   | In-game: Graphics Quality "Ultra" | 4.27.2 |
-| SpongeBob SquarePants: The Cosmic Shake | ✅ |   | In-game: AA "Ultra" | |
-| Spyro Reignited Trilogy | ✅ |   | In-game: High TAA | 4.19.0.0 |
-| Star Wars Jedi: Fallen Order | ✅ | ✅ |   | 4.21.2.0 |
-| State of Decay 2: Juggernaut Edition | ✅ |   |   | 4.13.2.0 |
-| Steel Rats | ✅ |   |  | 4.19.2.0 |
-| Stray | ✅ |   |   | 4.27.2 |
-| Styx: Shards of Darkness | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0 |
-| Submerged Hidden Depths | ✅ |   | In-game: AA "High" | 4.26.2.0 |
-| SUCCUBUS  | ✅ |   |   | 4.24.2.0 |
-| Supraland  | ✅ |   | In-game: AA "Temporal Anti Aliasing" |  4.26.6.0 |
-| Tales of Arise | ✅ |   | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true | 4.20.3 |
-| Tandem A Tale of Shadows | ✅ |   |   | 4.26.2.0 |
-| Tekken 7 | ✅ |   | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0 |
-| Tell Me Why | ✅ |   |   | 4.20.3.0 |
-| Tetris Effect: Connected | ✅ |   | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0 |
-| The Ascent | ✅ | ✅  | Not necessary after 2026 patch. Requires -DX11 launch argument | 4.26.4.0 |
-| The Awesome Adventures of Captain Spirit | ✅ |   |   | 4.16.3.0 |
-| The Dark Pictures Anthology: Man of Medan | ✅ |   |  Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0 |
-| The Gunk  | ✅ |   |  | 4.26.2.0 |
-| The Outer Worlds: Spacer's Choice Edition | ⛔ |   | Doesn't boot in DX11 | 4.27.2 |
-| The Pathless | ✅ |   |   | |
-| The Sinking City |  | ✅ | The original works. Remastered unknown. | 4.20.1 |
-| The Vanishing of Ethan Carter Redux | ⛔ |   |   | 4.8.0.0 |
-| Tiny Tina's Wonderlands | ✅ |   | | |
-| Trek to Yomi | ✅ |   |  | 4.26.2.0 |
-| Tribes of Midgard | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0 |
-| Tyrant's Realm | ✅ | ✅ | | 4.25.4.0 |
-| Vampyr | ✅ |   | In-game: AA TXAA 6X | 4.15.1 |
-| Warhammer 40,000: Boltgun | ✅ |   | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
-| Weird West | ✅ |   |   | 4.26.2.0 |
-| What Remains of Edith Finch | ✅ |   | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0 |
-| Witch It | ✅ |   | -DX11 launch argument. In-game: "Temporal AA"  | 5.4.4.0 |
-| Shadows of the Damned: Hella Remastered | ⛔ | ✅ | UE3
-| Get Even | ⛔ | ✅ | UE3
+✅: Works · ⛔: Doesn't work · 🚧: Partially works / has issues · ❓: Untested · empty: unknown
+
+**Legacy HDR** is the older generic HDR path (works in nearly all UE4 games). **New HDR** is the newer, proper HDR implementation.
+
+**Head Tracking** is not exposed yet (upcoming feature); it generally works wherever Ultrawide works.
+
+
+| Name | Super Resolution (DLSS/FSR) | Legacy HDR | New HDR | Ultrawide | Head Tracking | Notes | UE version |
+|------|------|------|------|------|------|------|------|
+| Abiotic Factor | ✅ |  |  |  |  | -DX11 launch argument | 5.4.4.0 |
+| Abzu | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 |
+| Ace Combat 7: Skies Unknown | ✅ |  |  |  |  | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18 |
+| ADRIFT | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Agony UNRATED | ✅ |  |  |  |  |  | 4.17.2.0 |
+| Alchemy Garden | ✅ |  |  |  |  |  | 4.27.2.0 |
+| Aliens: Fireteam Elite | ✅ | ✅ |  |  |  |  | 4.25.0.0 |
+| Ancestors Legacy | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0 |
+| Ancestors: The Humankind Odyssey | ✅ |  |  |  |  |  | 4.20.3.0 |
+| Ashen | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.19.2 |
+| Aven Colony | ⛔ |  |  |  |  |  | 4.16.2.0 |
+| Biomutant | ✅ | ⛔ |  |  |  | In-game: AA "High" or "Max" | 4.18.0.0 |
+| Blair Witch | ✅ |  |  |  |  | In-game: TXAA, res. scalability "Full" | 4.21.2 |
+| Bloodstained: Ritual Of The Night | ✅ |  |  |  |  |  | 4.22.3.0 |
+| Borderlands 3 | 🚧 |  |  |  |  | Seems to have flickering issues | 4.20.3.0 |
+| Bramble: The Mountain King | 🚧 |  |  |  |  | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0 |
+| Breathedge | ✅ |  |  |  |  |  | 4.27.2.0 |
+| Bus Simulator 21 | ⛔ |  |  |  |  |  | 4.26.2.0 |
+| Call of the Sea | ✅ |  |  |  |  | In-game: Global quality "Epic" | 4.26.2.0 |
+| Chess Ultra | ✅ |  |  |  |  |  | 4.18.1.0 |
+| Circus Electrique | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
+| Clash: Artifacts of Chaos | ✅ |  |  |  |  | In-game: AA quality "Very High" | 4.27.2.0 |
+| Close to the Sun | ✅ |  |  |  |  | In-game: AA  4X | 4.18.0.0 |
+| Code Vein | ✅ |  |  |  |  | In-game: AA Highest | 4.18.3 |
+| Conarium | ✅ |  | ✅ |  |  | In-game: AA quality "Very High" | 4.14.3.0 |
+| Coral Island | ✅ |  |  |  |  |  | 4.27.7.0 |
+| Crab Champions | ✅ |  |  |  |  | In-game: High Anti-aliasing Type | 4.27.2.0 |
+| Crash Bandicoot 4: It's About Time | ✅ | ✅ | ✅ | ✅ | ✅ | In-game: at least Medium (2x) Antialiasing Quality | 4.24.2 |
+| Crymachina | ✅ |  |  |  |  | In-game: anti-aliasing quality set to "Medium" | 4.27 |
+| Cygni: All Guns Blazing | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
+| Daemon x Machina | ⛔ |  |  |  |  | On level load or graphics change, game force-applies `r.TemporalAASamples=1`, disabling DLAA | 4.20.3.0 |
+| Darksiders 3 | ✅ |  |  |  |  | In-game: AA Epic | 4.19.2.0 |
+| Daylight | ⛔ |  |  |  |  |  | (?) |
+| Daymare: 1998 | ✅ |  |  |  |  | <details><summary>Notes</summary>Works perfectly on its own but crashes if combined with OptiScaler or UUU.</details> | 4.20.2.0 |
+| Days Gone | ⛔ |  |  |  |  |  | 4.10.1.0 |
+| Dead Island 2 | ✅ |  |  |  |  | Requires `-dx11` launch argument | 4.25.0.0 |
+| DEADLINE DELIVERY | ✅ |  |  |  |  | In-game: "Ultra" | 4.27.2.0 |
+| Deceive Inc. | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.27.2.0 |
+| DESOLATE | ✅ |  |  |  |  |  | 4.25.4.0 |
+| Destroy All Humans! | ✅ |  |  |  |  | In-game: AA "Ultra" | 4.22.3.0 |
+| Destroy All Humans! – Clone Carnage | ⛔ |  |  |  |  |  | 4.22.3.0 |
+| Devil's Hunt | ✅ |  |  |  |  |  | 4.21.1.0 |
+| Die Young | ✅ |  |  |  |  | In-game: TAA "High" or "Epic" | 4.25.0.0 |
+| DNF Duel | ✅ |  |  |  |  | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Dragon Ball Z: Kakarot | ✅ |  |  |  |  | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 |
+| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
+| DRAGON QUEST XI: Echoes of an Elusive Age | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
+| ECHO | 🚧 | ✅ |  |  |  | <details><summary>Issues</summary>DLAA stopped working after first level. While its working with AutoExposure: On light sources are strobing, with AutoExposure: Off antialiasing became much worse.</details> | 4.14.0.0 |
+| Eriksholm: The Stolen Dream | ✅ |  |  |  |  |  | 5.4.4.0 |
+| Evil West | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Filament | ✅ |  |  |  |  | In game: AA "High" or "Very High" | 4.24.3.0 |
+| Final Fantasy Resonance | ❓ |  | ✅ | ❓ | ❓ |  |  |
+| Ghostrunner |  | ✅ |  |  |  |  | 4.26.2.0 |
+| GigaBash | ⛔ |  |  |  |  |  | 4.27.2.0 |
+| Goat Simulator 3 | ✅ |  |  |  |  | In-game: High AA | 4.27.2.0 |
+| Grounded | ✅ |  |  |  |  |  | 4.27.2 |
+| Guilty Gear Strive | ✅ |  |  |  |  | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Gylt | ✅ |  |  |  |  | Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2 |
+| Hell Let Loose | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.25.0.0 |
+| Hellblade: Senua's Sacrifice | ✅ |  |  |  |  | -DX11 launch argument | 4.25.0.0 |
+| It Takes Two | ⛔ |  | ✅ | ✅ | ✅ | DLSS only works on the title screen sequence | 4.26 |
+| Just Die Already | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Kao the Kangaroo | ✅ |  |  |  |  | In-game: AA "High" |  |
+| Kholat | ⛔ |  | ✅ | ✅ | ✅ |  | 4.7.5.3 |
+| Kid A Mnesia Exhibition | ✅ |  |  |  |  |  | 4.26.2.0 |
+| KINGDOM HEARTS III + Re Mind (DLC) | ✅ |  |  |  |  | In-game: "TXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.AntiAliasingMethod=2`</details> | 4.17 |
+| Layers of Fear 2 | ✅ |  |  |  |  |  | 4.21.2.0 |
+| Life is Strange: 2 | ✅ |  |  |  |  |  | 4.16.3.0 |
+| Life is Strange: True Colors | 🚧 |  |  |  |  | Use [Luma build 189](https://github.com/Filoppi/Luma-Framework/releases/download/latest-189/Luma-Unreal_Engine.zip). Latest builds do not work. Having RTSS (and similar programs) open prior to game's launch may break the mod. Launch using `-dx11` parameter. In-game: Antialiasing "Very High" or "Cinematic" | 4.25.0.0 |
+| Little Nightmares | ✅ |  |  |  |  |  | 4.13.1.0 |
+| Little Nightmares 2 | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Little Nightmares 2: Enhanced Edition | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Little Nightmares Enhanced Edition |  | ✅ |  |  |  | -DX11 launch argument. The original works. Remastered unknown. | 4.27.2 |
+| Little Nightmares III | ⛔ |  |  |  |  | Doesn't boot in DX11 | 4.27.2 |
+| Maneater | ✅ |  |  |  |  |  | 4.25.0.0 |
+| Master Detective Archives: RAIN CODE Plus | ✅ |  |  |  |  | In-game: AA quality "High", resolution slider at max |  |
+| MIND: Path to Thalamus Enhanced Edition | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Mordhau | ✅ |  |  |  |  |  | 4.26.2.0 |
+| Mothergunship | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Mutant Year Zero: Road to Eden | ✅ |  |  |  |  | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2 |
+| NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.16.3.0 |
+| No More Heroes 3 | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
+| Octopath Traveler | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |  |
+| Orcs Must Die! 3 | ✅ |  |  |  |  | In-game: AA quality "High" | 4.27.1.0 |
+| Persona 3 Reload | ⛔ |  |  |  |  | Doesn't boot in DX11 | 4.27.2 |
+| Poppy Playtime | ⛔ |  |  |  |  |  | 5.2.1.0 |
+| Predecessor | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 5.4.4.0 |
+| Project : Wingman | ✅ | ✅ |  |  |  | In-game: AA "FXAA" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2 |
+| Psychonauts 2 | ✅ |  |  |  |  | Requires `-dx11` launch argument (GOG/Steam only, will not work on Microsoft Store/Gamepass as this version does not support DirectX 11) | 4.26.1.0 |
+| Queen's Domain | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
+| RAD | ✅ |  |  |  |  | In-game: AA "Ultra" |  |
+| Redeemer | ✅ |  |  |  |  |  | 4.19.0.0 |
+| Redout 2 | ✅ |  |  |  |  | -DX11 launch argument | 4.27.2.0 |
+| Redout: Enhanced Edition | ✅ |  |  |  |  | -DX11 launch argument | 4.27.2.0 |
+| Relicta | ✅ |  |  |  |  |  | 4.25.0.0 |
+| Remnant: From the Ashes | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0 |
+| Rime | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 |
+| RoboQuest | ✅ |  |  |  |  | In-game: TAA, Quality "3" | 4.26.2 |
+| RUINER | ✅ |  |  |  |  |  | 4.23.0.0 |
+| Scarlet Nexus | ✅ | ✅ |  |  |  | In-game: AA "TXAA" | 4.25.0.0 |
+| Scorn | ✅ | ✅ |  |  |  | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0 |
+| Selfloss | ✅ |  |  |  |  |  | 4.27.2.0 |
+| Shenmue3 | ✅ |  | ✅ | ✅ | ✅ |  | 4.20.3.0 |
+| Sherlock Holmes Chapter One | 🚧 |  |  |  |  | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0 |
+| Sherwood Extreme | 🚧 |  |  |  |  |  | 4.25.4.0 |
+| Shin Megami Tensei V: Vengeance | ✅ |  |  |  |  | Needs Lyall's Fix to force TAA and `-dx11` launch argument. |  |
+| Sifu |  | ⛔ |  |  |  |  | 4.26.2.0 |
+| Snake Pass | ✅ |  |  |  |  |  | 4.14.1.0 |
+| Solar Ash | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
+| Song of Nunu | 🚧 |  |  |  |  | Launch using `-oss=Steam -dx11`. In-game: AA "High". Recommended to use r.TemporalAASamples=4 via engine.ini (default: 8). Visible jittering in foliage and microscopic elements. | 5.1 |
+| Spirit of the North | ✅ |  |  |  |  | In-game: Graphics Quality "Ultra" | 4.27.2 |
+| SpongeBob SquarePants: The Cosmic Shake | ✅ |  |  |  |  | In-game: AA "Ultra" |  |
+| SPRAWL 0 | ❓ |  | ✅ | ✅ | ✅ |  |  |
+| Spyro Reignited Trilogy | ✅ |  |  |  |  | In-game: High TAA | 4.19.0.0 |
+| Star Wars Jedi: Fallen Order | ✅ | ✅ |  |  |  |  | 4.21.2.0 |
+| State of Decay 2: Juggernaut Edition | ✅ |  |  |  |  |  | 4.13.2.0 |
+| Steel Rats | ✅ |  |  |  |  |  | 4.19.2.0 |
+| Stray | ✅ |  |  |  |  |  | 4.27.2 |
+| Styx: Shards of Darkness | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.13.1.0 |
+| Submerged Hidden Depths | ✅ |  |  |  |  | In-game: AA "High" | 4.26.2.0 |
+| SUCCUBUS | ✅ |  |  |  |  |  | 4.24.2.0 |
+| Supraland | ✅ |  |  |  |  | In-game: AA "Temporal Anti Aliasing" | 4.26.6.0 |
+| Tales of Arise | ✅ |  |  |  |  | Requires [Arise-SDK](https://www.nexusmods.com/talesofarise/mods/5), UseUE4TAA = true | 4.20.3 |
+| Tandem A Tale of Shadows | ✅ |  |  |  |  |  | 4.26.2.0 |
+| Tekken 7 | ✅ |  |  |  |  | Use `-nod3d9ex` launch argument. <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`<br>`r.TemporalAASamples=16`</details> | 4.13.2.0 |
+| Tell Me Why | ✅ |  |  |  |  |  | 4.20.3.0 |
+| Tetris Effect: Connected | ✅ |  |  |  |  | In-game: AA "FXAA:6" and Rendering Scale 100% <br><details><summary>Modify Engine.ini</summary>`[/Script/Engine.RendererSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.TemporalAA.Upsampling=1`</details> | 4.26.2.0 |
+| The Ascent | ✅ | ✅ |  |  |  | Not necessary after 2026 patch. Requires -DX11 launch argument | 4.26.4.0 |
+| The Awesome Adventures of Captain Spirit | ✅ |  |  |  |  |  | 4.16.3.0 |
+| The Bridge Curse: Road to Salvation | ✅ |  |  |  |  | In-game: FSR "Off" | 4.27.2 |
+| The Dark Pictures Anthology: Man of Medan | ✅ |  |  |  |  | Requires [Supermassive Games Border Remover](https://community.pcgamingwiki.com/files/file/2041-supermassive-games-border-remover/). Use `-dx11` launch parameter. In-game: Antialiasing "Medium" as higher settings enable TAA with Upsampling that freeze the image. Other pillarbox removal mods such as UUU may show broken image. | 4.26.2.0 |
+| The Gunk | ✅ |  |  |  |  |  | 4.26.2.0 |
+| The Outer Worlds: Spacer's Choice Edition | ⛔ |  |  |  |  | Doesn't boot in DX11 | 4.27.2 |
+| The Pathless | ✅ |  |  |  |  |  |  |
+| The Sinking City | ✅ | ✅ | ✅ | ✅ | ✅ | The original works. Remastered unknown. | 4.20.1 |
+| The Suicide of Rachel Foster | ✅ |  |  |  |  | In-game: Quality setting at least "High" | 4.21.2 |
+| The Vanishing of Ethan Carter Redux | ⛔ |  | ✅ | ✅ | ✅ |  | 4.8.0.0 |
+| Tiny Tina's Wonderlands | ✅ |  |  |  |  |  |  |
+| Transient | ✅ |  |  |  |  | In-game: AA "Very High" | 4.25.0.0 |
+| Trek to Yomi | ✅ |  |  |  |  |  | 4.26.2.0 |
+| Tribes of Midgard | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0 |
+| Tyrant's Realm | ✅ | ✅ |  |  |  |  | 4.25.4.0 |
+| Vampyr | ✅ |  |  |  |  | In-game: AA TXAA 6X | 4.15.1 |
+| Visage | ✅ | ✅ |  |  |  | In-game: AA at least "High" | 4.24.3 |
+| Warhammer 40,000: Boltgun | ✅ |  |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.2.0 |
+| Weird West | ✅ |  |  |  |  |  | 4.26.2.0 |
+| What Remains of Edith Finch | ✅ |  | ✅ | ✅ | ✅ | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Magic. <details><summary>Game fixes</summary>The game is broken in 4K resolution. To fix this, set the in-game Effects setting to Low and edit the engine.ini as follows.<br>`[SystemSettings]`<br>`r.TranslucencyLightingVolumeDim=64`<br>`r.RefractionQuality=2`<br>`r.SSR.Quality=4`<br>`r.SceneColorFormat=3`<br>`r.DetailMode=2`<br>`r.TranslucencyVolumeBlur=1`<br>`r.MaterialQualityLevel=1`<br>`r.SSR.Temporal=0`</details> | 4.10.0 |
+| Witch It | ✅ |  |  |  |  | -DX11 launch argument. In-game: "Temporal AA" | 5.4.4.0 |
+| Shadows of the Damned: Hella Remastered | ⛔ | ✅ | ✅ |  |  |  | UE3 |
+| Get Even | ⛔ | ✅ | ✅ |  |  |  | UE3 |
 
 # Mod Features
 
