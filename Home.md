@@ -209,7 +209,7 @@ Installation instructions:
 | Name | Super Resolution (DLSS/FSR) | Legacy HDR | New HDR | Ultrawide | Head Tracking | Notes | UE version |
 |------|------|------|------|------|------|------|------|
 | Abiotic Factor | ✅ | ✅ |  |  |  | -DX11 launch argument | 5.4.4.0 |
-| Abzu | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 |
+| Abzu | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 | Ultrawide only partially worked in the game, the mod unlocks it fully
 | Ace Combat 7: Skies Unknown | ✅ | ✅ |  |  |  | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18 |
 | ADRIFT | ❓ |  | ✅ | ✅ | ✅ |  |  |
 | Agony UNRATED | ✅ | ✅ |  |  |  |  | 4.17.2.0 |
