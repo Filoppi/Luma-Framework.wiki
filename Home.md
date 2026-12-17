@@ -33,6 +33,7 @@ Installation instructions:
 | Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
 | BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
+| BioShock Infinite | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | |
 | Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
 | Borderlands GOTY Enhanced | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandsgotyenhanced/mods/103) | ✅ | Enable Anti-Aliasing for SMAA and RCAS.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
 | Borderlands: The Pre-Sequel | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandspresequel/mods/108) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-the-pre-sequel) |
@@ -110,7 +111,6 @@ Installation instructions:
 | Yakuza 4 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Yakuza 5 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Batman Arkham Knight | Garamond |  | 🚧 | DLSS only (no HDR atm) | |
-| BioShock Infinite | Pumbo |  | 🚧 | | |
 | Deus Ex: Mankind Divided | Garamond |  | 🚧 | DLSS only (no HDR atm) | |
 | Mirror's Edge Catalyst | Musa |  | 🚧 | | |
 | Watch Dogs | Miru |  | 🚧 | | |
