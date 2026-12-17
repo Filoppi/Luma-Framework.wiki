@@ -266,6 +266,7 @@ Installation instructions:
 | Grounded | ✅ | ✅ |  |  |  |  | 4.27.2 |
 | Guilty Gear Strive | ✅ | ✅ |  |  |  | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
 | Gylt | ✅ | ✅ |  |  |  | Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2 |
+| HATRED | ❓ |  | ✅ | ✅ | ✅ |  |  |
 | Hell Let Loose | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.25.0.0 |
 | Hellblade: Senua's Sacrifice | ✅ | ✅ |  |  |  | -DX11 launch argument | 4.25.0.0 |
 | It Takes Two | ⛔ |  | ✅ | ✅ | ✅ | DLSS only works on the title screen sequence | 4.26 |
@@ -306,7 +307,7 @@ Installation instructions:
 | Remnant: From the Ashes | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.22.3.0 |
 | Rime | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 |
 | RoboQuest | ✅ | ✅ |  |  |  | In-game: TAA, Quality "3" | 4.26.2 |
-| RUINER | ✅ | ✅ |  |  |  |  | 4.23.0.0 |
+| RUINER | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.23.0.0 |
 | Scarlet Nexus | ✅ | ✅ |  |  |  | In-game: AA "TXAA" | 4.25.0.0 |
 | Scorn | ✅ | ✅ |  |  |  | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0 |
 | Selfloss | ✅ | ✅ |  |  |  |  | 4.27.2.0 |
@@ -358,6 +359,7 @@ Installation instructions:
 | Witch It | ✅ | ✅ |  |  |  | -DX11 launch argument. In-game: "Temporal AA" | 5.4.4.0 |
 | Shadows of the Damned: Hella Remastered | ⛔ | ✅ | ✅ |  |  |  | UE3 |
 | Get Even | ⛔ | ✅ | ✅ |  |  |  | UE3 |
+| Bulletstorm: Full Clip Edition | ⛔ |  | ✅ |  |  |  | UE3 |
 
 # Mod Features
 
