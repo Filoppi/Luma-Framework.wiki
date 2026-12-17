@@ -32,8 +32,8 @@ Installation instructions:
 | Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
 | BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
-| BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | |
-| BioShock Infinite | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | |
+| BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-remastered) |
+| BioShock Infinite | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-infinite) |
 | Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
 | Borderlands GOTY Enhanced | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandsgotyenhanced/mods/103) | ✅ | Enable Anti-Aliasing for SMAA and RCAS.<br>Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-goty-enhanced) |
 | Borderlands: The Pre-Sequel | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlandspresequel/mods/108) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-the-pre-sequel) |
@@ -386,11 +386,38 @@ Installation instructions:
 * Precompiles shaders to reduce stutter the first time an effect appears
 
 ## BioShock 2 Remastered
-* Adds HDR and SDR tonemapping support (the game just clipped)
-* Adds Ultrawide support (weapon model fov was cropped)
-* Fixes fog raising blacks
-* Improves quality of many post process effects
-* Includes the crash fix mod to fix the common crashes
+* Adds **native HDR** and **SDR tonemapping** where the game previously just clipped highlights
+* Reduces clipping and fixes banding, color grading math and the brightness slider
+* Improves the quality of sun shafts, bloom and depth of field
+* Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
+* Adds **VBAO** (visibility bitmask ambient occlusion)
+* Adds modern bloom (thanks to *Garamond*)
+* Adds **SMAA**
+* Fixes **ultrawide** FoV scaling and black bars, and corrects the weapon FoV so the model is no longer cropped
+* Restores the default gamma of ~2.3. The latest version made the game brighter than intended
+* Includes the mod that **fixes all crashes** (thanks to *gir489*)
+
+## BioShock Remastered
+* Adds **native HDR** and **SDR tonemapping**
+* Reduces clipping and fixes banding, color grading math and the brightness slider
+* Improves the quality of sun shafts, bloom and depth of field
+* Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
+* Adds **VBAO** (visibility bitmask ambient occlusion)
+* Adds modern bloom (thanks to *Garamond*)
+* Adds **SMAA**
+* Fixes **ultrawide** FoV scaling and black bars
+* Removes the layer of blur around midtones
+
+## BioShock Infinite
+* Adds **native HDR** and **SDR tonemapping**
+* Reduces clipping and fixes banding, color grading math and the brightness slider
+* Improves the quality of sun shafts, bloom and depth of field
+* Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
+* Adds **VBAO** (visibility bitmask ambient occlusion)
+* Adds modern bloom (thanks to *Garamond*)
+* Adds **SMAA**
+* Fixes **ultrawide** FoV scaling and black bars
+* Fixes the **tiny, inconsistent UI at 4K** and adds adjustable UI scaling
 
 ## Borderlands 2
 * Adds **HDR** output
