@@ -117,7 +117,7 @@ Installation instructions:
 | Thumper | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Thumper.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#thumper) |
 | Trine 5 | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Trine_5.zip) | ✅➕ | | |
 | Vanquish | DristoforColumb & Pumbo | [![Nexus Mods][nexus]](https://www.nexusmods.com/vanquish/mods/13) | ✅ | In-game Anti-Aliasing off for DLAA/FSR/XeSS.<br>Frame rate fixes need the Steam version. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#vanquish) |
-| Watch Dogs 2 | Pumbo+Miru | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2) |
+| Watch Dogs 2 | Pumbo+Miru | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Watch_Dogs_2.zip) | ✅ | To use DLSS/FSR, turn off MSAA and select SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#watch-dogs-2) |
 | White Knuckle | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅➕ | | |
 | Yakuza 3 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
 | Yakuza 4 Remastered | DristoforColumb | [![Discord][discord]](https://discord.com/channels/1161035767917850784/1552324034618855525) | 🚧 | Enable Anti-Aliasing for SMAA.<br>Enable SSAO for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#yakuza-remastered-collection) |
@@ -1043,9 +1043,12 @@ Installation instructions:
 * Adds a **Hide Gameplay UI** toggle
 
 ## Watch Dogs 2
-* Added HDR tonemapping+output
-* Adds **DLSS**
-* Fixed shadow flickering heavily
+* Adds **HDR** output, extending the game's color grading for HDR highlights
+* Separate scene and UI brightness controls
+* Upgrades post-process buffers to 16-bit to remove banding (dithering off by default)
+* Adds **DLSS** and **FSR**, with fixed motion vectors for characters, cloth, water and camera
+* Fixes heavy shadow flickering
+* Fixes banding on the blurred UI backgrounds
 
 ## Yakuza Remastered Collection
 * One mod for **Yakuza 3 Remastered**, **Yakuza 4 Remastered** and **Yakuza 5 Remastered**
