@@ -1043,12 +1043,12 @@ Installation instructions:
 * Adds a **Hide Gameplay UI** toggle
 
 ## Watch Dogs 2
-* Adds **HDR** output, extending the game's color grading for HDR highlights
+* Adds **HDR** output, improve SDR tonemapping and grading
 * Separate scene and UI brightness controls
-* Upgrades post-process buffers to 16-bit to remove banding (dithering off by default)
-* Adds **DLSS** and **FSR**, with fixed motion vectors for characters, cloth, water and camera
+* Reduce banding and shadow clipping
+* Adds **DLSS** and **FSR**
 * Fixes heavy shadow flickering
-* Fixes banding on the blurred UI backgrounds
+* Fixes certain effects not scaling correctly to higher resolutions or ultrawide
 
 ## Yakuza Remastered Collection
 * One mod for **Yakuza 3 Remastered**, **Yakuza 4 Remastered** and **Yakuza 5 Remastered**
