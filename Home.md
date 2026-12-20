@@ -193,6 +193,10 @@ Installation instructions:
 | Watch Dogs: Legion | Pumbo | 💡 |
 | Yakuza Kiwami I & II | Pumbo | 💡 |
 | Yooka-Replaylee | Pumbo | 💡 |
+| Furi | Pumbo | 💡 |
+| Outer Wilds | Pumbo | 💡 |
+| No Rest for the Wicked | Pumbo | 💡 |
+| Firewatch | Pumbo | 💡 |
 
 # Unreal Engine
 [Download](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unreal_Engine.zip)
