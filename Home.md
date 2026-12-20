@@ -293,7 +293,7 @@ Installation instructions:
 | Mutant Year Zero: Road to Eden | ✅ | ✅ |  |  |  | In-game: AA "High". Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.17.2 |
 | NARUTO TO BORUTO: SHINOBI STRIKER | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.16.3.0 |
 | No More Heroes 3 | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.1.0 |
-| Octopath Traveler | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |  |
+| Octopath Traveler | ✅ | ✅ | ✅ |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> |  |
 | Orcs Must Die! 3 | ✅ | ✅ |  |  |  | In-game: AA quality "High" | 4.27.1.0 |
 | Persona 3 Reload | ⛔ |  |  |  |  | Doesn't boot in DX11 | 4.27.2 |
 | Poppy Playtime | ⛔ |  |  |  |  |  | 5.2.1.0 |
