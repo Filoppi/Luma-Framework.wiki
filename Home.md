@@ -31,8 +31,8 @@ Installation instructions:
 |------|--------|---------------|------------|---------------|----------|
 | Alfred Hitchcock – Vertigo | Pumbo | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
 | Bayonetta | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/bayonetta/mods/126) | ✅ | Enable SSAO for XeGTAO.<br>In-game Anti-Aliasing off for DLAA/FSR/XeSS and SMAA T2x. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bayonetta) |
-| BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/bioshock/mods/94) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-remastered) |
+| BioShock 2 Remastered | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-2-remastered) |
 | BioShock Infinite | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-BioShock_Series-x32.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#bioshock-infinite) |
 | Blue Reflection: Second Light | izueh | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Blue_Reflection_Second_Light.zip) | 🚧 | | |
 | Borderlands 2 | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/borderlands2/mods/658) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#borderlands-2) |
@@ -391,10 +391,21 @@ Installation instructions:
 * Runs the real-time cutscenes at **60 fps**
 * Precompiles shaders to reduce stutter the first time an effect appears
 
+## BioShock Remastered
+* Adds **native HDR** and **SDR tonemapping**
+* Reduces clipping and fixes banding, color grading math and the brightness slider
+* Improves the bloom and depth of field
+* Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
+* Adds **VBAO** (visibility bitmask ambient occlusion)
+* Adds modern bloom (thanks to *Garamond*)
+* Adds **SMAA**
+* Fixes **ultrawide** FoV scaling and black bars
+* Removes the layer of blur around midtones
+
 ## BioShock 2 Remastered
 * Adds **native HDR** and **SDR tonemapping** where the game previously just clipped highlights
 * Reduces clipping and fixes banding, color grading math and the brightness slider
-* Improves the quality of sun shafts, bloom and depth of field
+* Improves the bloom and depth of field
 * Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
 * Adds **VBAO** (visibility bitmask ambient occlusion)
 * Adds modern bloom (thanks to *Garamond*)
@@ -402,17 +413,6 @@ Installation instructions:
 * Fixes **ultrawide** FoV scaling and black bars, and corrects the weapon FoV so the model is no longer cropped
 * Restores the default gamma of ~2.3. The latest version made the game brighter than intended
 * Includes the mod that **fixes all crashes** (thanks to *gir489*)
-
-## BioShock Remastered
-* Adds **native HDR** and **SDR tonemapping**
-* Reduces clipping and fixes banding, color grading math and the brightness slider
-* Improves the quality of sun shafts, bloom and depth of field
-* Fixes **additive fog** so it blends more naturally and preserves deep blacks on OLED displays
-* Adds **VBAO** (visibility bitmask ambient occlusion)
-* Adds modern bloom (thanks to *Garamond*)
-* Adds **SMAA**
-* Fixes **ultrawide** FoV scaling and black bars
-* Removes the layer of blur around midtones
 
 ## BioShock Infinite
 * Adds **native HDR** and **SDR tonemapping**
