@@ -92,7 +92,7 @@ Installation instructions:
 | Need for Speed Rivals | Pumbo |  | 🚧 | | |
 | NieR Replicant | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-NieR_Replicant.zip) | ✅ |  | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nier-replicant) |
 | Nioh | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Nioh.zip) | ✅ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#nioh) |
-| Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | | |
+| Persona 5 Royal | Idarion | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Persona_5_Royal.zip) | ✅ | DLSS only  | |
 | Persona 5 Strikers | DristoforColumb | [![Nexus Mods][nexus]](https://www.nexusmods.com/persona5strikers/mods/17) | ✅ | Enable Ambient Occlusion for XeGTAO. | [📌](https://github.com/Filoppi/Luma-Framework/wiki#persona-5-strikers) |
 | Prey | Pumbo | [![GitHub][gh]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Prey.zip)<br>[![Nexus Mods][nexus]](https://www.nexusmods.com/prey2017/mods/149) | ✅➕ | | [📌](https://github.com/Filoppi/Luma-Framework/wiki#prey) |
 | Prince of Persia: The Lost Crown | Pumbo & Ersh | [![GitHub Unity 64-bit][gh-unity]](https://github.com/Filoppi/Luma-Framework/releases/latest/download/Luma-Unity_Engine.zip) | ✅ | | |
