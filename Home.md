@@ -269,6 +269,7 @@ Installation instructions:
 | Ghostrunner |  | ✅ |  |  |  |  | 4.26.2.0 |
 | GigaBash | ⛔ |  |  |  |  |  | 4.27.2.0 |
 | Goat Simulator 3 | ✅ | ✅ |  |  |  | In-game: High AA | 4.27.2.0 |
+| Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas) | ✅ | ✅ |✅|  |  |  | 4.26 |
 | Grounded | ✅ | ✅ |  |  |  |  | 4.27.2 |
 | Guilty Gear Strive | ✅ | ✅ |  |  |  | AA does not work in character selection screen. <br>In-game: AA "Temporal Anti Aliasing" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
 | Gylt | ✅ | ✅ |  |  |  | Launch using `-dx11`. In-game: Upscaling Method "TAAU, 100%." Recommended to use `r.motionblur.amount=0` via Engine.ini for motion clarity | 4.27.2 |
