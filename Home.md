@@ -351,6 +351,7 @@ Installation instructions:
 | The Gunk | ✅ | ✅ |  |  |  |  | 4.26.2.0 |
 | The Outer Worlds: Spacer's Choice Edition | ⛔ |  |  |  |  | Doesn't boot in DX11 | 4.27.2 |
 | The Pathless | ✅ | ✅ |  |  |  |  |  |
+| The Plucky Squire | ✅ | ✅ | ✅ |  |  |  |  |
 | The Sinking City | ✅ | ✅ | ✅ | ✅ | ✅ | The original works. Remastered unknown. | 4.20.1 |
 | The Suicide of Rachel Foster | ✅ | ✅ |  |  |  | In-game: Quality setting at least "High" | 4.21.2 |
 | The Vanishing of Ethan Carter Redux | ⛔ |  | ✅ | ✅ | ✅ |  | 4.8.0.0 |
@@ -365,6 +366,7 @@ Installation instructions:
 | Weird West | ✅ | ✅ |  |  |  |  | 4.26.2.0 |
 | What Remains of Edith Finch | ✅ | ✅ | ✅ | ✅ | ✅ | DLAA works without any additional changes, but with Luma installed, the game doesn't completely close upon exit. To fix this, you need to install OptiScaler in addition to Luma. Luma also fixes the game running at extremely low FPS at 4k+, due to the render target pool size being too small. | 4.10.0 |
 | Witch It | ✅ | ✅ |  |  |  | -DX11 launch argument. In-game: "Temporal AA" | 5.4.4.0 |
+| System Shock |  | ✅ | ✅ |  |  |  |  |
 | Shadows of the Damned: Hella Remastered | ⛔ | ✅ | ✅ |  |  |  | UE3 |
 | Get Even | ⛔ | ✅ | ✅ |  |  |  | UE3 |
 | Bulletstorm: Full Clip Edition | ⛔ |  | ✅ |  |  |  | UE3 |
