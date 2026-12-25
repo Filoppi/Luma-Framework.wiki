@@ -228,7 +228,7 @@ Installation instructions:
 | Biomutant | ✅ | ⛔ |  |  |  | In-game: AA "High" or "Max" | 4.18.0.0 |
 | Blair Witch | ✅ | ✅ |  |  |  | In-game: TXAA, res. scalability "Full" | 4.21.2 |
 | Bloodstained: Ritual Of The Night | ✅ | ✅ |  |  |  |  | 4.22.3.0 |
-| Borderlands 3 | 🚧 |  |  |  |  | Seems to have flickering issues | 4.20.3.0 |
+| Borderlands 3 | 🚧 | ✅ | ✅ |  |  | Seems to have flickering issues with DLSS (works now???) | 4.20.3.0 |
 | Bramble: The Mountain King | 🚧 |  |  |  |  | In-game: Quality "Epic." VRAM fills up quickly and eventually causes game stutters. Constantly swapping between Quality "High" and "Epic" always makes VRAM fill up. Not using Luma makes the game stay at static 2.6 GB VRAM usage. | 4.27.2.0 |
 | Breathedge | ✅ | ✅ |  |  |  |  | 4.27.2.0 |
 | Bus Simulator 21 | ⛔ |  |  |  |  |  | 4.26.2.0 |
@@ -329,7 +329,7 @@ Installation instructions:
 | Spirit of the North | ✅ | ✅ |  |  |  | In-game: Graphics Quality "Ultra" | 4.27.2 |
 | SpongeBob SquarePants: The Cosmic Shake | ✅ | ✅ |  |  |  | In-game: AA "Ultra" |  |
 | SPRAWL 0 | ❓ |  | ✅ | ✅ | ✅ |  |  |
-| Spyro Reignited Trilogy | ✅ | ✅ |  |  |  | In-game: High TAA | 4.19.0.0 |
+| Spyro Reignited Trilogy | ✅ | ✅ | ✅ |  |  | In-game: High TAA | 4.19.0.0 |
 | Star Wars Jedi: Fallen Order | ✅ | ✅ |  |  |  |  | 4.21.2.0 |
 | State of Decay 2: Juggernaut Edition | ✅ | ✅ |  |  |  |  | 4.13.2.0 |
 | Steel Rats | ✅ | ✅ |  |  |  |  | 4.19.2.0 |
@@ -353,7 +353,7 @@ Installation instructions:
 | The Sinking City | ✅ | ✅ | ✅ | ✅ | ✅ | The original works. Remastered unknown. | 4.20.1 |
 | The Suicide of Rachel Foster | ✅ | ✅ |  |  |  | In-game: Quality setting at least "High" | 4.21.2 |
 | The Vanishing of Ethan Carter Redux | ⛔ |  | ✅ | ✅ | ✅ |  | 4.8.0.0 |
-| Tiny Tina's Wonderlands | ✅ | ✅ |  |  |  |  |  |
+| Tiny Tina's Wonderlands | ✅ | ✅ | ✅ |  |  |  |  |
 | Transient | ✅ | ✅ |  |  |  | In-game: AA "Very High" | 4.25.0.0 |
 | Trek to Yomi | ✅ | ✅ |  |  |  |  | 4.26.2.0 |
 | Tribes of Midgard | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.27.0.0 |
