@@ -224,7 +224,7 @@ Installation instructions:
 | Ancestors Legacy | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0 |
 | Ancestors: The Humankind Odyssey | ✅ | ✅ |  |  |  |  | 4.20.3.0 |
 | Ashen | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.19.2 |
-| Atomic Heart |  |  |  |  |  |  |  |
+| Atomic Heart |  |  | ✅ |  |  |  |  |
 | Aven Colony | ⛔ |  |  |  |  |  | 4.16.2.0 |
 | Biomutant | ✅ | ⛔ |  |  |  | In-game: AA "High" or "Max" | 4.18.0.0 |
 | Blair Witch | ✅ | ✅ |  |  |  | In-game: TXAA, res. scalability "Full" | 4.21.2 |
