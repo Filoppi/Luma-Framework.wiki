@@ -215,7 +215,7 @@ Installation instructions:
 | Name | Super Resolution (DLSS/FSR) | Legacy HDR | New HDR | Ultrawide | Head Tracking | Notes | UE version |
 |------|------|------|------|------|------|------|------|
 | Abiotic Factor | ✅ | ✅ |  |  |  | -DX11 launch argument | 5.4.4.0 |
-| Abzu | ⛔ | ✅ | ✅ | ✅ | ✅ |  | 4.12.5.0 | Ultrawide only partially worked in the game, the mod unlocks it fully
+| Abzu | ⛔ | ✅ | ✅ | ✅ | ✅ | Ultrawide only partially worked in the game, the mod unlocks it fully | 4.12.5.0 |
 | Ace Combat 7: Skies Unknown | ✅ | ✅ |  |  |  | In-game: AA "FXAA High" <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.18 |
 | ADRIFT | ❓ |  | ✅ | ✅ | ✅ |  |  |
 | Agony UNRATED | ✅ | ✅ |  |  |  |  | 4.17.2.0 |
@@ -224,6 +224,7 @@ Installation instructions:
 | Ancestors Legacy | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.17.2.0 |
 | Ancestors: The Humankind Odyssey | ✅ | ✅ |  |  |  |  | 4.20.3.0 |
 | Ashen | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.19.2 |
+| Atomic Heart |  |  |  |  |  |  |  |
 | Aven Colony | ⛔ |  |  |  |  |  | 4.16.2.0 |
 | Biomutant | ✅ | ⛔ |  |  |  | In-game: AA "High" or "Max" | 4.18.0.0 |
 | Blair Witch | ✅ | ✅ |  |  |  | In-game: TXAA, res. scalability "Full" | 4.21.2 |
@@ -260,7 +261,7 @@ Installation instructions:
 | Die Young | ✅ | ✅ |  |  |  | In-game: TAA "High" or "Epic" | 4.25.0.0 |
 | DNF Duel | ✅ | ✅ |  |  |  | AA does not work in character selection screen. <br><details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=4`</details> | 4.25.0.0 |
 | Dragon Ball Z: Kakarot | ✅ | ✅ |  |  |  | In-game: TAA + use [BDZK_Fix](https://github.com/KingKrouch/DBZK_Fix) for the Legacy version/its [updated fork](https://github.com/NicNamed/DBZK_Fix) for the HD version | 4.21.2.0 |
-| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
+| Dragon Quest XI S: Echoes of an Elusive Age - Definitive Edition | ✅ | ✅ | ✅ |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
 | DRAGON QUEST XI: Echoes of an Elusive Age | ✅ | ✅ |  |  |  | <details><summary>Modify Engine.ini</summary>`[SystemSettings]`<br>`r.DefaultFeature.AntiAliasing=2`<br>`r.PostProcessAAQuality=6`<br>`r.temporalaasamples=2`</details> | 4.15 |
 | ECHO | 🚧 | ✅ |  |  |  | <details><summary>Issues</summary>DLAA stopped working after first level. While its working with AutoExposure: On light sources are strobing, with AutoExposure: Off antialiasing became much worse.</details> | 4.14.0.0 |
 | Eriksholm: The Stolen Dream | ✅ | ✅ |  |  |  |  | 5.4.4.0 |
@@ -319,7 +320,7 @@ Installation instructions:
 | Scarlet Nexus | ✅ | ✅ |  |  |  | In-game: AA "TXAA" | 4.25.0.0 |
 | Scorn | ✅ | ✅ |  |  |  | <details><summary>Notes</summary>Has native support of FSR 2.1, so DLSS or any other upscaler can be added via OptiScaler.</details> | 4.27.2.0 |
 | Selfloss | ✅ | ✅ |  |  |  |  | 4.27.2.0 |
-| Shenmue3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.20.3.0 |
+| Shenmue 3 | ✅ | ✅ | ✅ | ✅ | ✅ |  | 4.20.3.0 |
 | Sherlock Holmes Chapter One | 🚧 |  |  |  |  | `-dx11` launch argument <details><summary>Issues</summary> Poor CPU performance in DX11 mode. DLAA with AutoExposure:On have jagged edges on grass. </details> | 4.25.0.0 |
 | Sherwood Extreme | 🚧 |  |  |  |  |  | 4.25.4.0 |
 | Shin Megami Tensei V: Vengeance | ✅ | ✅ |  |  |  | Needs Lyall's Fix to force TAA and `-dx11` launch argument. |  |
