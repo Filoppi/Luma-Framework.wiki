@@ -252,6 +252,7 @@ Installation instructions:
 | Dead Island 2 | ✅ | ✅ |  |  |  | Requires `-dx11` launch argument | 4.25.0.0 |
 | DEADLINE DELIVERY | ✅ | ✅ |  |  |  | In-game: "Ultra" | 4.27.2.0 |
 | Deceive Inc. | ⛔ |  |  |  |  | blocked by Easy Anti-Cheat | 4.27.2.0 |
+| Denshattack |  | ✅ | ✅ |  |  |  |  |
 | DESOLATE | ✅ | ✅ |  |  |  |  | 4.25.4.0 |
 | Destroy All Humans! | ✅ | ✅ |  |  |  | In-game: AA "Ultra" | 4.22.3.0 |
 | Destroy All Humans! – Clone Carnage | ⛔ |  |  |  |  |  | 4.22.3.0 |
